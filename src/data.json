@@ -6418,6 +6418,70 @@
    "lsrc": "GameWith",
    "alts": [
     {
+     "label": "명함 · 스킬2·3 위주 · 얼음 7 + 체공 6",
+     "src": "게임 속 추천 장비도 체공 · 유저 세팅(얼음 · 체공)",
+     "armor": [
+      [
+       "머리",
+       "융광종 기에나헬름"
+      ],
+      [
+       "몸통",
+       "하이메탈메일"
+      ],
+      [
+       "팔",
+       "우르무암"
+      ],
+      [
+       "허리",
+       "융광종 우르무코일"
+      ],
+      [
+       "다리",
+       "하이메탈그리브"
+      ]
+     ],
+     "skills": [
+      [
+       "얼음속성 대미지 UP",
+       7
+      ],
+      [
+       "체공",
+       6
+      ],
+      [
+       "포효 내성",
+       2
+      ],
+      [
+       "가호",
+       1
+      ],
+      [
+       "방호",
+       1
+      ],
+      [
+       "풍압 내성",
+       1
+      ],
+      [
+       "아이템 전문가",
+       1
+      ],
+      [
+       "집요한 추격",
+       1
+      ]
+     ],
+     "sets": [
+      "광맥의 정적"
+     ],
+     "note": "스킬2(스완 스텝)와 스킬3(더블 · 트리플 럿츠)은 쏘는 동안 공중에 떠 있어서 체공이 붙어요. 그래서 명함(0돌)처럼 스킬2·3으로 딜할 땐 체공이 맞고, 게임 속 추천 장비도 체공 세트로 나와요. 1돌 뒤 빨간 게이지(엘레지) 확산 평타 위주라면 평타엔 체공이 안 붙으니 모으기 강사 · 연격 강화 세트가 나아요. 방어구는 얼음 · 체공을 같이 맞춘 유저 세팅(로드용)을 사이트 시뮬로 확인한 거예요."
+    },
+    {
      "label": "서포트 특화 · 얼음속성 7",
      "src": "GameWith",
      "armor": [
@@ -24579,6 +24643,7 @@
      [
       "로드 솔로 사이클 · 해머 2차지 화면",
       "로드: 익스트림 융광종 디아블로스 솔로 사이클 · 세팅(화면 2장)",
+      "스티리아 장비: 명함 · 스킬2·3 위주는 얼음 7 + 체공 6 세트 추가(장비 탭), 빨간 게이지 평타 위주는 모으기 강사",
       "해머 모으기 단계 이름(2차지 = 모아어퍼컷) · 프레야 각인 「스킬 강화-Ⅲ」 · 메인 프레야 파티",
       "주인공 헤보 파티 사이클 · 미도리/프레야/스티리아 비교 · 시련 8층 서포터 · 네르기간테 대검 덧입기"
      ],
@@ -34568,6 +34633,12 @@
     "서포터로만 쓸 땐 얼음 7 + 가호 5(버티기) 또는 활 스킬 강화 4(스킬 만렙으로 버프 · 속성 딜 올리기) 두 의견이 있어요.",
     "1돌 파밍 운용(영상 제보): 삽화를 크샬다오라 코어 + 빙상 4로 새로 맞추고, 스킬3도 거의 안 쓰고 빨간 게이지 평타만 쏴도 잘 녹는대요. 융광종 저격용으론 좋지만 일반 몬스터에선 딜이 좀 식는다는 의견도 있어요.",
     "명함이라 감이 안 오면: 스킬2로 스택 쌓기 → 스킬3으로 터뜨리기 → 빨간 게이지 동안 스킬1 · 평타로 빠르게 녹이기, 이 세 단계만 기억하세요(답변).",
+    "■ 체공 vs 모으기 강사 (11/28 밤 확인)",
+    "스킬2 「스완 스텝」은 뒤로 돌며 떠올라 에코 애로우를 쏘고, 스킬3 「더블 · 트리플 럿츠」는 앞으로 돌진한 뒤 떠올라 공중에서 2~3연사를 해요(해외 데이터 사이트 기술 설명). 그래서 둘 다 체공 스킬이 붙어요.",
+    "게임 속 「추천 장비」로 맞추면 체공 세트가 나오고, 「명함 기준 딜은 체공」이라는 답이 여러 개예요.",
+    "정리: 명함(0돌) · 레조넌스 유지처럼 스킬2·3으로 딜하면 얼음 7 + 체공, 1돌 뒤 빨간 게이지 확산 평타 위주면 평타엔 체공이 안 붙으니 얼음 7 + 모으기 강사(GameWith) 또는 연격 강화예요.",
+    "체공 세트 예(사이트 시뮬 확인): 융광종 기에나헬름 · 하이메탈메일 · 우르무암 · 융광종 우르무코일 · 하이메탈그리브 → 얼음 7 · 체공 6 · 포효 내성 2. 장비 탭 스티리아 「명함 · 스킬2·3 위주」 탭에 넣어 뒀어요.",
+    "주의: 스티리아를 동료로 둘 때 공중에 떠 있으면 오의를 못 쓰고 비활성화되는 경우가 있대요(제보).",
     "■ 추천 장비 · 삽화 · 파티 (GameWith 11/27)",
     "장비 3세트가 올라왔어요. 장비 탭 🧭 모험가 → 스티리아에서 세트 탭으로 바꿔 볼 수 있어요.",
     "융광종 상대(얼음 특화): 융광종 기에나헬름 · 융광종 기에나메일 · 기에나암 · 푸케푸케코일 · 하이메탈그리브 → 얼음속성 대미지 UP 7 · 모으기 강사 6 · 가호 2. 모으기 강사는 모으기 단계를 유지해야 켜져요.",
@@ -34613,7 +34684,7 @@
     "서포터 돌파 순서는 오버추어(오의 회심) → 글리산도(오의 속성 대미지 +50%)라는 답이 다시 나왔어요. 메인이 1돌부터 확산을 쓰면 동반자 패시브를 제대로 못 받는다는 의견도 있어요(제보)."
    ],
    "images": [],
-   "src": "https://mhohub.com/adventurers/stylia/ https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21383 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21387 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21389 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21612 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21680 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23173 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23043 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21795 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23730 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24161 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24012 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24134 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24141 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24072 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24067 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24026 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24612 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24642 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24668 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24703 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24732 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24775 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24751 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24689 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24741 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24646 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24631 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24341 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24691 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24952 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24538 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24929 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24922 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24903 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24885 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24920 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24797 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25093 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25057 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25024 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25045 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25029 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25003 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25027 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25076 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25034 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25077 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25285 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25181 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25287 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25256 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24969 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25436 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25138 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25373 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25483 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25481 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25478 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25575 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25619 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25565 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25591 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25617 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25535 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25719 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25671 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25686 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25808 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25781 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25765 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25793 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25786 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25849 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25875 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25913 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25919 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25896 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25916 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25932",
+   "src": "https://mhohub.com/adventurers/stylia/ https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21383 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21387 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21389 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21612 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21680 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23173 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23043 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21795 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23730 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24161 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24012 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24134 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24141 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24072 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24067 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24026 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24612 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24642 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24668 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24703 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24732 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24775 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24751 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24689 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24741 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24646 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24631 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24341 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24691 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24952 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24538 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24929 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24922 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24903 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24885 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24920 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24797 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25093 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25057 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25024 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25045 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25029 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25003 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25027 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25076 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25034 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25077 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25285 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25181 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25287 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25256 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24969 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25436 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25138 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25373 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25483 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25481 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25478 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25575 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25619 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25565 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25591 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25617 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25535 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25719 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25671 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25686 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25808 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25781 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25765 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25793 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25786 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25849 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25875 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25913 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25919 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25896 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25916 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25932 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25979",
    "yt": "1Sv9BR1aIqc"
   },
   {
