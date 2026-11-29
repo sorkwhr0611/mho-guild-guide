@@ -2030,7 +2030,7 @@ function simArtFrom(core,parts){return [core,...(parts||[])].filter(x=>x&&D.artd
 const SIMB=[];function simFromBuild(i){const b=SIMB[i]||D.builds[i];if(!b)return;simInit();const A=D.sim.armor;const nk=x=>String(x).replace(/[\[\]【】\s]/g,'');const SKN={};Object.keys(D.sim.skills).forEach(k=>SKN[nk(k)]=k);
   SIM.pick=[-1,-1,-1,-1,-1];b.armor.forEach(([p,n])=>{const pi=SIMP.indexOf(p);const nm=String(n).replace(/[ⅠⅡⅢⅣⅤ]+$/,'').trim();const ix=A.findIndex(a=>a[0]===nm&&a[2]===pi);if(pi>=0&&ix>=0)SIM.pick[pi]=ix;});
   SIM.want=b.skills.map((s,k)=>{const n=SKN[nk(s[0])];return n?{n,t:Math.min(s[1],simCap(n)),main:k===0}:null;}).filter(Boolean);
-  const who=b.name.split(' ')[0];const ab=b.group==='hero'?D.art.mainT[b.elem]:((D.art.builds||[]).find(x=>x.who===who&&x.elem===b.elem)||(D.art.builds||[]).find(x=>x.who===who));
+  const who=b.name.split(' ')[0];const ab=D.art.mainT[b.elem]||((D.art.builds||[]).find(x=>x.who===who&&x.elem===b.elem)||(D.art.builds||[]).find(x=>x.who===who));
   if(ab)SIM.art=simArtFrom(ab.core,ab.parts);SIM.open=-1;SIM.aopen=false;simSave();go('sim');setTimeout(()=>{const t=document.querySelector('.sc2')||document.getElementById('grid');const sub=document.querySelector('nav.subnav');const y=t.getBoundingClientRect().top+scrollY-(sub&&getComputedStyle(sub).position==='sticky'?sub.offsetHeight:0)-10;window.scrollTo({top:Math.max(0,y),behavior:'smooth'});toastMsg('✅ '+b.name+' 세팅을 불러왔어요');},60);}
 function toastMsg(t){let el=document.getElementById('toastm');if(!el){el=document.createElement('div');el.id='toastm';document.body.appendChild(el);}el.textContent=t;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),2200);}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-simb]');if(b){e.preventDefault();simFromBuild(+b.dataset.simb);}});
@@ -2465,11 +2465,11 @@ let artg=(()=>{try{return localStorage.getItem('mho-artg')||'전설'}catch(e){re
 function artView(b0,hero){
   if(hero) return Object.assign({},b0,{mode:'main'});
   if(artm==='main'){
-    if(b0.mainOwn) return Object.assign({},b0,{mode:'main',sub:null,modeNote:'엔쇼우는 메인 조작에도 전용 코어(융광종 안쟈나프: 모으기 공격 시 용 +10%)가 제일 세요. 크샬로 바꾸려면 용 캐릭터 공통 틀(크샬 + 파룡 4)',alt:Object.assign({name:'크샬 세팅'},D.art.mainT['용'])});
     const T=D.art.mainT[b0.elem];
+    const ownAlt=b0.mainAlt?{name:'전용 코어 세팅 (game8)',core:b0.core,parts:b0.parts,sets:b0.sets,cost:b0.cost,note:'크샬다오라가 없을 때 쓰는 전용 코어 세팅이에요: '+b0.core[0]+' 코어 + '+b0.sets+'.'}:null;
     const sup=['서포터','힐러','버퍼'].includes(b0.stat);
-    return Object.assign({},b0,{mode:'main',core:T.core,parts:T.parts,sets:T.sets,cost:T.cost,stat:b0.stat==='회심딜러'?'회심딜러':'주인공',sub:null,alt:T.alt||null,
-      role:'메인 조작',note:T.note,src:'game8 주인공 추천 틀(크샬·루가 코어) + 세트 규칙',modeNote:(sup?'서포터라 보통 파티 서브로 쓰지만, 직접 조작할 땐 이렇게. ':'')+'파티 서브용(캐릭터 전용 코어)은 위에서 「파티 서브」를 누르세요.'});
+    return Object.assign({},b0,{mode:'main',core:T.core,parts:T.parts,sets:T.sets,cost:T.cost,stat:b0.stat==='회심딜러'?'회심딜러':'주인공',sub:null,alt:ownAlt||T.alt||null,
+      role:'메인 조작',note:T.note,src:'GameWith 모험가별 추천(11/28 · 메인 조작은 전원 크샬 코어 + 속성 4) · 칸 구성은 세트 규칙',modeNote:(sup?'서포터라 보통 파티 서브로 쓰지만, 직접 조작할 땐 이렇게. ':'')+'파티 서브용(캐릭터 전용 코어)은 위에서 「파티 서브」를 누르세요.'});
   }
   return Object.assign({},b0,{mode:'party',parts:b0.party.parts,sets:b0.party.sets,sub:null,partyNote:b0.partynote});
 }
