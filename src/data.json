@@ -24639,6 +24639,16 @@
    "items": [
     [
      "11/29",
+     "출시 예정",
+     [
+      "지도 밖 미공개 지역 모습 포착",
+      "사막 오아시스 동쪽 「???」 너머 · 용암이 흐르는 바위산 지형",
+      "아직 출시 전 · 이름/출시일 확인 중"
+     ],
+     "dc-26524"
+    ],
+    [
+     "11/29",
      "공략 업데이트",
      [
       "전설 삽화 주옵션 수치표 · 돌탑 위치",
@@ -24646,7 +24656,8 @@
       "새 글: 돌탑 명상 위치(거목 7 · 열사 10 · 부패 5 지도) · 높이 쌓기 요령",
       "현상금: 주인공 차지액스 증강 3개(전기톱 차지 · 절약 해방 · 검 자세 회복) · 시련 8층 속성별 클리어 조합",
       "스티리아 각인 오의 +14 · 오의 캔슬 · 프레야 메인 깨달음 화면 · 미도리 쉬운 순서 · 케레스 클래식 자골",
-      "조사 여정 다음 노드(360건) · 푸케 맹독 · 루가 돌진 구분 · 폴리오 오의 · 네가르 · 열사 목재 24/8"
+      "조사 여정 다음 노드(360건) · 푸케 맹독 · 루가 돌진 구분 · 폴리오 오의 · 네가르 · 열사 목재 24/8",
+      "11/29 오전: 긴급퀘 상한 경고 화면 · 하위 몬스터 꼬리 자르기 · 포획 아이템 쓰는 곳 · 채색 재화 반환 X · 역회심 무기 · 현상금 교환 월간 횟수 · 시련 8층 안쟈나프/치치야크 요령"
      ],
      "dc-26258"
     ],
@@ -33877,7 +33888,7 @@
    "id": "exchange-must",
    "cat": "초보·시스템",
    "title": "교환소별 필수 교환 정리",
-   "date": "11-27",
+   "date": "11-29",
    "lines": [
     "【현상금 교환(상점 > 교환, 현상금 챌린지 재화)】 꼭 사기: 광채의 원정 ×10 (300, 주 4회): 지배자 무기 각성/재련 재료라 나중에 많이 부족해요 / 삽화 선택 BOX-전설 (240, 주 5회) / 색다른 붓 ×2 (240, 주 2회) / 특별 모집권/상시 모집권 (월간 한정, 품절되기 전에)",
     "└ 나중에: 제니 ×10000 (600)은 효율이 낮아요. 120짜리(주 40회)는 남는 재화로만 사세요.",
@@ -33901,14 +33912,18 @@
     "전설 삽화 선택 상자는 삽화집 랭크업 전이라면 먼저 사서 종류별로 하나씩 까요 — 삽화집을 채워 랭크를 올려야 필드·그리기에서 전설 확률이 올라가요(답변 여러 건).",
     "【활활 화로 → 교환 탭】 화로 코인 120개로 SSR 동반자(이스타브 · 제르타 · 슈미르 · 네가르 · 델샹 · 타이쇼 · 크롤라 등, 동반자마다 남은 횟수 표시)를 바꿀 수 있어요. 특별 모집권 · 상시 모집권은 10개예요.",
     "@img:bn_25526_0",
-    "└ 코인은 한 달에 60개쯤 모여서 두 달에 동반자 1마리꼴이래요(제보). 코지로처럼 「획득 상한 도달」이 뜨면 더 못 바꿔요. 미도리 동반자를 놓쳤다면 여기서 챙기세요."
+    "└ 코인은 한 달에 60개쯤 모여서 두 달에 동반자 1마리꼴이래요(제보). 코지로처럼 「획득 상한 도달」이 뜨면 더 못 바꿔요. 미도리 동반자를 놓쳤다면 여기서 챙기세요.",
+    "■ 11/29 추가 (현상금 교환 화면)",
+    "@img:bn_26521_0",
+    "현상금 교환에서 특별 모집권 · 상시 모집권 · 삽화 선택 BOX가 「품절」이면 이번 달 몫을 다 산 거예요. 남은 횟수가 「월간」이라 12/1에 다시 채워진다는 답이 있어요(확인 중). 제니 ×10000(120)은 「주간 남은 횟수」라 월요일에 다시 채워져요.",
+    "모험단을 옮겨도 사 둔 모험단 특별 초대 티켓(헤이즈)은 그대로라는 답이 있어요(제보)."
    ],
    "images": [
     "bn_19388_1",
     "bx_exchange_1",
     "bx_exchange_2"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=13619 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19388 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19720 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19751 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20026 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20851 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23593 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23602 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25096 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25126 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25526 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25521"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=13619 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19388 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19720 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19751 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20026 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20851 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23593 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23602 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25096 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25126 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25526 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25521 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26521 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26509"
   },
   {
    "id": "money-pack-1118",
@@ -34201,7 +34216,7 @@
    "id": "dc-17821",
    "cat": "몬스터·사냥",
    "title": "꼬리 자른 뒤 포획 · 갈무리 팁 · 포획의 달인",
-   "date": "11-24",
+   "date": "11-29",
    "lines": [
     "꼬리를 자르고 포획하면 카메라가 크게 움직이고 시간 제한이 있어서, 잘린 꼬리를 못 갈무리하는 경우가 많아요.",
     "순서: ① 꼬리 자르기 → ② 포획 가능 체력까지 때리기 → ③ 잘라 둔 꼬리 위에 포획용 마취총 설치하기 → ④ 바로 꼬리 갈무리하고 정산 후 탈출.",
@@ -34225,10 +34240,13 @@
     "몬스터를 잡은 뒤 화면 왼쪽 위 나가기 버튼을 누르면 「아직 갈무리가 끝나지 않았습니다. 이대로 정산하시겠습니까?」가 떠요. 「나가기」를 누르면 갈무리 없이 바로 정산돼요.",
     "@img:bn_25506_1",
     "소재가 넘치는 몬스터나, 긴급 퀘스트 · 둥지를 빨리 돌릴 때 쓰기 좋아요. 꼬리처럼 갈무리해야 들어오는 소재는 안 들어오니 주의하세요.",
-    "미도리 오의 꼬리 자르기(11/28): 꼬리를 부위 선택해 두고 미도리 오의를 쓰면 꼬리가 거의 잘린 채로 시작한대요(답변 2건)."
+    "미도리 오의 꼬리 자르기(11/28): 꼬리를 부위 선택해 두고 미도리 오의를 쓰면 꼬리가 거의 잘린 채로 시작한대요(답변 2건).",
+    "■ 11/29 추가: 「포획하세요」가 떠도 버튼이 없을 때",
+    "몬스터 체력을 깎으면 포획하라는 안내가 뜨지만, 포획 버튼이 따로 생기지 않아요. 포션을 쓰는 아이템 칸에서 포획 아이템을 골라 써야 해요. 없으면 먼저 제작하세요.",
+    "자주 쓰면 포획 아이템을 단축 칸에 등록해 두면 편해요(「포획용 마취 발사 장치 등록하기」 글 참고)."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=17821 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20299 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20372 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21656 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21569 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21543 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23673 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25506 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25560"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=17821 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20299 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20372 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21656 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21569 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21543 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23673 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25506 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25560 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26527"
   },
   {
    "id": "dc-17881",
@@ -35199,7 +35217,13 @@
     "후반으로 바뀐 뒤에도 천장은 같다는 답이 많아요 — 전설은 20판마다 1개 확정, 하루 2개라 최대 40판이에요. 30판 넘게 돌아도 안 끝나면 운이 나쁜 거래요.",
     "11/27 업데이트 날엔 낮 12시에 의뢰 보상 횟수가 한 번 더 초기화돼서 그날 2번 몫을 돌 수 있었대요(제보).",
     "■ 11/29 추가",
-    "익명의 의뢰서는 덧입기 · 코인이 나왔다고 하루치가 끝난 게 아니에요 — 경고 메시지가 뜰 때까지 돌린다는 답이 여러 개예요."
+    "익명의 의뢰서는 덧입기 · 코인이 나왔다고 하루치가 끝난 게 아니에요 — 경고 메시지가 뜰 때까지 돌린다는 답이 여러 개예요.",
+    "■ 11/29 추가 (상한 경고가 뜬 뒤)",
+    "@img:bn_26466_0",
+    "의뢰를 깨다가 화면 위에 「오늘의 전설/영웅 보수 획득 횟수가 상한에 도달했습니다 … 보장 횟수는 내일로 자동 이월됩니다!」가 뜨면 그날은 전설·영웅이 더 안 나와요. 상한은 전설 2회 · 영웅 4회예요.",
+    "이미 받아 둔 의뢰서는 사라지지 않아요. 남은 의뢰는 다음 날 05:00 이후에 깨면 돼요(답변 여러 건).",
+    "요령: 경고가 뜨기 전까지는 의뢰서 10장을 꽉 채워 두고 조건이 겹치는 걸 한 번에 여러 개씩 깨요. 경고가 뜨면 더 사지 말고 다음 날 다시 사요.",
+    "필드 몬스터를 잡다가 저절로 깨지는 건 괜찮지만, 일부러 미리 깨서 쌓아 두는 건 손해라는 의견이에요(제보)."
    ],
    "images": [
     "eq1",
@@ -35210,7 +35234,7 @@
     "bn_19428_1",
     "bn_20880_1"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=16742 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19466 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19658 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19428 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19890 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19865 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20579 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20559 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20381 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21334 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21359 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21533 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25327 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25348 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25946 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26318"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=16742 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19466 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19658 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19428 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19890 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19865 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20579 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20559 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20381 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21334 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21359 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21533 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25327 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25348 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25946 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26318 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26466 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26507"
   },
   {
    "id": "dc-19543",
@@ -36239,7 +36263,7 @@
     "몬스터·사냥"
    ],
    "title": "꼬리 소재 파밍 (그윽룡 · 자르기 · 포획 요령)",
-   "date": "11-24",
+   "date": "11-29",
    "lines": [
     "그윽룡 꼬리는 지배자 챌린지 전용이 아니에요. 보통 난이도부터 나오고, 소재는 난이도와 상관없이 떠요.",
     "파밍은 보통 난이도가 제일 편해요. 빨리 잡혀서 같은 시간에 더 많이 돌 수 있어요.",
@@ -36250,10 +36274,14 @@
     "꼬리는 몬스터마다 「파괴 가능」 부위와 「절단 가능」 부위로 나뉘어요. 파괴 · 절단하면 꼬리 소재가 1~2개 들어오고, 절단하면 잘린 꼬리를 갈무리해서 1개를 더 얻어요.",
     "파괴는 해머 같은 타격 무기로도 되지만, 절단은 절단 대미지(대검 · 태도 · 쌍검 등)로만 돼요.",
     "본체 갈무리에서는 꼬리가 거의 안 나와요. 둥지 기본 보상으로 가끔 나오는 정도예요.",
-    "꼬리 자르고 포획할 때: 포획하면 카메라가 강제로 잡혀서 잘린 꼬리를 갈무리할 시간이 빠듯해요. 섬광으로 묶어 두고 잘린 꼬리 옆까지 끌고 간 다음 거기서 함정을 깔고 포획하면 바로 갈무리할 수 있어요."
+    "꼬리 자르고 포획할 때: 포획하면 카메라가 강제로 잡혀서 잘린 꼬리를 갈무리할 시간이 빠듯해요. 섬광으로 묶어 두고 잘린 꼬리 옆까지 끌고 간 다음 거기서 함정을 깔고 포획하면 바로 갈무리할 수 있어요.",
+    "■ 11/29 추가 (하위 몬스터 · 무기별 요령)",
+    "하위 난이도 몬스터는 꼬리를 록온해서 한두 대만 쳐도 바로 잘려요. 상위 소재 때문에 딜이 너무 세서 꼬리가 잘리기 전에 잡히면 꼬리를 먼저 록온하세요(답변 여러 건).",
+    "해머는 꼬리를 못 잘라요. 참렬탄 헤비보우건으로 꼬리를 록온하고 쏘면 편하고, 대검 · 태도 · 쌍검이나 케레스도 잘 잘라요(답변 여러 건).",
+    "해머로 갈 땐 꼬리를 치고 제압만 해 주면 같이 간 미도리가 꼬리를 잘라 준다는 답도 있어요(제보)."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21122 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21598 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25822 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25835 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25792 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25790"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21122 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21598 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25822 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25835 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25792 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25790 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26458 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26508"
   },
   {
    "id": "dc-21172",
@@ -36369,10 +36397,13 @@
     "전설 미만 삽화는 백련의 증표 과제(삽화 육성)가 뜰 때 바로 채워 주는 용도로 쓰고 치워요.",
     "상 · 중 옵션 삽화도 백련의 증표를 뚫을 만큼만 강화해 두고, 옵션이 별로면 재료로 써요. 같은 옵션 두 줄 · 쌍극옵은 잠가 두는 사람이 많아요.",
     "10레벨 삽화는 합성 재료보다 레벨업 재료로 넣는 게 낫다는 제보가 있어요(다른 삽화가 8레벨까지 오른대요 · 확인 중).",
-    "→ 전설 삽화 주옵션 수치 · 단계 등수 · 세팅 요령은 「전설 삽화 주옵션 수치표」 글에 정리했어요."
+    "→ 전설 삽화 주옵션 수치 · 단계 등수 · 세팅 요령은 「전설 삽화 주옵션 수치표」 글에 정리했어요.",
+    "■ 11/29 추가 (채색 · 역회심 무기)",
+    "채색에 쓴 재화는 나중에 그 삽화를 빼고 다른 삽화로 바꿔도 돌려받지 못해요. 주옵션이 극옵이나 최소 상옵인 삽화에만 채색하고, 마스터 격투장을 몇 초 차이로 못 깨는 정도가 아니면 급하게 할 필요는 없다는 답이에요(제보).",
+    "역회심이 붙은 무기: 삽화 채색 서너 칸이면 역회심을 메울 수 있어서, 훨씬 센 무기면 써도 돼요. 다만 회심은 삽화에선 주옵션으로만 챙길 수 있어서, 비슷한 무기가 있으면 역회심 없는 쪽을 고르세요(답변 2건)."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21357 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21377 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21335 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21548 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21545 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25655 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25647 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25685"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21357 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21377 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21335 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21548 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21545 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25655 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25647 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25685 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26512 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26499"
   },
   {
    "id": "dc-21496",
@@ -36855,10 +36886,15 @@
     "7층부터 체력이 마스터 격투장급이에요. 8층은 융광종 익스트림 ★16보다 조금 쉬운 정도라는 답이 있어요.",
     "날아다니는 8층(불 · 번개)은 사냥력 1.83만 주인공 대검으로도 빨간 체력 반쯤 남기고 시간 초과가 났다는 후기예요. 섬광 · 원거리를 챙기세요.",
     "주인공으로 8층을 노리면 각인 100% + 속성별 삽화까지 어느 정도 맞춰 두라는 답이에요.",
-    "시련 원정 표시 버그(제보): 도전을 누르고 파티 편성 창에서 나오면 원정권이 줄어든 것처럼 보여도, 다시 도전해서 넘기면 정상으로 층이 올라갔대요."
+    "시련 원정 표시 버그(제보): 도전을 누르고 파티 편성 창에서 나오면 원정권이 줄어든 것처럼 보여도, 다시 도전해서 넘기면 정상으로 층이 올라갔대요.",
+    "■ 11/29 오전 추가 (안쟈나프 · 융광종 치치야크 · 불 8층)",
+    "물 8층 안쟈나프: 13랭크 무기로는 빨간 체력까지만 깎이고 끝났다는 후기가 있어요. 무기를 더 올리고 가세요.",
+    "물 해머 12강으로 깬 요령: 턱(머리)만 계속 쳐요. 기절하면 머리를 크게 흔들어서 빅뱅이 잘 안 맞으니, 빅뱅은 포기하고 턱만 때리래요(제보).",
+    "8층 융광종 치치야크는 대검으로 특히 힘들다는 후기가 많아요. 케레스(용 쌍검)로는 2분 넘게 걸린 적이 없다는 답이 있어요 — 2돌에 60~70레벨만 돼도 충분하대요(제보).",
+    "불 8층은 덜 키운 루카로 깼다는 후기가 있어요. 마지막에 브레스를 맞고 수레를 타도, 그 전에 잡은 판정이 나면 그 자리에서 일어나 클리어돼요(제보)."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25518 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25189 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25492 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25496 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25435 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25441 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25474 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25434 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25168 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25426 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25048 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25522 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25450 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25812 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25839 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25817 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25854 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25930 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25954 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26028 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26029 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26236 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26376 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26416 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26398 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26420 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26448"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25518 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25189 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25492 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25496 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25435 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25441 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25474 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25434 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25168 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25426 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25048 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25522 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25450 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25812 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25839 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25817 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25854 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25930 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25954 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26028 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26029 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26236 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26376 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26416 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26398 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26420 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26448 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26463 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26455 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26467"
   },
   {
    "id": "dc-25499",
@@ -37132,6 +37168,25 @@
    ],
    "images": [],
    "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26447 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26441"
+  },
+  {
+   "id": "dc-26524",
+   "cat": [
+    "채집·탐색"
+   ],
+   "title": "지도 밖 미공개 지역 (??? · 용암 바위산)",
+   "date": "11-29",
+   "lines": [
+    "■ 한눈에 보기",
+    "아직 열리지 않은 지역을 지도 밖으로 날아가서 찍은 화면이에요. 지도에는 「???」로만 떠요. 아직 출시 전 · 이름/출시일 확인 중이에요.",
+    "@img:bn_26524_0",
+    "위치: 「사막 오아시스」 · 「도나타다」가 있는 지역 동쪽(오른쪽) 빈 지도 쪽이에요. 조사 여정 중에 활공해서 넘어간 화면이에요.",
+    "@img:bn_26524_1",
+    "회색 바위산 사이로 붉은 용암 줄기가 흐르는 지형이 보여요. 설산이냐 화산이냐는 의견이 갈려서, 정식 공개 전까진 확인 중이에요.",
+    "정식으로 열리기 전 지역이라 들어가도 몬스터나 채집물은 없어요. 공식 공지가 나오면 이 글을 고칠게요."
+   ],
+   "images": [],
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26524"
   }
  ],
  "sim": {
