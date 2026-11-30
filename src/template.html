@@ -1704,9 +1704,9 @@ async function joinApi(method,body,qs=''){
   const j=await r.json().catch(()=>({})); if(!r.ok) throw Object.assign(new Error(j.error||r.status),{code:j.error||r.status}); return j;
 }
 const fmtT=ms=>{const d=new Date(ms);return `${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;};
-// 백련의 증표 단계 (높은 순). 산맥·전승·백전연마는 국내 공지·커뮤니티 표기, 나머지는 GameWith 한국어판 표기
-const JBADGE=[['산맥을 넘는 폭풍',['Ⅱ 이상','Ⅰ']],['전승의 여행자',['Ⅳ','Ⅲ','Ⅱ','Ⅰ']],['괴성으로 전해지는 거장',['Ⅳ','Ⅲ','Ⅱ','Ⅰ']],['백전연마의 사범',['Ⅳ','Ⅲ','Ⅱ','Ⅰ']],['역전의 달인',['Ⅳ','Ⅲ','Ⅱ','Ⅰ']],['중견 개척자',['Ⅳ','Ⅲ','Ⅱ','Ⅰ']],['노련한 탐험가',['Ⅳ','Ⅲ','Ⅱ','Ⅰ']],['믿음직한 선배',['Ⅳ','Ⅲ','Ⅱ','Ⅰ']],['초보 모험가',['Ⅳ','Ⅲ','Ⅱ','Ⅰ']],['신입 모험가',['Ⅳ','Ⅲ','Ⅱ']]];
-const jBadgeOpts=()=>'<option value="">단계를 골라 주세요</option>'+JBADGE.map(([n,l],i)=>`<optgroup label="${10-i}. ${n}">${l.map(x=>`<option value="${n} ${x}">${n} ${x}</option>`).join('')}</optgroup>`).join('');
+// 백련의 증표 단계 (높은 순). 게임 표기로 확인된 이름만 넣어요. 아래 단계는 확인되면 추가
+const JBADGE=[['산맥을 넘는 폭풍',['Ⅱ 이상','Ⅰ']],['전승의 여행자',['Ⅳ','Ⅲ','Ⅱ','Ⅰ']]];
+const jBadgeOpts=()=>'<option value="">단계를 골라 주세요</option>'+JBADGE.map(([n,l])=>`<optgroup label="${n}">${l.map(x=>`<option value="${n} ${x}">${n} ${x}</option>`).join('')}</optgroup>`).join('')+'<option value="전승의 여행자 아래">전승의 여행자보다 아래</option>';
 function joinList(){
   if(!onNetlify()) return `<p class="cat" style="margin:0">신청 현황은 공략집 사이트에서 볼 수 있어요 → <a href="${SITE}/#join" target="_blank" rel="noopener">${SITE.replace('https://','')}</a></p>`;
   if(JOIN.err) return `<p class="jmsg err" style="margin:0">${esc(JOIN.err)}</p>`;
