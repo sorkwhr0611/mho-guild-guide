@@ -253,7 +253,10 @@ export async function onRequest({ request: req, env }) {
       const pw = Math.max(...Object.values(cp)); // 전체 사냥력 = 제일 센 캐릭터
       const hw = [...new Set((Array.isArray(b.hw) ? b.hw : []).map((x) => clip(x, 10)).filter((x) => WEAPONS.includes(x)))];
       const he = [...new Set((Array.isArray(b.he) ? b.he : []).map((x) => clip(x, 4)).filter((x) => ELEMS.includes(x)))];
-      team.prof[m.id] = { pw, ch, cp, hw, he, at: Date.now() };
+      // 주인공 무기-속성 조합 [[무기, 속성], ...]
+      const hs = [];
+      (Array.isArray(b.hs) ? b.hs : []).slice(0, 16).forEach((x) => { if (!Array.isArray(x)) return; const w = clip(x[0], 10), e = clip(x[1], 4); if (WEAPONS.includes(w) && ELEMS.includes(e) && !hs.some((y) => y[0] === w && y[1] === e)) hs.push([w, e]); });
+      team.prof[m.id] = { pw, ch, cp, hw, he, hs, at: Date.now() };
     }
     team.at = Date.now();
     await store.setJSON("team", team);

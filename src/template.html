@@ -1087,7 +1087,7 @@ header .kakao{grid-row:1;grid-column:2}
 .gwddb{width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px;font:inherit;font-size:13px;padding:5px 8px;border-radius:7px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;text-align:left}
 .gwddb::after{content:'▾';color:var(--muted)}.gwddb .cat{font-size:12.5px}.gwddb b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
 .gwddp{position:absolute;right:0;top:calc(100% + 4px);z-index:20;width:min(260px,80vw);display:grid;gap:6px;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--panel);box-shadow:0 8px 24px rgba(0,0,0,.18)}
-.gwddp[hidden]{display:none}
+.gwddp[hidden]{display:none}.gwlist{display:flex;flex-wrap:wrap;gap:6px}.gwpair{display:inline-flex;align-items:center;gap:4px;font-size:13.5px;font-weight:700;padding:4px 6px 4px 10px;border-radius:99px;background:var(--accent-soft);color:var(--accent)}.gwpair button{font:inherit;font-size:12px;border:0;background:none;color:inherit;cursor:pointer;padding:0 4px}.gwadd{justify-self:start}
 .gadv .gtw{gap:4px}.gadv .gwb{font-size:12.5px;padding:3px 9px}
 .gtc.gtc2x{grid-template-rows:none;align-content:start}
 .gpml{list-style:none;margin:0!important;padding:0!important;display:grid;gap:4px}.gpml>li::before{display:none}
@@ -1947,6 +1947,8 @@ const GPICK=['미도리','스티리아','프레야']; /* 픽업 캐릭터: 같�
 const GPW=[1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2];const gpwL=v=>v<=1.5?'1.5만↓':v>=2.2?'2.2만↑':v.toFixed(1)+'만';
 const gbrL=x=>x===0?'명함':x+'돌';
 const GEL=['불','물','번개','얼음','용'];
+/* 주인공 무기-속성 조합 (예전 저장분은 무기×속성으로 풀어요) */
+const gHS=pf=>pf&&Array.isArray(pf.hs)&&pf.hs.length?pf.hs:(pf?(pf.hw||[]).flatMap(w=>((pf.he||[]).length?pf.he:['']).map(e=>[w,e])):[]);
 const GWS={'헤비보우건':'헤보','차지액스':'차액'};const gws=w=>GWS[w]||w;
 const GADV=()=>{const B=(D.builds||[]).filter(b=>b.group==='adv');const L=B.map(b=>({n:b.name,w:b.type||'',e:b.elem||''}));if(!L.some(x=>x.n==='헤이즈'))L.push({n:'헤이즈',w:'',e:''});
   const rk=x=>GPICK.includes(x.n)?0:1;return L.sort((a,b)=>rk(a)-rk(b));};
@@ -1954,7 +1956,7 @@ const gPin={get:pid=>{try{return (JSON.parse(sessionStorage.getItem('mho-tpin')|
   set:(pid,v)=>{try{const o=JSON.parse(sessionStorage.getItem('mho-tpin')||'{}');if(v)o[pid]=v;else delete o[pid];sessionStorage.setItem('mho-tpin',JSON.stringify(o));}catch(e){}}};
 /* 한 사람이 고를 수 있는 (캐릭터, 무기) 목록 */
 function gOpts(pf){if(!pf)return [];const A=Object.fromEntries(GADV().map(x=>[x.n,x]));const out=[];
-  Object.entries(pf.ch||{}).forEach(([c,br])=>{const pw=(pf.cp||{})[c]||pf.pw||0;if(c==='주인공'){const es=(pf.he||[]).length?pf.he:[''];(pf.hw||[]).forEach(w=>es.forEach(e=>out.push({c,w,e,br,pw})));}else{const a=A[c];if(a&&a.w)out.push({c,w:a.w,e:a.e,br,pw});}});return out;}
+  Object.entries(pf.ch||{}).forEach(([c,br])=>{const pw=(pf.cp||{})[c]||pf.pw||0;if(c==='주인공')gHS(pf).forEach(([w,e])=>out.push({c,w,e,br,pw}));else{const a=A[c];if(a&&a.w)out.push({c,w:a.w,e:a.e,br,pw});}});return out;}
 /* 고정 규칙: 픽업 > 그 외 모험가 > 주인공, 캐릭터 사냥력·돌파 높을수록, 약점 속성이면 더 위 */
 const gScore=(o,r)=>(GPICK.includes(o.c)?30:o.c==='주인공'?10:20)+o.br*2+Math.round(((o.pw||1.5)-1.5)*30)+(o.e&&r&&o.e===r.weak?15:0);
 const gKey=o=>o?o.c+'|'+o.w+(o.c==='주인공'&&o.e?'|'+o.e:''):'';
@@ -1998,7 +2000,7 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
   const meBox=`<div class="gtme" id="gtme"><b class="gh3" style="margin:0">🙋 내 정보 <small class="cat">처음 한 번만 · 바뀌면 다시 저장</small></b>
     <p class="cat gnote">가진 캐릭터마다 <b>돌파와 투력</b>을 골라 두면, 매주 길드전 몬스터에 맞춰 <b>라운드별로 쓸 캐릭터·무기를 자동 추천</b>해요. 예전 「역할(돌격·교란·지원)」 입력은 초기화됐어요. 다시 입력해 주세요.</p>
     <div class="gtf2">${nickInput('gtnick')}</div>
-    <div class="gadvs"><div class="gadv own" data-adv="주인공"><div class="gadh">${PHT('주인공','gci')}<b>주인공</b><small class="cat">무기·속성 자유</small></div><div class="gcpw">${cpSel('주인공')}<div class="gwdd"><button type="button" class="gwddb" id="gwddb" aria-expanded="false" aria-haspopup="true"><span class="cat">무기·속성</span><b id="gwddv">—</b></button><div class="gwddp" id="gwddp" hidden><small class="cat">무기 (여러 개)</small><div class="gtw">${GWPN.map(w=>`<button type="button" class="gwb gwh${myP&&(myP.hw||[]).includes(w)?' on':''}" data-w="${w}" aria-pressed="${!!(myP&&(myP.hw||[]).includes(w))}">${w}</button>`).join('')}</div><small class="cat">속성 (여러 개)</small><div class="gtw">${GEL.map(e=>`<button type="button" class="gwb gwe${myP&&(myP.he||[]).includes(e)?' on':''}" data-e="${e}" aria-pressed="${!!(myP&&(myP.he||[]).includes(e))}">${ic(e)}${e}</button>`).join('')}</div><button type="button" class="gbtn2 gwddok" id="gwddok">다 골랐어요</button></div></div></div>${brRow('주인공')}</div>${adv.map(advCard).join('')}</div>
+    <div class="gadvs"><div class="gadv own" data-adv="주인공"><div class="gadh">${PHT('주인공','gci')}<b>주인공</b><small class="cat">무기·속성 자유</small></div><div class="gcpw">${cpSel('주인공')}<div class="gwdd"><button type="button" class="gwddb" id="gwddb" aria-expanded="false" aria-haspopup="true"><span class="cat">무기·속성</span><b id="gwddv">—</b></button><div class="gwddp" id="gwddp" hidden><small class="cat">① 무기 하나</small><div class="gtw">${GWPN.map(w=>`<button type="button" class="gwb gwh" data-w="${w}" aria-pressed="false">${w}</button>`).join('')}</div><small class="cat">② 속성 하나</small><div class="gtw">${GEL.map(e=>`<button type="button" class="gwb gwe" data-e="${e}" aria-pressed="false">${ic(e)}${e}</button>`).join('')}</div><button type="button" class="gbtn gwadd" id="gwadd">＋ 이 조합 추가</button><small class="cat">추가한 조합 (여러 개 가능)</small><div class="gwlist" id="gwhsl"></div><button type="button" class="gbtn2 gwddok" id="gwddok">다 골랐어요</button></div></div></div>${brRow('주인공')}</div>${adv.map(advCard).join('')}</div>
     <div class="gtb"><button type="button" class="gbtn" id="gtsave">내 정보 저장</button><button type="button" class="gbtn2" id="gtabs">${md(wk)} 불참</button><button type="button" class="gbtn2" id="gtback">불참 취소</button>${myP?'<button type="button" class="gbtn2" id="gtclr">내 정보 지우기</button>':''}</div>
     <div class="jmsg" id="gtmsg" role="status">${me?`${esc(me.name)} · ${myP?`저장됨: 사냥력 ${gpwL(myP.pw)} · 캐릭터 ${Object.keys(myP.ch).length}명`:'아직 정보를 안 적었어요'}${A.has(me.id)?` · ${md(wk)} 불참으로 표시됨`:''}`:''}</div></div>`;
   const unlocked=p=>GUILD.admin||!!gPin.get(p.id);
@@ -2030,12 +2032,17 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
   /* 내 정보 입력 */
   const box=$('gtme');
   const fill=pf=>{box.querySelectorAll('.gbr').forEach(g=>{const v=pf&&pf.ch?pf.ch[g.dataset.ch]:undefined;g.querySelectorAll('button').forEach(b=>{const on=b.dataset.v===''?v===undefined:+b.dataset.v===v;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});g.closest('.gadv').classList.toggle('own',g.dataset.ch==='주인공'||v!==undefined);});
-    box.querySelectorAll('.gwh').forEach(b=>{const on=!!pf&&(pf.hw||[]).includes(b.dataset.w);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});box.querySelectorAll('.gwe').forEach(b=>{const on=!!pf&&(pf.he||[]).includes(b.dataset.e);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});hwLab();box.querySelectorAll('[data-cp]').forEach(x=>{const v=pf&&pf.cp?pf.cp[x.dataset.cp]:undefined;x.value=v!==undefined?String(v):'';});};
+    GUILD.hs=gHS(pf).map(x=>x.slice());hwLab();box.querySelectorAll('[data-cp]').forEach(x=>{const v=pf&&pf.cp?pf.cp[x.dataset.cp]:undefined;x.value=v!==undefined?String(v):'';});};
   {const ni=$('gtnick');if(ni)ni.oninput=()=>{const m=GUILD.roster.find(x=>gnorm(x.name)===gnorm(ni.value.trim()));if(!m)return;const pf=profs[m.id];fill(pf);
     msg(`${m.name} · ${pf?`저장됨: 사냥력 ${gpwL(pf.pw)} · 캐릭터 ${Object.keys(pf.ch).length}명`:'아직 정보를 안 적었어요'}${A.has(m.id)?` · ${md(wk)} 불참으로 표시됨`:''}`);};}
     box.querySelectorAll('.gbr button').forEach(b=>b.onclick=()=>{const g=b.parentElement;g.querySelectorAll('button').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});g.closest('.gadv').classList.toggle('own',g.dataset.ch==='주인공'||b.dataset.v!=='');});
-  const hwLab=()=>{const v=[...box.querySelectorAll('.gwh.on')].map(b=>gws(b.dataset.w)),e=[...box.querySelectorAll('.gwe.on')].map(b=>b.dataset.e);$('gwddv').textContent=(v.length?v.join('·'):'무기 —')+' / '+(e.length?e.join('·'):'속성 —');};hwLab();
-  box.querySelectorAll('.gwh,.gwe').forEach(b=>b.onclick=()=>{const on=!b.classList.contains('on');b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);hwLab();});
+  const hwLab=()=>{const L=GUILD.hs||[];$('gwddv').textContent=L.length?gws(L[0][0])+'-'+L[0][1]+(L.length>1?` 외 ${L.length-1}`:''):'—';$('gwddb').title=L.map(([w,e])=>w+'-'+e).join(', ');
+    $('gwhsl').innerHTML=L.length?L.map(([w,e],i)=>`<span class="gwpair">${esc(w)} - ${ic(e)}${esc(e)}<button type="button" data-hsx="${i}" aria-label="${esc(w)} ${esc(e)} 빼기">✕</button></span>`).join(''):'<span class="cat">아직 없어요. 위에서 무기와 속성을 하나씩 고르고 「추가」를 눌러요.</span>';
+    $('gwhsl').querySelectorAll('[data-hsx]').forEach(b=>b.onclick=e=>{e.stopPropagation();GUILD.hs.splice(+b.dataset.hsx,1);hwLab();});};
+  GUILD.hs=gHS(myP).map(x=>x.slice());hwLab();
+  box.querySelectorAll('.gwh,.gwe').forEach(b=>b.onclick=()=>{const k=b.classList.contains('gwh')?'.gwh':'.gwe';box.querySelectorAll(k).forEach(x=>{const on=x===b&&!b.classList.contains('on');x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});});
+  $('gwadd').onclick=()=>{const w=box.querySelector('.gwh.on'),e=box.querySelector('.gwe.on');if(!w||!e){alert('무기와 속성을 하나씩 골라 주세요.');return;}
+    const pr=[w.dataset.w,e.dataset.e];if(!GUILD.hs.some(x=>x[0]===pr[0]&&x[1]===pr[1]))GUILD.hs.push(pr);box.querySelectorAll('.gwh.on,.gwe.on').forEach(x=>{x.classList.remove('on');x.setAttribute('aria-pressed',false);});hwLab();};
   {const bt=$('gwddb'),pn=$('gwddp');const tog=o=>{pn.hidden=!o;bt.setAttribute('aria-expanded',o);};bt.onclick=e=>{e.stopPropagation();tog(pn.hidden);};pn.onclick=e=>e.stopPropagation();
     if(GUILD._gwddDoc)document.removeEventListener('click',GUILD._gwddDoc);GUILD._gwddDoc=()=>{const p2=document.getElementById('gwddp');if(p2&&!p2.hidden){p2.hidden=true;const b2=document.getElementById('gwddb');if(b2)b2.setAttribute('aria-expanded',false);}};document.addEventListener('click',GUILD._gwddDoc);
     bt.onkeydown=e=>{if(e.key==='Escape')tog(false);};$('gwddok').onclick=()=>tog(false);}
@@ -2043,12 +2050,11 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
     try{const j=await guildApi('POST',Object.assign({nickname:nick},body));apply(j);paintTeam();msg(ok);return true;}catch(e){msg(gmsg(e));return false;}};
   $('gtsave').onclick=()=>{
     const ch={};box.querySelectorAll('.gbr').forEach(g=>{const b=g.querySelector('button.on');if(b&&b.dataset.v!=='')ch[g.dataset.ch]=+b.dataset.v;});
-    const hw=[...box.querySelectorAll('.gwh.on')].map(b=>b.dataset.w);const he=[...box.querySelectorAll('.gwe.on')].map(b=>b.dataset.e);const cp={};box.querySelectorAll('[data-cp]').forEach(x=>{if(x.value!==''&&ch[x.dataset.cp]!==undefined)cp[x.dataset.cp]=+x.value;});
-    if(ch['주인공']!==undefined&&!hw.length){msg('주인공으로 쓸 무기를 하나 이상 골라 주세요. (투력 옆 「무기·속성」)');return;}
-    if(ch['주인공']!==undefined&&!he.length){msg('주인공 속성을 하나 이상 골라 주세요. (투력 옆 「무기·속성」)');return;}
+    const hs=(GUILD.hs||[]).filter(x=>x[1]);const hw=[...new Set(hs.map(x=>x[0]))];const he=[...new Set(hs.map(x=>x[1]))];const cp={};box.querySelectorAll('[data-cp]').forEach(x=>{if(x.value!==''&&ch[x.dataset.cp]!==undefined)cp[x.dataset.cp]=+x.value;});
+    if(ch['주인공']!==undefined&&!hs.length){msg('주인공 무기-속성 조합을 하나 이상 추가해 주세요. (투력 옆 「무기·속성」)');return;}
     if(!Object.keys(ch).length){msg('가진 캐릭터의 돌파를 하나 이상 체크해 주세요.');return;}
     const miss=Object.keys(ch).filter(c=>cp[c]===undefined);if(miss.length){msg(`투력을 골라 주세요: ${miss.join(', ')}`);const x=box.querySelector(`[data-cp="${miss[0]}"]`);if(x){x.focus();x.scrollIntoView({block:'center'});}return;}
-    send({action:'team.prof',ch,cp,hw,he},'내 정보를 저장했어요 ✓ 파티 표에 무기 추천이 떠요.');};
+    send({action:'team.prof',ch,cp,hw,he,hs},'내 정보를 저장했어요 ✓ 파티 표에 무기 추천이 떠요.');};
   $('gtabs').onclick=()=>send({action:'team.abs',date:wk,on:true},`${md(wk)} 불참으로 표시했어요. 파장이 볼 수 있어요.`);
   $('gtback').onclick=()=>send({action:'team.abs',date:wk,on:false},'불참 표시를 지웠어요 ✓');
   if($('gtclr'))$('gtclr').onclick=()=>{if(confirm('저장된 내 정보를 지울까요?'))send({action:'team.prof',clear:true},'내 정보를 지웠어요');};
