@@ -299,6 +299,12 @@ export async function onRequest({ request: req, env }) {
   // 파장 권한 (파티 비밀번호 또는 길마): check · 라운드별 무기 바꾸기(pick) · 파티원 넣고 빼기(mem)
   if (act === "team.lead") {
     const team = await getTeam();
+    // 비밀번호만으로 내 파티 찾기 (파장 모드 들어가기)
+    if (String(b.op || "") === "who") {
+      const pt = (team.parties || []).find((x) => pinOf(team, x) === clip(b.pin, 8));
+      if (!pt) return err("pin", 403);
+      return json({ ok: true, pid: pt.id, name: pt.name });
+    }
     const pt = (team.parties || []).find((x) => x.id === clip(b.pid, 20));
     if (!pt) return err("not_found", 404);
     if (!isAdmin && !(clip(b.pin, 8) === pinOf(team, pt))) return err("pin", 403);
