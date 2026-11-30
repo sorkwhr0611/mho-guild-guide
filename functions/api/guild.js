@@ -8,6 +8,8 @@ const ADMIN_HASH = "af7f1a19a732de19eaae3eff4946ddad736ab5d5f64fdb7a965212a11972
 const MAX_POLLS = 100, MAX_OPTS = 20, MAX_ROSTER = 300, KEEP_ATT = 26, MAX_PARTIES = 40;
 const ROLES = ["atk", "dis", "sup", "dps", "any"]; // 돌격형 · 교란형 · 지원형 (dps·any는 예전 값)
 const WEAPONS = ["대검", "태도", "쌍검", "랜스", "해머", "헤비보우건", "활", "차지액스"];
+const PW = [1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2]; // 사냥력(만) 구간: 1.5 = 1.5만 이하, 2.2 = 2.2만 이상
+const MAX_CM = 60;
 
 const json = (body, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
@@ -27,6 +29,8 @@ function lastSaturday(now = Date.now()) {
 const activeOn = (m, d) => (!m.from || m.from <= d) && (!m.to || d < m.to);
 // 다음 주 토요일까지는 미리 만들어 둘 수 있어요
 const nextSaturday = () => new Date(new Date(lastSaturday() + "T00:00:00Z").getTime() + 7 * 864e5).toISOString().slice(0, 10);
+// 파티 비밀번호: 따로 정하지 않았으면 1파티 0000, 2파티 1111 … 6파티 5555
+const pinOf = (team, pt) => pt.pin || String(Math.max(0, (team.parties || []).indexOf(pt)) % 10).repeat(4);
 const isSat = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && new Date(d + "T00:00:00Z").getUTCDay() === 6;
 
 function pollView(p, admin) {
@@ -63,10 +67,15 @@ export async function onRequest({ request: req, env }) {
   const getTeam = async () => (await store.get("team", { type: "json" })) || { size: 4, roles: {}, parties: [] };
   const getAbs = async (d) => (await store.get("abs:" + d, { type: "json" })) || { date: d, ids: [] };
   const teamWeeks = () => [...new Set([lastSaturday(), nextSaturday()])];
+  // 주별 파티 계획: 파장이 바꾼 무기(picks) · 단원 확인(ack) · 파티별 댓글(cm)
+  const getPlan = async (d) => (await store.get("tplan:" + d, { type: "json" })) || { date: d, picks: {}, ack: {}, cm: {} };
   const teamView = async () => {
-    const [team, ...abs] = await Promise.all([getTeam(), ...teamWeeks().map(getAbs)]);
-    const a = {}; abs.forEach((x) => (a[x.date] = x.ids));
-    return { team, abs: a };
+    const W = teamWeeks();
+    const [team, ...rest] = await Promise.all([getTeam(), ...W.map(getAbs), ...W.map(getPlan)]);
+    const a = {}, plan = {}; rest.slice(0, W.length).forEach((x) => (a[x.date] = x.ids)); rest.slice(W.length).forEach((x) => (plan[x.date] = x));
+    // 파티 비밀번호는 길마에게만 보여요
+    const t = isAdmin ? { ...team, parties: (team.parties || []).map((p) => ({ ...p, pin: pinOf(team, p) })) } : { ...team, parties: (team.parties || []).map(({ pin, ...p }) => p) };
+    return { team: t, abs: a, plan };
   };
 
   if (req.method === "GET") {
@@ -74,7 +83,7 @@ export async function onRequest({ request: req, env }) {
     const keys = blobs.map((b) => b.key).sort().slice(-KEEP_ATT);
     const att = {};
     (await Promise.all(keys.map((k) => store.get(k, { type: "json" })))).filter(Boolean).forEach((a) => (att[a.date] = a.present));
-    return json({ admin: isAdmin, saturday: lastSaturday(), roster: roster.members, polls: polls.map((p) => pollView(p, isAdmin)), att, team: tv.team, abs: tv.abs });
+    return json({ admin: isAdmin, saturday: lastSaturday(), roster: roster.members, polls: polls.map((p) => pollView(p, isAdmin)), att, team: tv.team, abs: tv.abs, plan: tv.plan });
   }
   if (req.method !== "POST") return err("method", 405);
 
@@ -225,7 +234,95 @@ export async function onRequest({ request: req, env }) {
     await store.setJSON("abs:" + d, a);
     return json({ ok: true, ...(await teamView()), me: m.id });
   }
-  // 파티 저장 (길마만): parties = [{ id, name, leader, members: [단원 id] }]
+  // 내 정보 (최초 1회): 사냥력 구간 · 보유 캐릭터별 돌파(0~4) · 주인공 무기
+  if (act === "team.prof") {
+    const m = inRoster(b.nickname);
+    if (!m || !m.id) return err(norm(b.nickname) ? "not_member" : "nickname");
+    const team = await getTeam();
+    team.prof = team.prof || {};
+    if (b.clear) delete team.prof[m.id];
+    else {
+      const pw = Number(b.pw);
+      if (!PW.includes(pw)) return err("pw");
+      const ch = {};
+      Object.entries(b.ch && typeof b.ch === "object" ? b.ch : {}).slice(0, 40).forEach(([k, v]) => { const n = clip(k, 12), x = parseInt(v, 10); if (n && x >= 0 && x <= 4) ch[n] = x; });
+      if (!Object.keys(ch).length) return err("chars");
+      const hw = [...new Set((Array.isArray(b.hw) ? b.hw : []).map((x) => clip(x, 10)).filter((x) => WEAPONS.includes(x)))];
+      team.prof[m.id] = { pw, ch, hw, at: Date.now() };
+    }
+    team.at = Date.now();
+    await store.setJSON("team", team);
+    return json({ ok: true, ...(await teamView()), me: m.id });
+  }
+  // 이번 주 파티 확인 체크: 단원명부 닉네임으로 누구나
+  if (act === "team.ack") {
+    const m = inRoster(b.nickname);
+    if (!m || !m.id) return err(norm(b.nickname) ? "not_member" : "nickname");
+    const d = clip(b.date, 10);
+    if (!teamWeeks().includes(d)) return err("date");
+    const pl = await getPlan(d);
+    if (b.on === false) delete pl.ack[m.id]; else pl.ack[m.id] = Date.now();
+    await store.setJSON("tplan:" + d, pl);
+    return json({ ok: true, ...(await teamView()), me: m.id });
+  }
+  // 파티 댓글: 단원명부 닉네임으로 누구나 쓰고, 지우기는 길마 · 그 파티 파장(비밀번호)
+  if (act === "team.cm" || act === "team.cmdel") {
+    const d = clip(b.date, 10);
+    if (!teamWeeks().includes(d)) return err("date");
+    const team = await getTeam();
+    const pt = (team.parties || []).find((x) => x.id === clip(b.pid, 20));
+    if (!pt) return err("not_found", 404);
+    const pl = await getPlan(d);
+    const L = (pl.cm[pt.id] = pl.cm[pt.id] || []);
+    if (act === "team.cm") {
+      const m = inRoster(b.nickname);
+      if (!m) return err(norm(b.nickname) ? "not_member" : "nickname");
+      const text = clip(b.text, 200);
+      if (!text) return err("text");
+      L.push({ id: uid("c"), at: Date.now(), nick: m.name, text });
+      if (L.length > MAX_CM) L.splice(0, L.length - MAX_CM);
+    } else {
+      if (!isAdmin && !(clip(b.pin, 8) === pinOf(team, pt))) return err("pin", 403);
+      pl.cm[pt.id] = L.filter((c) => c.id !== clip(b.id, 40));
+    }
+    await store.setJSON("tplan:" + d, pl);
+    return json({ ok: true, ...(await teamView()) });
+  }
+  // 파장 권한 (파티 비밀번호 또는 길마): check · 라운드별 무기 바꾸기(pick) · 파티원 넣고 빼기(mem)
+  if (act === "team.lead") {
+    const team = await getTeam();
+    const pt = (team.parties || []).find((x) => x.id === clip(b.pid, 20));
+    if (!pt) return err("not_found", 404);
+    if (!isAdmin && !(clip(b.pin, 8) === pinOf(team, pt))) return err("pin", 403);
+    const op = String(b.op || "");
+    if (op === "check") return json({ ok: true });
+    if (op === "pick") {
+      const d = clip(b.date, 10);
+      if (!teamWeeks().includes(d)) return err("date");
+      const n = String(parseInt(b.n, 10) || 0), mid = clip(b.mid, 40);
+      if (!(+n >= 1 && +n <= 8) || !pt.members.includes(mid)) return err("pick");
+      const pl = await getPlan(d);
+      const P = (pl.picks[pt.id] = pl.picks[pt.id] || {});
+      const R = (P[n] = P[n] || {});
+      const opt = clip(b.opt, 30);
+      if (opt) R[mid] = opt; else delete R[mid];
+      await store.setJSON("tplan:" + d, pl);
+      return json({ ok: true, ...(await teamView()) });
+    }
+    if (op === "mem") {
+      const size = Math.max(2, Math.min(4, team.size || 4));
+      const ok = new Set(roster.members.filter((m) => !m.to || m.to > lastSaturday()).map((m) => m.id));
+      const other = new Set(team.parties.filter((x) => x.id !== pt.id).flatMap((x) => x.members));
+      const ms = [...new Set((Array.isArray(b.members) ? b.members : []).map((x) => clip(x, 40)))].filter((x) => ok.has(x) && !other.has(x)).slice(0, size);
+      pt.members = ms;
+      if (pt.leader && !ms.includes(pt.leader)) pt.leader = null;
+      team.at = Date.now();
+      await store.setJSON("team", team);
+      return json({ ok: true, ...(await teamView()) });
+    }
+    return err("action");
+  }
+  // 파티 저장 (길마만): parties = [{ id, name, leader, members: [단원 id], pin }]
   if (act === "team.save") {
     if (!isAdmin) return err("forbidden", 403);
     const team = await getTeam();
@@ -235,7 +332,10 @@ export async function onRequest({ request: req, env }) {
     const parties = (Array.isArray(b.parties) ? b.parties : []).slice(0, MAX_PARTIES).map((p, i) => {
       const members = (Array.isArray(p.members) ? p.members : []).map((x) => clip(x, 40)).filter((x) => ok.has(x) && !used.has(x) && used.add(x)).slice(0, size);
       const leader = members.includes(clip(p.leader, 40)) ? clip(p.leader, 40) : null;
-      return { id: clip(p.id, 20) || uid("t"), name: clip(p.name, 20) || `${i + 1}파티`, leader, members };
+      const id = clip(p.id, 20) || uid("t");
+      const old = (team.parties || []).find((x) => x.id === id);
+      const pin = /^\d{4}$/.test(String(p.pin || "")) ? String(p.pin) : (old && old.pin) || String(i % 10).repeat(4); // 기본: 1파티 0000, 2파티 1111 …
+      return { id, name: clip(p.name, 20) || `${i + 1}파티`, leader, members, pin };
     });
     team.size = size; team.parties = parties; team.at = Date.now();
     await store.setJSON("team", team);
