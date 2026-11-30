@@ -2405,7 +2405,7 @@ function renderJoin(){
    <form id="joinf" autocomplete="on">
     <p hidden><label>비워 두세요 <input name="website" tabindex="-1"></label></p>
     <div class="jline" role="radiogroup" aria-label="신청 줄 고르기"><input type="hidden" name="line" value="fast">
-     <button type="button" class="jlc" data-line="fast" aria-pressed="true"><span class="jlt">🚀 우선 검토 줄</span><small>길드전 참여가 목적이고 조건을 갖췄다면 · 가입 검토가 빨라요</small><ul><li>길드전 매주 참여</li><li>사냥력 1.7만 이상</li><li>백련의 증표 「산맥을 넘는 폭풍」</li><li>픽업 SSR 2돌 이상</li></ul></button>
+     <button type="button" class="jlc" data-line="fast" aria-pressed="true"><span class="jlt">🚀 우선 검토 줄</span><small>길드전 참여가 목적이고 조건을 갖췄다면 · 가입 검토가 빨라요</small><ul><li>길드전 매주 참여</li><li>사냥력 1.7만 이상</li><li>백련의 증표 「산맥을 넘는 폭풍」</li><li>캐릭터 2돌 이상 <small>(모험가 포함)</small></li></ul></button>
      <button type="button" class="jlc" data-line="basic" aria-pressed="false"><span class="jlt">🌱 기본 줄</span><small>조건과 상관없이 · 자리가 나는 대로 순서대로 받아요</small><ul><li>길드전 최대한 참여</li></ul></button>
     </div>
     <label class="jf"><span>게임 닉네임 <b>*</b> <small>(연락은 이 닉네임으로 게임 안에서 드려요)</small></span><input name="nickname" required maxlength="24" placeholder="예) 퇴근후한판 (실명 말고 게임 닉네임)"></label>
@@ -2419,7 +2419,7 @@ function renderJoin(){
      <label class="jf"><span>현재 백련의 증표 <b>*</b></span><input name="badge" maxlength="30" list="jbadges" autocomplete="off" placeholder="골라 주세요 · 직접 적어도 돼요"></label>
     </div>
     <label class="jf jbasic"><span>현재 백련의 증표 <b>*</b></span><input name="badge_b" maxlength="30" list="jbadges" autocomplete="off" placeholder="골라 주세요 · 직접 적어도 돼요"></label><datalist id="jbadges">${JBADGE.map(n=>`<option value="${n}">`).join('')}</datalist>
-    <label class="jf jfast"><span>캐릭터 돌파 현황 <b>*</b></span><input name="breaks" maxlength="80" placeholder="예) 미도리 2돌, 프레야 1돌, 케레스 풀돌"></label>
+    <label class="jf jfast"><span>캐릭터 돌파 현황 <b>*</b></span><input name="breaks" maxlength="80" placeholder="예) 모험가 2돌, 미도리 1돌"></label>
     <p class="jwarn" id="jwarn" hidden></p>
     <div class="jf"><span>길드전 참여 <b>*</b> <small>(매주 토요일 20:15)</small></span><div class="jgw" role="radiogroup" aria-label="길드전 참여"><label class="jchk"><input type="radio" name="gwar" value="weekly"> <span>🛡️ <b>매주 참여</b>할게요</span></label><label class="jchk"><input type="radio" name="gwar" value="some"> <span>🙏 매주는 어려워요 <small>(되는 날 참여)</small></span></label></div></div>
     <label class="jf"><span>한마디 <b>*</b></span><textarea name="message" required maxlength="500" rows="4" placeholder="자기소개, 하고 싶은 콘텐츠, 질문 등 자유롭게 남겨 주세요"></textarea></label>
