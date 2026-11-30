@@ -247,8 +247,11 @@ export async function onRequest({ request: req, env }) {
       const ch = {};
       Object.entries(b.ch && typeof b.ch === "object" ? b.ch : {}).slice(0, 40).forEach(([k, v]) => { const n = clip(k, 12), x = parseInt(v, 10); if (n && x >= 0 && x <= 6) ch[n] = x; });
       if (!Object.keys(ch).length) return err("chars");
+      // 캐릭터별 사냥력(선택): 고른 캐릭터만
+      const cp = {};
+      Object.entries(b.cp && typeof b.cp === "object" ? b.cp : {}).forEach(([k, v]) => { const n = clip(k, 12), x = Number(v); if (n in ch && PW.includes(x)) cp[n] = x; });
       const hw = [...new Set((Array.isArray(b.hw) ? b.hw : []).map((x) => clip(x, 10)).filter((x) => WEAPONS.includes(x)))];
-      team.prof[m.id] = { pw, ch, hw, at: Date.now() };
+      team.prof[m.id] = { pw, ch, cp, hw, at: Date.now() };
     }
     team.at = Date.now();
     await store.setJSON("team", team);
