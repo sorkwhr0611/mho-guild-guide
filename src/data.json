@@ -24227,6 +24227,14 @@
      "공명의 결정"
     ],
     [
+     "융광종 토벌",
+     "월·금 05:00 교체",
+     "융광종 레이기에나 (11/30~ · 체험/토벌 구분 확인 중)",
+     "11-30 05:00",
+     "12-04 04:59",
+     "공명의 결정 (확인 중)"
+    ],
+    [
      "테마 이벤트",
      "서리관의 찬가",
      "스티리아 테마 이벤트 (얼음의 선율 · 대관식 · 진심 어린 선물)",
@@ -24670,6 +24678,7 @@
      "공략 업데이트",
      [
       "스티리아 깨달음 실측 · 메인 사이클 외",
+      "11/30 오전: 과금 효율표(팬 계산기 · 무료 「만남의 선물」 · 연속 선물 팩 2단계) · 마스터 격투장 4단계 미세 팁 · 멀티 수면은 기다리지 말고 패기 · 서브 프레야 오의 충전 삽화 · 레이기에나 날개는 격추 후 · 익스트림 라도발킨 · 현상금 얼음 깨기 · 삽화 꼭 줍기 · 랭크 57→58 경험치 · 융광종 토벌 레이기에나 보너스",
       "스티리아: 깨달음 6개 게임 설명 · 랩소디 1.5배 실측 · 오버추어/글리산도 제보 · 엘레지 메인 사이클 · 범용/융광 장비(화면 4장)",
       "프레야 2돌 깨달음 · 서포터 삽화(오의 충전) · 현상금 무한 제압 · 차지액스 회전베기 가드/도끼 강화 남기기",
       "시련 8층 사냥력 1.7만 기준 · 대검 클리어 · 9·10층 · 생태 10 후기 · 융광 레이아 아종 장비 52랭",
@@ -28895,7 +28904,11 @@
    ],
    [
     56,
-    "제작 무기 14강 레벨 제한 · 융광종 디아블로스 아종 방어구 상자 구매 · 56부터 다음 랭크 경험치가 72,000으로 확 늘어나요"
+    "제작 무기 · 방어구 14강 레벨 제한 · 융광종 디아블로스 아종 방어구 상자 구매 · 56부터 다음 랭크 경험치가 72,000으로 확 늘어나요"
+   ],
+   [
+    57,
+    "57→58 경험치 288,000 (제보) — 56→57(약 7만)의 4배라, 여기부턴 천천히 올라가요"
    ]
   ],
   "evtodo": {
@@ -28917,7 +28930,7 @@
     "첫 클리어는 티켓 안 써요 — 갈 수 있는 제일 높은 난이도부터 도전",
     "상급 챌린지 3개 켜고 토벌",
     "토벌 상점 교환 (각인 재료 추천)",
-    "메인 조작 모험가 보너스 확인 — 지정된 모험가를 메인 조작하면 보수 +50%예요(11/27 푸케푸케: 주인공(대검 장비 시)·루카·브릭스)",
+    "메인 조작 모험가 보너스 확인 — 지정된 모험가를 메인 조작하면 보수 +50%예요(11/30~ 융광종 레이기에나: 프레야 · 주인공(활 장비 시) 등, 나머지 확인 중 · 11/27 푸케푸케: 주인공(대검 장비 시)·루카·브릭스)",
     "월~목은 체험 기간(11/23 주 기준) — 다음 융광종을 체험 모드로 미리 칠 수 있지만 보수는 없어요. 진짜 토벌은 금요일 05:00부터예요"
    ],
    "거대 몬스터 격투장": [
@@ -33023,7 +33036,7 @@
    "id": "arena-ruler-swap",
    "cat": "몬스터·사냥",
    "title": "마스터 격투장: 3회차 몬스터 · 지배자 무기 돌려 쓰기",
-   "date": "11-24",
+   "date": "11-30",
    "lines": [
     "첫 번째 파티 메인 캐릭터에게 지배자 무기를 끼워 클리어해요.",
     "스테이지를 나간 뒤 그 무기를 해제해요.",
@@ -33035,6 +33048,10 @@
     "마스터 격투장 화면 왼쪽 「다음 시즌 목록」을 누르면 다음 회차 몬스터의 약점이 떠요. 4회차는 불속성 · 얼음속성이 약점이래요. 몬스터 이름은 아직 안 나와요.",
     "지금(3회차)은 11/24 저녁 기준 「12일 11시간 후 종료」라 12/7(월) 새벽에 바뀌어요. 이번에도 불·얼음 무기가 있으면 유리하니, 지배자 무기나 휘광을 쓸 속성을 정할 때 참고하세요.",
     "1단계 1파티는 헤보로 얼음을 못 깼고 미도리가 더 나았다는 후기, 한 번 죽어도 S를 받았다는 후기가 있어요(불 삽화를 1·2파티에 돌려 씀).",
+    "■ 11/30 4단계 미세 팁",
+    "① 들어가기 전에 강주약을 먹어요.",
+    "② 1라운드 융광종 레이기에나가 얼음을 두르면(얼음 땡) 얼음을 깨기 전엔 딜이 안 들어가요. 대검이면 3단 모으기 2번을 넣을 틈이 안 보일 때 무리하지 말고 범위 밖으로 빠져서 정비하며 기다려요.",
+    "③ 제일 중요한 건 모험가 — 미도리 · 프레야가 있으면 훨씬 편하대요.",
     "■ 3회차 (11/23~) 몬스터 · 시간 기준",
     "@img:bn_20569_1",
     "몬스터는 모두 ★16이에요. 1단계 쥬라토도스 · 2단계 융광종 볼보로스 + 융광종 쟈그라스 · 3단계 융광종 디아블로스 + 디아블로스 · 4단계 융광종 레이기에나 + 융광종 파오우르무.",
@@ -33086,7 +33103,7 @@
     "bx_arena-ruler-swap_1",
     "bx_arena-ruler-swap_2"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=8329 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20183 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20291 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20277 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20333 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20569 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20564 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20423 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20606 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20678 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20688 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20705 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20734 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20718 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20743 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20806 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20774 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21192 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21302 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21315 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21290 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21300 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21639 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21741"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=8329 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20183 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20291 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20277 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20333 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20569 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20564 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20423 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20606 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20678 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20688 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20705 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20734 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20718 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20743 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20806 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20774 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21192 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21302 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21315 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21290 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21300 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21639 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21741 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27287"
   },
   {
    "id": "survival-trait",
@@ -34062,8 +34079,18 @@
    "id": "money-pack-1118",
    "cat": "생활·편의",
    "title": "과금 패키지 효율 정리 (특별권 1장당 가격)",
-   "date": "11-27",
+   "date": "11-30",
    "lines": [
+    "■ 11/30 소과금 추천 순서 (팬 계산기 표)",
+    "기본: 첫 결제 보너스를 받고 주간 4종(주간 셀렉트 · 한정 주간 모집 세일 · 주간 성장 지원 · 주간 모집 셀렉트)을 매주 다 사면, 한 달에 특별 모집 약 145회 → 픽업 천장을 칠 수 있는 양이에요.",
+    "@img:bn_27290_1",
+    "1회당 가격(표 기준): 월정액 플랜 323원 · 주간 셀렉트/한정 주간 모집 세일 1,047원 · 주간 성장 지원 1,695원 · 진홍의 맹세/빙설의 춤 모집(소) 1,710원 · 주간 모집 셀렉트 1,718원 · 모집(대) 1,897원 · 주간 모집 팩 1,908원 · 월간 셀렉트 2,032원.",
+    "상점의 「진홍의 맹세-만남의 선물」 · 「빙설의 춤-만남의 선물」은 무료(특별 모집권 1장 · 기간 한정)예요. 안 받았으면 꼭 받아요.",
+    "@img:bn_27290_2",
+    "더 모으고 싶으면 모험가 원정 팩(SSR 확정 포함이라 표에선 빠졌어요)을 사요. 돌파할 거면 픽업 팩은 소 → 대 순서로 사요.",
+    "연속 선물 팩은 2단계(I~VII)까지가 효율이 좋아요: I~IV 14,500원 → 1회당 1,257원 · V~VII 28,000원 → 1,567원. 그 뒤는 VIII~X 1,746원 · XI~XIII 1,881원 · XIV~XVI 2,098원으로 비싸져요.",
+    "@img:bn_27290_3",
+    "당장 SSR 하나를 돌파해서 메인으로 쓰고 싶으면: 주간 팩 다 사기 → 연속 선물 팩 유료 2단계까지가 순서래요. 계산기는 팬이 만든 「MHO-calculator」예요(가격은 게임 화면과 다시 확인하세요).",
     "■ 11/27 패키지별 1장당 가격 (다시 계산)",
     "계산법: 가격 ÷ (특별 모집권 + 루타 코인 ÷ 150). 루타 150개 = 특별권 1장이라 같이 셌어요. 상시권·제니는 따로 봐요. 아카하네 코인 1개 = 17.45원(6,480 묶음 141,000원 · 8,080코인).",
     "기준선: 코인으로 특별권을 그냥 사면 1장 150코인 = 약 2,618원. 이보다 비싼 패키지는 안 사는 게 이득이에요.",
@@ -34107,7 +34134,7 @@
     "펑펑 · 쾅쾅 화로처럼 원화로 사는 상품도 누적에 들어간다는 답이 여러 개예요. 화로 화면에 특전 안내가 뜬 뒤 사면 된대요."
    ],
    "images": [],
-   "src": "https://gamewith.ai/monster-hunter-outlanders/ko/articles/best-purchases https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21323 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21604 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22811 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22699 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21498 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22228 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25467"
+   "src": "https://gamewith.ai/monster-hunter-outlanders/ko/articles/best-purchases https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21323 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21604 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22811 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22699 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21498 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22228 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25467 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27290"
   },
   {
    "id": "hero-awaken-box",
@@ -34507,6 +34534,10 @@
     "@img:bx_freya-preview_3",
     "게임 속 예고 화면이에요. 소개글: 「전쟁 깃발은 나부끼고 불꽃의 빛이 먼저 다다른다. 붉은 깃발이 가리키는 곳에서 칼날은 맹세를 이어간다.」 이름은 아직 ??로 가려져 있지만 붉은 갑옷·대검 실루엣이 프레야 일러스트와 같아요.",
     "공식 한글 안내(11/21): 페스티벌 모집 「검끝에 깃든 열화」 11/27 ~ 2027/1/22. 게이지 이름은 「심화」, 오의 뒤 상태는 「치혼」이에요. 이벤트 「잔불을 다스리는 기교」로 전용 동반자 제르타를 최대 3마리 받아요 → S0 후반부 글 참고.",
+    "■ 11/30 오전 추가 (멀티 수면 · 오의 충전 삽화)",
+    "연속 사냥 · 멀티에서 몬스터가 잠들면 수면참을 기다리기보다 다 같이 패는 게 나아요 — 눕는 모션 · 깨어나는 모션이 길어서 그 시간이 통째로 프리딜이에요(답변 여러 개). 기록 도전 때만 맞춰요.",
+    "수면은 몬스터마다 모션이 달라 길게 가는 경우가 많고, 그사이 정비 · 수면참까지 돼서 마비보다 좋다는 의견이 많아요.",
+    "오의 충전 삽화는 서브(메인 조작 안 할 때) 프레야에게 좋아요 — 서브는 직접 딜을 거의 안 넣어서 오의가 늦게 차요. 메인으로 쓸 땐 속성 · 회심으로 딜을 올리는 게 낫다는 답이에요.",
     "■ 11/30 추가 (2돌 깨달음 · 서포터 삽화 · 현상금)",
     "2돌 메인이면 스킬 대미지가 오르는 깨달음 2개가 「하늘을 태우는 전의」(치혼 +10초)보다 낫다는 답이 여럿이에요 — 업타임 100%인 곱연산 대미지를 치혼 연장이 못 따라간대요.",
     "모으기 중엔 슈퍼 아머가 없어요(기술이 나가는 순간부터 붙어요). 3단계까지 모으는 게 기본이지만 몬스터 공격이 더 빨리 올 것 같으면 중간에 끊고 쏘세요(답변 2개).",
@@ -34779,7 +34810,7 @@
     "예전에 올렸던 공식 3차 CBT 트레일러(일본어, 유튜브 U7Zxw2N6P08)에도 프레야가 나와요."
    ],
    "images": [],
-   "src": "https://www.gacha.gg/monster-hunter-outlanders/characters/freya https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20301 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20283 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20320 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23173 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23739 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24073 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24034 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24077 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24042 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24124 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24146 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24001 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24081 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24112 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24062 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24045 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24032 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24724 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24604 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24778 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24660 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24641 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24644 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24616 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24657 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24687 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24679 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24779 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24966 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24873 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24812 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24794 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24836 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24959 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24932 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25049 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25087 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25094 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25008 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25088 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25075 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24983 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25106 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25108 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24998 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25363 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25346 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25357 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25270 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25314 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25279 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25206 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25427 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25235 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25162 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25290 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25342 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25394 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25187 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25382 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25135 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25221 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25281 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25337 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25157 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25165 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25307 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25312 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25143 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25597 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25630 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25552 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25606 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25551 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25624 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25640 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25697 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25680 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25711 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25723 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25787 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25811 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25781 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25915 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25728 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25882 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25894 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26046 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25976 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26012 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26193 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26422 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26230 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26269 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26327 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26605 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26545 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26607 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26649 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26687 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26670 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26706 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26647 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26685 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26690 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26756 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26765 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26770 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26717 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26779 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26785 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26781 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26809 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26845 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26857 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26801 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26854 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27005 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27010 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27024 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27033 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27205 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27088 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27130 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27193 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27247 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27203 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27069",
+   "src": "https://www.gacha.gg/monster-hunter-outlanders/characters/freya https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20301 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20283 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20320 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23173 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23739 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24073 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24034 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24077 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24042 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24124 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24146 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24001 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24081 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24112 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24062 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24045 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24032 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24724 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24604 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24778 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24660 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24641 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24644 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24616 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24657 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24687 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24679 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24779 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24966 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24873 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24812 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24794 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24836 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24959 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24932 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25049 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25087 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25094 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25008 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25088 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25075 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24983 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25106 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25108 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24998 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25363 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25346 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25357 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25270 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25314 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25279 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25206 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25427 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25235 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25162 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25290 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25342 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25394 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25187 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25382 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25135 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25221 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25281 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25337 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25157 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25165 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25307 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25312 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25143 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25597 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25630 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25552 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25606 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25551 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25624 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25640 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25697 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25680 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25711 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25723 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25787 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25811 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25781 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25915 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25728 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25882 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25894 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26046 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25976 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26012 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26193 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26422 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26230 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26269 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26327 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26605 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26545 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26607 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26649 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26687 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26670 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26706 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26647 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26685 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26690 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26756 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26765 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26770 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26717 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26779 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26785 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26781 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26809 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26845 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26857 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26801 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26854 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27005 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27010 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27024 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27033 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27205 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27088 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27130 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27193 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27247 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27203 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27069 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27295 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27282 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27273",
    "yt": "lbb0fQKdsk8"
   },
   {
@@ -36186,7 +36217,7 @@
     "몬스터·사냥"
    ],
    "title": "융광종 라도발킨 뒷다리 소재 · 「뼈가시 함정 다운」 과제",
-   "date": "11-23",
+   "date": "11-30",
    "lines": [
     "■ 뒷다리 소재가 안 모일 때",
     "필드 융광종 라도발킨은 금방 쓰러져서 뒷다리를 부수기 전에 끝나는 일이 많아요. 다른 소재는 50~70개인데 뒷다리 소재만 2개였다는 후기도 있어요.",
@@ -36197,10 +36228,12 @@
     "뼈가시가 어디 있는지 먼저 보고, 가시와 라도발킨 사이에 서서 돌진을 유도하세요.",
     "■ 꼬리 절단 과제",
     "라도발킨 꼬리는 판정이 아주 작아요. 꼬리 맨 끝의 까만 가시 부분을 노린다고 생각하고 치세요. 뒷다리와 꼬리 사이에 서서 꼬리 락온으로 때리면 거의 몸통에 들어가요.",
-    "헤비보우건 참렬탄으로 자르면 쉽다는 의견이 있어요. 둥지 사냥에선 태도로 깼다는 후기도 있어요."
+    "헤비보우건 참렬탄으로 자르면 쉽다는 의견이 있어요. 둥지 사냥에선 태도로 깼다는 후기도 있어요.",
+    "■ 익스트림 융광종 라도발킨 (11/30)",
+    "익스트림 융광종 중에선 쉬운 편이라 솔로도 된다는 답이 많아요. 뼈 갑옷이 부서질 때마다 몬스터가 경직돼서 오히려 딜 틈이 생겨요. 아케니아 · 케레스로 잡았다는 후기예요."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20339 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20341 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20394"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20339 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20341 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20394 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27293"
   },
   {
    "id": "dc-20315",
@@ -36664,6 +36697,7 @@
     "이번 주 현상금은 미도리로 「열파」 보호막 증강을 받으면 아주 쉽다는 후기예요. 프레야는 오의 충전 · 오의 쿨타임 감소 · 제압 시간 증가 증강으로 계속 눕혀 놓고 스킬3만 써도 몬스터마다 1분 안쪽으로 3바퀴를 다 돌았대요.",
     "스티리아로 간다면 스킬3 돌진을 융광종 디아블로스 정면에 쓰지 마세요 — 스치면 바로 쓰러져요. 로드도 현상금에서 써 보면 감이 온다는 답이 있어요.",
     "현상금 루타 쿠키는 다음 회차로 이월돼요(답변 2개) — 굳이 제니로 바꾸지 않아도 돼요.",
+    "융광종 레이기에나가 얼음 속에 들어가면 얼음을 깨야 해요. 증강에서 오의 충전 효율만 고르면 딜이 모자라 얼음을 못 깨고 시간 초과가 나요 — 딜 증강을 섞어 골라요(류노스케 실패 후기 · 답변).",
     "■ 지난 회차 순서 (11/24 화면)",
     "@img:bn_21354_1",
     "쿠루루야크 → 리오레이아 → 디아블로스 → 융광종 오도가론 → 융광종 디아블로스 5마리예요. 디아블로스에서 시간 제한에 걸려 실패했다는 사람이 많아요.",
@@ -36709,7 +36743,7 @@
    "images": [
     "bn_21354_1"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21385 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21354 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21606 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21526 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23585 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23601 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23575 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25683 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25658 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25745 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25784 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26299 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27245 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27247 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27209 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27058"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21385 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21354 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21606 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21526 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23585 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23601 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23575 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25683 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25658 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25745 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25784 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26299 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27245 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27247 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27209 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27058 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27318"
   },
   {
    "id": "dc-21357",
@@ -36757,10 +36791,13 @@
     "■ 11/30 추가 (코어 슬롯 · 시즌 삽화)",
     "메인(코어) 슬롯에 끼운 삽화는 그 세트의 발동 개수를 1 줄여 줘요 — 예: 4장이 필요한 세트 효과를 3장으로 켜요(게임 설명 문구에 대한 답변 · 확인 중).",
     "주 20회를 다 쓴 뒤에도 그리기는 20% 확률로 떠요(답변 여러 개).",
-    "루가 에알다 · 크샬다오라 같은 시즌 삽화는 다음 시즌 삽화가 나오면 갈아탈 거라, 채색에 재화를 너무 몰지 말고 적당히 쓰다 경험치로 넘기자는 의견이에요."
+    "루가 에알다 · 크샬다오라 같은 시즌 삽화는 다음 시즌 삽화가 나오면 갈아탈 거라, 채색에 재화를 너무 몰지 말고 적당히 쓰다 경험치로 넘기자는 의견이에요.",
+    "■ 11/30 오전 추가 (삽화는 꼭 줍기)",
+    "필드에서 떨어진 삽화는 안 주워도 주간 획득 횟수가 줄어요 — 몰라서 날렸다는 사람이 여럿이에요. 뜨면 바로 주워요.",
+    "주간 횟수는 월요일 주간 초기화 때 다시 차요. 월요일 아침엔 필드에서 삽화가 연달아 떠요."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21357 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21377 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21335 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21548 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21545 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25655 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25647 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25685 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26512 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26499 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26671 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26557 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26698 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26701 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26777 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26640 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26691 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26829 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27047 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26977 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27095 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27157 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27258"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21357 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21377 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21335 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21548 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21545 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25655 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25647 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25685 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26512 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26499 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26671 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26557 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26698 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26701 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26777 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26640 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26691 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26829 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27047 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26977 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27095 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27157 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27258 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27301 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27269"
   },
   {
    "id": "dc-21496",
@@ -36967,7 +37004,7 @@
    "date": "11-30",
    "video": "dc",
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23113 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26315 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26707 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26592 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27125",
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=23113 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26315 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26707 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26592 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27125 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27312",
    "lines": [
     "익스트림 중 융광종 레이기에나 · 융광종 리오레우스는 풀돌이어도 깨기 힘들다는 평이에요. 파티가 안 구해질 때 쓸 수 있는 솔로 방법이에요.",
     "■ 준비",
@@ -36987,7 +37024,9 @@
     "익스트림 둥지 사냥은 36번째 몬스터가 아직 안 나와서 지금은 전부 깰 수 없다는 답이 있어요(제보).",
     "☆16부터 융광종은 속성을 맞추지 않으면 거의 못 깬다는 답이 여러 개예요. 미도리 하나로는 융광종 리오레우스 단계에서 막힌다는 후기예요.",
     "익스트림 리오레이아(☆14)가 유독 안 죽는다는 후기도 있어요. 막히면 멀티로 도움을 받으세요.",
-    "얼음 덩어리(얼음땡) 패턴(관찰 · 확인 중): 빠르게 올라가면 내려찍기, 천천히 올라가면 얼음땡이라는 답이에요. 페페로 못 끊으면 다시 하는 게 낫대요. 미도리 4돌 + 아케니아 · 페페 · 브릭스 조합으로 솔로 클리어 후기예요."
+    "얼음 덩어리(얼음땡) 패턴(관찰 · 확인 중): 빠르게 올라가면 내려찍기, 천천히 올라가면 얼음땡이라는 답이에요. 페페로 못 끊으면 다시 하는 게 낫대요. 미도리 4돌 + 아케니아 · 페페 · 브릭스 조합으로 솔로 클리어 후기예요.",
+    "■ 날개 맞히기 (11/30 답변)",
+    "처음부터 날개를 노리고 휘두르면 거의 다 빗나가요. 머리나 다리를 때려 격추시킨 뒤, 떨어졌을 때 날개를 치세요(답변 2개 · 미도리 현상금 기준)."
    ]
   },
   {
