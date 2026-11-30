@@ -1120,7 +1120,7 @@ details.gtme>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;
 .gpt th,.gpt td{padding:4px;text-align:center;vertical-align:middle;border:0!important;background:none}
 .gpt thead th{font-size:14px;line-height:1.35;font-weight:600}.gpt thead small{font-size:13px}.gpt thead small.ok{color:#2c8a4a;font-weight:800}.gpt thead small.no{color:#c0392b;font-weight:800}
 .gpt thead th:first-child,.gpt tbody th{width:78px}.gpt tbody th{text-align:left;font-size:14px;overflow-wrap:anywhere;font-weight:700}
-.gpc{background:var(--bg)!important;border-radius:8px}.gpc .gci{width:30px;height:30px}
+.gpc{background:var(--bg)!important;border-radius:8px}.gpc .gci{width:30px;height:30px;display:block;margin:0 auto 2px}
 .gpc{display:table-cell}.gpc>span{display:block;line-height:1.2}.gpc b{display:block;font-size:15px}.gpc small{display:block;font-size:12.5px;color:var(--muted);line-height:1.25;word-break:keep-all;overflow-wrap:anywhere}.gpc small .ic{vertical-align:-2px}
 .gpc.bon b{color:var(--accent)}.gpc.man{box-shadow:inset 0 0 0 2px #e08a1e}.gpc.none{color:var(--muted);font-size:14px;padding:10px 4px}
 .gpc.ed{position:relative;cursor:pointer;outline:1.5px dashed var(--accent);outline-offset:-1.5px}.gpc.ed select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}.gpe{position:absolute;top:1px;right:3px;font-style:normal;font-size:11px;color:var(--accent)}
@@ -2023,7 +2023,7 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
   const cell=(p,x,id,ul)=>{const o=x.out[id];const pf=profs[id];
     const sel=ul&&pf?`<select data-pick="${esc(p.id)}|${x.r.n}|${esc(id)}" aria-label="${esc(by[id].name)} ${x.r.n}라운드 무기 바꾸기"><option value="">자동 추천${o&&!o.man?' ('+esc(o.o.c)+' '+gws(o.o.w)+')':''}</option>${gOpts(pf).map(q=>`<option value="${esc(gKey(q))}"${o&&o.man&&gKey(o.o)===gKey(q)?' selected':''}>${esc(q.c)} ${gws(q.w)}${q.c==='주인공'&&q.e?' '+esc(q.e):''} · ${gbrL(q.br)}${q.pw?' · '+gpwL(q.pw):''}</option>`).join('')}</select><i class="gpe">✎</i>`:'';
     if(!o)return `<td class="gpc none${sel?' ed':''}">${pf?'—':'정보 없음'}${sel}</td>`;
-    return `<td class="gpc${o.man?' man':''}${(x.r.w||[]).includes(o.o.w)?' bon':''}${sel?' ed':''}" title="${esc(o.o.c)} ${esc(o.o.w)}${o.man?' · 파장 지정':' · 자동 추천'}">${PHT(o.o.c,'gci')}<span><b>${gws(o.o.w)}</b><small>${esc(o.o.c)}${o.o.c==='주인공'&&o.o.e?ic(o.o.e):''}</small>${o.o.pw?`<small class="gpcw">${gpwL(o.o.pw)}</small>`:''}</span>${sel}</td>`;};
+    return `<td class="gpc${o.man?' man':''}${(x.r.w||[]).includes(o.o.w)?' bon':''}${sel?' ed':''}" title="${esc(o.o.c)} ${esc(o.o.w)}${o.man?' · 파장 지정':' · 자동 추천'}">${PHT(o.o.c,'gci')}<span><b>${gws(o.o.w)}</b><small>${esc(o.o.c)}${o.o.c==='주인공'&&o.o.e?ic(o.o.e):''}${o.o.br!==undefined?' '+gbrL(o.o.br):''}</small>${o.o.pw?`<small class="gpcw">${gpwL(o.o.pw)}</small>`:''}</span>${sel}</td>`;};
   const wait=live.filter(m=>!placed.has(m.id)).sort((a,b)=>((profs[b.id]||{}).pw||0)-((profs[a.id]||{}).pw||0)||a.name.localeCompare(b.name,'ko'));
   const pwTag=id=>profs[id]?`<span class="gpw">${gpwL(profs[id].pw)}</span>`:'<span class="grole gr-n">정보 없음</span>';
   const myLead=!GUILD.admin&&parties.find(p=>p.id&&gPin.get(p.id));
