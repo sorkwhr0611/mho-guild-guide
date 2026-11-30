@@ -9,6 +9,7 @@ const ROLES = ["atk", "dis", "sup", "dps", "any"]; // 돌격형 · 교란형 · 
 const WEAPONS = ["대검", "태도", "쌍검", "랜스", "해머", "헤비보우건", "활", "차지액스"];
 const PW = [1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2]; // 사냥력(만) 구간: 1.5 = 1.5만 이하, 2.2 = 2.2만 이상
 const MAX_CM = 60;
+const ELEMS = ["불", "물", "번개", "얼음", "용"]; // 주인공 속성
 
 const json = (body, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
@@ -250,7 +251,8 @@ export default async (req) => {
       if (Object.keys(cp).length < Object.keys(ch).length) return err("pw");
       const pw = Math.max(...Object.values(cp)); // 전체 사냥력 = 제일 센 캐릭터
       const hw = [...new Set((Array.isArray(b.hw) ? b.hw : []).map((x) => clip(x, 10)).filter((x) => WEAPONS.includes(x)))];
-      team.prof[m.id] = { pw, ch, cp, hw, at: Date.now() };
+      const he = [...new Set((Array.isArray(b.he) ? b.he : []).map((x) => clip(x, 4)).filter((x) => ELEMS.includes(x)))];
+      team.prof[m.id] = { pw, ch, cp, hw, he, at: Date.now() };
     }
     team.at = Date.now();
     await store.setJSON("team", team);
