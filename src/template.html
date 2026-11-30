@@ -839,6 +839,8 @@ h2.sec,.box h3,.card h3,.world h3,.hg4 .hcard.sm>b{font-weight:700!important}
 .jchk{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.5;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);cursor:pointer}
 .jchk input{width:18px;height:18px;margin:1px 0 0;flex:none;accent-color:var(--accent)}
 .jchk b{color:var(--accent)}
+.jgw{display:grid;grid-template-columns:1fr 1fr;gap:8px}.jgw .jchk{align-items:center}.jgw .jchk:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}.jgw small{color:var(--muted);font-size:12px}
+@media (max-width:560px){.jgw{grid-template-columns:1fr}}
 .jwarn{margin:0;font-size:13px;line-height:1.5;padding:8px 10px;border-radius:10px;background:#fff4e0;color:#8a5a00}
 .jlh{margin:14px 0 2px;padding:6px 10px;border-radius:8px;font-size:13.5px;font-weight:800}
 .jlh:first-child{margin-top:0}
@@ -1708,7 +1710,7 @@ function joinList(){
   if(!JOIN.rows) return '<p class="cat" style="margin:0">불러오는 중…</p>';
   if(!JOIN.rows.length) return '<p class="cat" style="margin:0">아직 신청이 없어요. 첫 신청을 남겨 주세요!</p>';
   const pp=JPP,n=Math.max(1,Math.ceil(JOIN.rows.length/pp));JOIN.page=Math.min(Math.max(1,JOIN.page||1),n);const LR={fast:0,basic:1},all=JOIN.rows.map((r,i)=>[r,i]).sort((x,y)=>((LR[x[0].line]??2)-(LR[y[0].line]??2))||x[1]-y[1]).map(x=>x[0]);const rows=all.slice((JOIN.page-1)*pp,JOIN.page*pp);
-  return rows.map((r,i)=>{const L=r.line||'old';const prev=i?(rows[i-1].line||'old'):null;const hd=L!==prev?`<div class="jlh jl-${L}">${L==='fast'?'🚀 우선 검토 줄':L==='basic'?'🌱 기본 줄':'📁 이전 신청 (줄 나누기 전)'}</div>`:'';return hd+`<div class="jitem jl-${L}" data-id="${esc(r.id)}"><div class="jih">${L!=='old'?`<span class="jlb jl-${L}">${L==='fast'?'🚀 우선':'🌱 기본'}</span>`:''}<b>${esc(r.nickname)}</b><span>Lv${esc(r.level)} · ${esc(r.time)}</span><span class="jst s${JST.indexOf(r.status)}">${esc(r.status||'확인 중')}</span><em>${fmtT(r.at)}</em></div>${r.main?`<div class="cat">${esc(r.main)}</div>`:''}${r.line?`<div class="jspec">${r.power?`<span>⚔️ 사냥력 <b>${esc(Number(r.power)?Number(r.power).toLocaleString():r.power)}</b></span>`:''}${r.badge?`<span>🏅 ${esc(r.badge)}</span>`:''}${r.breaks?`<span>✨ ${esc(r.breaks)}</span>`:''}${r.gwar?`<span>🛡️ 길드전 ${r.line==='fast'?'매주':'최대한'} 참여</span>`:''}</div>`:''}<p>${esc(r.message)}</p>${r.note?`<div class="jnote"><b>💬 길마 답장</b> ${esc(r.note)}</div>`:''}${JOIN.admin?`<div class="jadm">${r.contact?`<span class="cat">연락처: ${esc(r.contact)}</span>`:''}<select data-act="st">${JST.map(s=>`<option${s===r.status?' selected':''}>${s}</option>`).join('')}</select><button type="button" data-act="note">💬 답장${r.note?' 고치기':''}</button><button type="button" data-act="nick">✏️ 닉네임 수정</button><button type="button" data-act="del">삭제</button></div>`:''}</div>`;}).join('')+(n>1?`<nav class="jpg" aria-label="신청 페이지">${Array.from({length:n},(_,i)=>`<button type="button" data-pg="${i+1}"${i+1===JOIN.page?' aria-current="page"':''}>${i+1}</button>`).join('')}</nav>`:'');
+  return rows.map((r,i)=>{const L=r.line||'old';const prev=i?(rows[i-1].line||'old'):null;const hd=L!==prev?`<div class="jlh jl-${L}">${L==='fast'?'🚀 우선 검토 줄':L==='basic'?'🌱 기본 줄':'📁 이전 신청 (줄 나누기 전)'}</div>`:'';return hd+`<div class="jitem jl-${L}" data-id="${esc(r.id)}"><div class="jih">${L!=='old'?`<span class="jlb jl-${L}">${L==='fast'?'🚀 우선':'🌱 기본'}</span>`:''}<b>${esc(r.nickname)}</b><span>Lv${esc(r.level)} · ${esc(r.time)}</span><span class="jst s${JST.indexOf(r.status)}">${esc(r.status||'확인 중')}</span><em>${fmtT(r.at)}</em></div>${r.main?`<div class="cat">${esc(r.main)}</div>`:''}${r.line?`<div class="jspec">${r.power?`<span>⚔️ 사냥력 <b>${esc(Number(r.power)?Number(r.power).toLocaleString():r.power)}</b></span>`:''}${r.badge?`<span>🏅 ${esc(r.badge)}</span>`:''}${r.breaks?`<span>✨ ${esc(r.breaks)}</span>`:''}${r.gwar?`<span>${r.gwar==='some'?'🙏 길드전 매주는 어려움':'🛡️ 길드전 매주 참여'}</span>`:''}</div>`:''}<p>${esc(r.message)}</p>${r.note?`<div class="jnote"><b>💬 길마 답장</b> ${esc(r.note)}</div>`:''}${JOIN.admin?`<div class="jadm">${r.contact?`<span class="cat">연락처: ${esc(r.contact)}</span>`:''}<select data-act="st">${JST.map(s=>`<option${s===r.status?' selected':''}>${s}</option>`).join('')}</select><button type="button" data-act="note">💬 답장${r.note?' 고치기':''}</button><button type="button" data-act="nick">✏️ 닉네임 수정</button><button type="button" data-act="del">삭제</button></div>`:''}</div>`;}).join('')+(n>1?`<nav class="jpg" aria-label="신청 페이지">${Array.from({length:n},(_,i)=>`<button type="button" data-pg="${i+1}"${i+1===JOIN.page?' aria-current="page"':''}>${i+1}</button>`).join('')}</nav>`:'');
 }
 function paintJoinList(){const el=document.getElementById('jlist');if(!el)return;el.innerHTML=joinList();
   const c=document.getElementById('jcnt'); if(c) c.textContent=JOIN.rows?`${JOIN.rows.length}명`:'';
@@ -2418,7 +2420,7 @@ function renderJoin(){
     <datalist id="jbadges"><option value="전설의 명장"><option value="산맥을 넘는 폭풍"><option value="전설 속 여행자"><option value="새 땅의 선구자"></datalist>
     <label class="jf jfast"><span>캐릭터 돌파 현황 <b>*</b></span><input name="breaks" maxlength="80" placeholder="예) 미도리 2돌, 프레야 1돌, 케레스 풀돌"></label>
     <p class="jwarn" id="jwarn" hidden></p>
-    <label class="jchk"><input type="checkbox" name="gwar"> <span class="jfast">길드전(매주 토요일 20:15)에 <b>매주 참여</b>할게요 <b>*</b></span><span class="jbasic">길드전(매주 토요일 20:15)에 <b>최대한 참여</b>할게요 <b>*</b></span></label>
+    <div class="jf"><span>길드전 참여 <b>*</b> <small>(매주 토요일 20:15)</small></span><div class="jgw" role="radiogroup" aria-label="길드전 참여"><label class="jchk"><input type="radio" name="gwar" value="weekly"> <span>🛡️ <b>매주 참여</b>할게요</span></label><label class="jchk"><input type="radio" name="gwar" value="some"> <span>🙏 매주는 어려워요 <small>(되는 날 참여)</small></span></label></div></div>
     <label class="jf"><span>한마디 <b>*</b></span><textarea name="message" required maxlength="500" rows="4" placeholder="자기소개, 하고 싶은 콘텐츠, 질문 등 자유롭게 남겨 주세요"></textarea></label>
     <button type="submit" class="jbtn">가입 신청 남기기</button>
     <div id="jmsg" class="jmsg" role="status"></div>
@@ -2431,15 +2433,15 @@ function renderJoin(){
   </section></div>${guildSections()}`;
   const f=document.getElementById('joinf'), msg=document.getElementById('jmsg');
   const setLine=v=>{f.dataset.line=v;f.querySelector('[name=line]').value=v;f.querySelectorAll('.jlc').forEach(b=>b.setAttribute('aria-pressed',b.dataset.line===v));jWarn();};
-  const jWarn=()=>{const w=document.getElementById('jwarn');if(!w)return;const pw=+f.querySelector('[name=power]').value||0;const show=f.dataset.line==='fast'&&pw>0&&pw<17000;w.hidden=!show;if(show)w.textContent=`사냥력 ${pw.toLocaleString()}은 우선 검토 줄 조건(1.7만)보다 조금 낮아요. 그래도 신청할 수 있지만, 기본 줄이 더 맞을 수 있어요.`;};
-  f.querySelectorAll('.jlc').forEach(b=>b.onclick=()=>setLine(b.dataset.line));f.querySelector('[name=power]').addEventListener('input',jWarn);setLine('fast');
+  const jWarn=()=>{const w=document.getElementById('jwarn');if(!w)return;const pw=+f.querySelector('[name=power]').value||0;const fast=f.dataset.line==='fast',lo=fast&&pw>0&&pw<17000,gs=fast&&(f.querySelector('[name=gwar]:checked')||{}).value==='some';const t=[lo?`사냥력 ${pw.toLocaleString()}은 우선 검토 줄 조건(1.7만)보다 조금 낮아요.`:'',gs?'우선 검토 줄은 길드전 매주 참여가 조건이에요.':''].filter(Boolean);w.hidden=!t.length;if(t.length)w.textContent=t.join(' ')+' 그래도 신청할 수 있지만, 기본 줄이 더 맞을 수 있어요.';};
+  f.querySelectorAll('.jlc').forEach(b=>b.onclick=()=>setLine(b.dataset.line));f.querySelector('[name=power]').addEventListener('input',jWarn);f.querySelectorAll('[name=gwar]').forEach(x=>x.addEventListener('change',jWarn));setLine('fast');
   f.onsubmit=async e=>{
     e.preventDefault(); const fd=new FormData(f); const rec=Object.fromEntries(fd.entries());
-    rec.gwar=!!f.querySelector('[name=gwar]').checked; if(rec.line==='basic'){rec.badge=rec.badge_b;rec.power='';rec.breaks='';} delete rec.badge_b;
+    rec.gwar=(f.querySelector('[name=gwar]:checked')||{}).value||''; if(rec.line==='basic'){rec.badge=rec.badge_b;rec.power='';rec.breaks='';} delete rec.badge_b;
     if(!String(rec.nickname||'').trim()||!String(rec.message||'').trim()){msg.textContent='닉네임과 한마디를 적어 주세요.';msg.className='jmsg err';return;}
     if(!String(rec.badge||'').trim()){msg.textContent='현재 증표를 적어 주세요.';msg.className='jmsg err';return;}
     if(rec.line==='fast'&&(!String(rec.power||'').trim()||!String(rec.breaks||'').trim())){msg.textContent='우선 검토 줄은 사냥력과 돌파 현황도 적어 주세요.';msg.className='jmsg err';return;}
-    if(!rec.gwar){msg.textContent='길드전 참여에 체크해 주세요.';msg.className='jmsg err';return;}
+    if(!rec.gwar){msg.textContent='길드전 참여를 골라 주세요.';msg.className='jmsg err';return;}
     if(!onNetlify()){msg.innerHTML=`이 화면에서는 신청이 저장되지 않아요. 공략집 사이트(<a href="${SITE}/#join" target="_blank" rel="noopener">${SITE.replace('https://','')}</a>)에서 남겨 주세요.`;msg.className='jmsg err';return;}
     const btn=f.querySelector('.jbtn'); btn.disabled=true; btn.textContent='남기는 중…';
     try{const j=await joinApi('POST',rec); f.reset(); msg.innerHTML=`신청이 남겨졌어요! 이제 <a href="${D.guild.kakao}" target="_blank" rel="noopener"><b>오픈카톡방</b></a>에 들어와서 대기해 주세요.`; msg.className='jmsg ok'; joinPopup();

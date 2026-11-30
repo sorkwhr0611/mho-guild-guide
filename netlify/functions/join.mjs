@@ -56,7 +56,7 @@ export default async (req) => {
       power: clip(b.power, 8),
       badge: clip(b.badge, 30),
       breaks: clip(b.breaks, 80),
-      gwar: b.gwar === true || b.gwar === "on",
+      gwar: b.gwar === "some" ? "some" : (b.gwar === "weekly" || b.gwar === true || b.gwar === "on") ? "weekly" : "",
       status: "확인 중",
     };
     if (!row.nickname || !row.message) return json({ error: "required" }, 400);
