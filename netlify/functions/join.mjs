@@ -52,9 +52,16 @@ export default async (req) => {
       main: clip(b.main, 40),
       contact: clip(b.contact, 60),
       message: clip(b.message, 500),
+      line: b.line === "fast" ? "fast" : "basic",
+      power: clip(b.power, 8),
+      badge: clip(b.badge, 30),
+      breaks: clip(b.breaks, 80),
+      gwar: b.gwar === true || b.gwar === "on",
       status: "확인 중",
     };
     if (!row.nickname || !row.message) return json({ error: "required" }, 400);
+    if (!row.gwar || !row.badge) return json({ error: "required" }, 400);
+    if (row.line === "fast" && (!row.power || !row.breaks)) return json({ error: "required" }, 400);
     const { blobs } = await store.list();
     if (blobs.length >= 500) return json({ error: "full" }, 429);
     await store.setJSON(row.id, row);
