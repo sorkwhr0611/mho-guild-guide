@@ -241,14 +241,14 @@ export default async (req) => {
     team.prof = team.prof || {};
     if (b.clear) delete team.prof[m.id];
     else {
-      const pw = Number(b.pw);
-      if (!PW.includes(pw)) return err("pw");
       const ch = {};
       Object.entries(b.ch && typeof b.ch === "object" ? b.ch : {}).slice(0, 40).forEach(([k, v]) => { const n = clip(k, 12), x = parseInt(v, 10); if (n && x >= 0 && x <= 6) ch[n] = x; });
       if (!Object.keys(ch).length) return err("chars");
-      // 캐릭터별 사냥력(선택): 고른 캐릭터만
+      // 캐릭터별 사냥력: 가진 캐릭터마다 꼭 골라요
       const cp = {};
       Object.entries(b.cp && typeof b.cp === "object" ? b.cp : {}).forEach(([k, v]) => { const n = clip(k, 12), x = Number(v); if (n in ch && PW.includes(x)) cp[n] = x; });
+      if (Object.keys(cp).length < Object.keys(ch).length) return err("pw");
+      const pw = Math.max(...Object.values(cp)); // 전체 사냥력 = 제일 센 캐릭터
       const hw = [...new Set((Array.isArray(b.hw) ? b.hw : []).map((x) => clip(x, 10)).filter((x) => WEAPONS.includes(x)))];
       team.prof[m.id] = { pw, ch, cp, hw, at: Date.now() };
     }
