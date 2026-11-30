@@ -1704,9 +1704,8 @@ async function joinApi(method,body,qs=''){
   const j=await r.json().catch(()=>({})); if(!r.ok) throw Object.assign(new Error(j.error||r.status),{code:j.error||r.status}); return j;
 }
 const fmtT=ms=>{const d=new Date(ms);return `${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;};
-// 백련의 증표 단계 (높은 순). 게임 표기로 확인된 이름만 넣어요. 아래 단계는 확인되면 추가
-const JBADGE=[['산맥을 넘는 폭풍',['Ⅱ 이상','Ⅰ']],['전승의 여행자',['Ⅳ','Ⅲ','Ⅱ','Ⅰ']]];
-const jBadgeOpts=()=>'<option value="">단계를 골라 주세요</option>'+JBADGE.map(([n,l])=>`<optgroup label="${n}">${l.map(x=>`<option value="${n} ${x}">${n} ${x}</option>`).join('')}</optgroup>`).join('')+'<option value="전승의 여행자 아래">전승의 여행자보다 아래</option>';
+// 백련의 증표 단계 (높은 순, 길마 확인). 목록에 없으면 직접 적을 수 있어요
+const JBADGE=['산맥을 넘는 폭풍','전승의 여행자','전설의 명장','수렵의 달인','역전의 달인'];
 function joinList(){
   if(!onNetlify()) return `<p class="cat" style="margin:0">신청 현황은 공략집 사이트에서 볼 수 있어요 → <a href="${SITE}/#join" target="_blank" rel="noopener">${SITE.replace('https://','')}</a></p>`;
   if(JOIN.err) return `<p class="jmsg err" style="margin:0">${esc(JOIN.err)}</p>`;
@@ -2417,9 +2416,9 @@ function renderJoin(){
     <label class="jf"><span>주력 캐릭터 · 무기</span><input name="main" maxlength="40" placeholder="예) 미도리, 주인공 쌍검"></label>
     <div class="jrow jfast">
      <label class="jf"><span>현재 사냥력(투력) <b>*</b></span><input name="power" type="number" min="1000" max="99999" inputmode="numeric" placeholder="예) 17500"></label>
-     <label class="jf"><span>현재 백련의 증표 <b>*</b></span><select name="badge">${jBadgeOpts()}</select></label>
+     <label class="jf"><span>현재 백련의 증표 <b>*</b></span><input name="badge" maxlength="30" list="jbadges" autocomplete="off" placeholder="골라 주세요 · 직접 적어도 돼요"></label>
     </div>
-    <label class="jf jbasic"><span>현재 백련의 증표 <b>*</b></span><select name="badge_b">${jBadgeOpts()}</select></label>
+    <label class="jf jbasic"><span>현재 백련의 증표 <b>*</b></span><input name="badge_b" maxlength="30" list="jbadges" autocomplete="off" placeholder="골라 주세요 · 직접 적어도 돼요"></label><datalist id="jbadges">${JBADGE.map(n=>`<option value="${n}">`).join('')}</datalist>
     <label class="jf jfast"><span>캐릭터 돌파 현황 <b>*</b></span><input name="breaks" maxlength="80" placeholder="예) 미도리 2돌, 프레야 1돌, 케레스 풀돌"></label>
     <p class="jwarn" id="jwarn" hidden></p>
     <div class="jf"><span>길드전 참여 <b>*</b> <small>(매주 토요일 20:15)</small></span><div class="jgw" role="radiogroup" aria-label="길드전 참여"><label class="jchk"><input type="radio" name="gwar" value="weekly"> <span>🛡️ <b>매주 참여</b>할게요</span></label><label class="jchk"><input type="radio" name="gwar" value="some"> <span>🙏 매주는 어려워요 <small>(되는 날 참여)</small></span></label></div></div>
@@ -2435,13 +2434,13 @@ function renderJoin(){
   </section></div>${guildSections()}`;
   const f=document.getElementById('joinf'), msg=document.getElementById('jmsg');
   const setLine=v=>{f.dataset.line=v;f.querySelector('[name=line]').value=v;f.querySelectorAll('.jlc').forEach(b=>b.setAttribute('aria-pressed',b.dataset.line===v));jWarn();};
-  const jWarn=()=>{const w=document.getElementById('jwarn');if(!w)return;const pw=+f.querySelector('[name=power]').value||0;const fast=f.dataset.line==='fast',lo=fast&&pw>0&&pw<17000,gs=fast&&(f.querySelector('[name=gwar]:checked')||{}).value==='some';const bd=f.querySelector('[name=badge]').value,lb=fast&&bd&&!bd.startsWith('산맥');const t=[lo?`사냥력 ${pw.toLocaleString()}은 우선 검토 줄 조건(1.7만)보다 조금 낮아요.`:'',gs?'우선 검토 줄은 길드전 매주 참여가 조건이에요.':'',lb?'우선 검토 줄 증표 조건은 「산맥을 넘는 폭풍」이에요.':''].filter(Boolean);w.hidden=!t.length;if(t.length)w.textContent=t.join(' ')+' 그래도 신청할 수 있지만, 기본 줄이 더 맞을 수 있어요.';};
-  f.querySelectorAll('.jlc').forEach(b=>b.onclick=()=>setLine(b.dataset.line));f.querySelector('[name=power]').addEventListener('input',jWarn);f.querySelectorAll('[name=gwar]').forEach(x=>x.addEventListener('change',jWarn));f.querySelector('[name=badge]').addEventListener('change',jWarn);setLine('fast');
+  const jWarn=()=>{const w=document.getElementById('jwarn');if(!w)return;const pw=+f.querySelector('[name=power]').value||0;const fast=f.dataset.line==='fast',lo=fast&&pw>0&&pw<17000,gs=fast&&(f.querySelector('[name=gwar]:checked')||{}).value==='some';const bd=f.querySelector('[name=badge]').value,lb=fast&&JBADGE.slice(1).includes(bd.trim());const t=[lo?`사냥력 ${pw.toLocaleString()}은 우선 검토 줄 조건(1.7만)보다 조금 낮아요.`:'',gs?'우선 검토 줄은 길드전 매주 참여가 조건이에요.':'',lb?'우선 검토 줄 증표 조건은 「산맥을 넘는 폭풍」이에요.':''].filter(Boolean);w.hidden=!t.length;if(t.length)w.textContent=t.join(' ')+' 그래도 신청할 수 있지만, 기본 줄이 더 맞을 수 있어요.';};
+  f.querySelectorAll('.jlc').forEach(b=>b.onclick=()=>setLine(b.dataset.line));f.querySelector('[name=power]').addEventListener('input',jWarn);f.querySelectorAll('[name=gwar]').forEach(x=>x.addEventListener('change',jWarn));f.querySelector('[name=badge]').addEventListener('input',jWarn);setLine('fast');
   f.onsubmit=async e=>{
     e.preventDefault(); const fd=new FormData(f); const rec=Object.fromEntries(fd.entries());
     rec.gwar=(f.querySelector('[name=gwar]:checked')||{}).value||''; if(rec.line==='basic'){rec.badge=rec.badge_b;rec.power='';rec.breaks='';} delete rec.badge_b;
     if(!String(rec.nickname||'').trim()||!String(rec.message||'').trim()){msg.textContent='닉네임과 한마디를 적어 주세요.';msg.className='jmsg err';return;}
-    if(!String(rec.badge||'').trim()){msg.textContent='현재 백련의 증표 단계를 골라 주세요.';msg.className='jmsg err';return;}
+    if(!String(rec.badge||'').trim()){msg.textContent='현재 백련의 증표를 골라 주거나 적어 주세요.';msg.className='jmsg err';return;}
     if(rec.line==='fast'&&(!String(rec.power||'').trim()||!String(rec.breaks||'').trim())){msg.textContent='우선 검토 줄은 사냥력과 돌파 현황도 적어 주세요.';msg.className='jmsg err';return;}
     if(!rec.gwar){msg.textContent='길드전 참여를 골라 주세요.';msg.className='jmsg err';return;}
     if(!onNetlify()){msg.innerHTML=`이 화면에서는 신청이 저장되지 않아요. 공략집 사이트(<a href="${SITE}/#join" target="_blank" rel="noopener">${SITE.replace('https://','')}</a>)에서 남겨 주세요.`;msg.className='jmsg err';return;}
