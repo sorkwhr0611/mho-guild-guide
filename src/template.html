@@ -1079,7 +1079,7 @@ header .kakao{grid-row:1;grid-column:2}
 .gadv.own{opacity:1;border-color:var(--accent)}
 .gadh{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}.gadh b{font-size:14.5px}.gadh small{margin-left:auto;font-size:12px;display:inline-flex;align-items:center;gap:3px}
 .gpk{font-size:11px;font-weight:800;padding:1px 6px;border-radius:99px;background:var(--accent);color:#fff}
-.gbr{display:flex;gap:3px}.gbr button{flex:1;font:inherit;font-size:12.5px;font-weight:700;padding:5px 0;border-radius:7px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;min-width:0}
+.gbr{display:flex;gap:3px}.gbr{flex-wrap:wrap}.gbr button{flex:1 0 calc(25% - 3px);font:inherit;font-size:12.5px;font-weight:700;padding:5px 0;border-radius:7px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;min-width:0}
 .gbr button.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .gadv .gtw{gap:4px}.gadv .gwb{font-size:12.5px;padding:3px 9px}
 .gtc.gtc2x{grid-template-rows:none;align-content:start}
@@ -1938,6 +1938,7 @@ function gUpSat(){const k=new Date(Date.now()+9*36e5);const sat=GUILD.sat||kstSa
 /* ---- 길드전 고정 파티 (내 정보 → 라운드별 무기 자동 추천 → 파장 수정 · 확인 체크 · 댓글) ---- */
 const GPICK=['미도리','스티리아','프레야']; /* 픽업 캐릭터: 같은 무기면 먼저 추천 */
 const GPW=[1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2];const gpwL=v=>v<=1.5?'1.5만↓':v>=2.2?'2.2만↑':v.toFixed(1)+'만';
+const gbrL=x=>x===0?'명함':x+'돌';
 const GWS={'헤비보우건':'헤보','차지액스':'차액'};const gws=w=>GWS[w]||w;
 const GADV=()=>{const B=(D.builds||[]).filter(b=>b.group==='adv');const L=B.map(b=>({n:b.name,w:b.type||'',e:b.elem||''}));if(!L.some(x=>x.n==='헤이즈'))L.push({n:'헤이즈',w:'',e:''});
   const rk=x=>GPICK.includes(x.n)?0:1;return L.sort((a,b)=>rk(a)-rk(b));};
@@ -1982,7 +1983,7 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
   const me=GUILD.roster.find(m=>gnorm(m.name)===gnorm(gGet(GNICK,'')));const myP=me&&profs[me.id];
   const R=gwWeek(wk);
   const adv=GADV();const myCh=(myP&&myP.ch)||{};
-  const brRow=(n)=>{const v=myCh[n];return `<span class="gbr" data-ch="${esc(n)}">${['없음',0,1,2,3,4].map((x,i)=>{const val=i?x:'';const on=i?v===x:v===undefined;return `<button type="button" data-v="${val}" class="${on?'on':''}" aria-pressed="${on}">${i?x+'돌':'없음'}</button>`;}).join('')}</span>`;};
+  const brRow=(n)=>{const v=myCh[n];return `<span class="gbr" data-ch="${esc(n)}">${['없음',0,1,2,3,4,5,6].map((x,i)=>{const val=i?x:'';const on=i?v===x:v===undefined;return `<button type="button" data-v="${val}" class="${on?'on':''}" aria-pressed="${on}">${i?gbrL(x):'없음'}</button>`;}).join('')}</span>`;};
   const advCard=a=>`<div class="gadv${myCh[a.n]!==undefined?' own':''}" data-adv="${esc(a.n)}"><div class="gadh">${PHT(a.n,'gci')}<b>${esc(a.n)}</b>${GPICK.includes(a.n)?'<span class="gpk">픽업</span>':''}<small class="cat">${a.w?esc(a.w):'무기 확인 중'}${a.e?' · '+ic(a.e)+esc(a.e):''}</small></div>${brRow(a.n)}</div>`;
   const meBox=`<div class="gtme" id="gtme"><b class="gh3" style="margin:0">🙋 내 정보 <small class="cat">처음 한 번만 · 바뀌면 다시 저장</small></b>
     <p class="cat gnote">사냥력 · 가진 캐릭터 · 돌파를 체크해 두면, 매주 길드전 몬스터에 맞춰 <b>라운드별로 쓸 캐릭터·무기를 자동 추천</b>해요. 예전 「역할(돌격·교란·지원)」 입력은 초기화됐어요. 다시 입력해 주세요.</p>
@@ -1993,7 +1994,7 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
     <div class="jmsg" id="gtmsg" role="status">${me?`${esc(me.name)} · ${myP?`저장됨: 사냥력 ${gpwL(myP.pw)} · 캐릭터 ${Object.keys(myP.ch).length}명`:'아직 정보를 안 적었어요'}${A.has(me.id)?` · ${md(wk)} 불참으로 표시됨`:''}`:''}</div></div>`;
   const unlocked=p=>GUILD.admin||!!gPin.get(p.id);
   const cell=(p,x,id,ul)=>{const o=x.out[id];const pf=profs[id];
-    const sel=ul&&pf?`<select data-pick="${esc(p.id)}|${x.r.n}|${esc(id)}" aria-label="${esc(by[id].name)} ${x.r.n}라운드 무기 바꾸기"><option value="">자동 추천${o&&!o.man?' ('+esc(o.o.c)+' '+gws(o.o.w)+')':''}</option>${gOpts(pf).map(q=>`<option value="${esc(gKey(q))}"${o&&o.man&&gKey(o.o)===gKey(q)?' selected':''}>${esc(q.c)} ${gws(q.w)} · ${q.br}돌</option>`).join('')}</select><i class="gpe">✎</i>`:'';
+    const sel=ul&&pf?`<select data-pick="${esc(p.id)}|${x.r.n}|${esc(id)}" aria-label="${esc(by[id].name)} ${x.r.n}라운드 무기 바꾸기"><option value="">자동 추천${o&&!o.man?' ('+esc(o.o.c)+' '+gws(o.o.w)+')':''}</option>${gOpts(pf).map(q=>`<option value="${esc(gKey(q))}"${o&&o.man&&gKey(o.o)===gKey(q)?' selected':''}>${esc(q.c)} ${gws(q.w)} · ${gbrL(q.br)}</option>`).join('')}</select><i class="gpe">✎</i>`:'';
     if(!o)return `<td class="gpc none${sel?' ed':''}">${pf?'—':'정보 없음'}${sel}</td>`;
     return `<td class="gpc${o.man?' man':''}${(x.r.w||[]).includes(o.o.w)?' bon':''}${sel?' ed':''}" title="${esc(o.o.c)} ${esc(o.o.w)}${o.man?' · 파장 지정':' · 자동 추천'}">${PHT(o.o.c,'gci')}<span><b>${gws(o.o.w)}</b><small>${esc(o.o.c)}</small></span>${sel}</td>`;};
   const card=(p,i)=>{const n=p.members.length,ab=p.members.filter(id=>A.has(id)).length,ul=!ed&&unlocked(p),pl=gPlanFor(p,profs,wk),ack=p.members.filter(id=>ACK[id]).length;

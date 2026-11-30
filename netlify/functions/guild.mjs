@@ -233,7 +233,7 @@ export default async (req) => {
     await store.setJSON("abs:" + d, a);
     return json({ ok: true, ...(await teamView()), me: m.id });
   }
-  // 내 정보 (최초 1회): 사냥력 구간 · 보유 캐릭터별 돌파(0~4) · 주인공 무기
+  // 내 정보 (최초 1회): 사냥력 구간 · 보유 캐릭터별 돌파(0=명함 ~ 6=풀돌) · 주인공 무기
   if (act === "team.prof") {
     const m = inRoster(b.nickname);
     if (!m || !m.id) return err(norm(b.nickname) ? "not_member" : "nickname");
@@ -244,7 +244,7 @@ export default async (req) => {
       const pw = Number(b.pw);
       if (!PW.includes(pw)) return err("pw");
       const ch = {};
-      Object.entries(b.ch && typeof b.ch === "object" ? b.ch : {}).slice(0, 40).forEach(([k, v]) => { const n = clip(k, 12), x = parseInt(v, 10); if (n && x >= 0 && x <= 4) ch[n] = x; });
+      Object.entries(b.ch && typeof b.ch === "object" ? b.ch : {}).slice(0, 40).forEach(([k, v]) => { const n = clip(k, 12), x = parseInt(v, 10); if (n && x >= 0 && x <= 6) ch[n] = x; });
       if (!Object.keys(ch).length) return err("chars");
       const hw = [...new Set((Array.isArray(b.hw) ? b.hw : []).map((x) => clip(x, 10)).filter((x) => WEAPONS.includes(x)))];
       team.prof[m.id] = { pw, ch, hw, at: Date.now() };
