@@ -1968,9 +1968,10 @@ function gPlanFor(p,profs,wk){const R=gwWeek(wk),P=((GUILD.plan||{})[wk]||{}).pi
   return R.map(r=>{const auto=gRec(p.members,profs,r),set=pp[r.n]||{},out={};p.members.forEach(id=>{const k=set[id];if(k){const [c,w,e]=k.split('|');const o=gOpts(profs[id]).find(x=>x.c===c&&x.w===w&&(!e||x.e===e))||{c,w,e:e||'',br:0};out[id]={o,man:true};}else if(auto[id])out[id]={o:auto[id],man:false};});
     const ok=!(r.w||[]).length||Object.values(out).some(x=>r.w.includes(x.o.w));return {r,out,ok};});}
 const gwWeek=wk=>(D.gwar&&D.gwar.date===wk&&D.gwar.rounds)||[];
-function gTeamAuto(members,profs,size){const L=members.filter(m=>profs[m.id]).sort((a,b)=>profs[b.id].pw-profs[a.id].pw);const n=Math.max(1,Math.ceil(L.length/size));
-  /* 길드 랭킹은 상위 5파티 합산이라 사냥력 높은 순서로 1파티부터 채워요 */
-  return Array.from({length:n},(_,i)=>({id:'',name:`${i+1}파티`,leader:null,members:L.slice(i*size,(i+1)*size).map(m=>m.id)}));}
+/* 파티 정리: 파티원은 그대로 두고, 파티 안에서 사냥력 높은 순으로 줄 세운 뒤 빈자리만 파티 없는 단원(정보 입력한 사람, 사냥력 순)으로 채워요 */
+function gTeamAuto(parties,members,profs,size){const pw=id=>(profs[id]||{}).pw||0;const placed=new Set(parties.flatMap(p=>p.members));
+  const free=members.filter(m=>profs[m.id]&&!placed.has(m.id)).sort((a,b)=>pw(b.id)-pw(a.id)).map(m=>m.id);
+  return parties.map(p=>{const ms=p.members.slice();while(ms.length<size&&free.length)ms.push(free.shift());ms.sort((a,b)=>pw(b)-pw(a));return Object.assign({},p,{members:ms});});}
 function teamText(){const T=GUILD.team,wk=gUpSat(),A=new Set(GUILD.abs[wk]||[]),by=Object.fromEntries(GUILD.roster.map(m=>[m.id,m])),profs=T.prof||{};
   return `⚔️ ${md(wk)} 길드전 고정 파티\n`+T.parties.map(p=>{const pl=gPlanFor(p,profs,wk);
     return `\n[${p.name}] ${p.members.length}/${T.size}명\n`+p.members.map(id=>{const m=by[id];if(!m)return '';const pf=profs[id];
@@ -2022,7 +2023,7 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
    ${free.length?`<p class="gfree"><b>파티 없는 단원 ${free.length}명</b> ${free.map(m=>`<span class="gfm">${esc(m.name)} <span class="gpw">${gpwL(profs[m.id].pw)}</span>${ed?`<select data-mv="${esc(m.id)}" aria-label="파티 넣기"><option value="">파티 고르기</option>${parties.map((q,j)=>`<option value="${j}">${esc(q.name)}</option>`).join('')}</select>`:''}</span>`).join('')}</p>`:''}
    ${GUILD.admin&&noP.length?`<details class="ggone"><summary>정보 미입력 ${noP.length}명</summary><p class="cat">${noP.map(m=>esc(m.name)).join(', ')}</p></details>`:''}
    <div class="gtbar"><button type="button" id="gtkakao"${parties.length?'':' disabled'}>📋 카톡 공유용 파티표 복사</button><span class="cat" id="gtkmsg"></span></div>
-   ${GUILD.admin?(ed?`<div class="gsave"><label class="jf" style="min-width:0"><span>파티 인원</span><select id="gtsize">${[2,3,4].map(x=>`<option${x===size?' selected':''}>${x}</option>`).join('')}</select></label><button type="button" id="gtauto">🔀 사냥력 순 자동 편성</button><button type="button" id="gtadd">＋ 파티 추가</button><span style="flex:1"></span><button type="button" class="pri" id="gtput"${dirty?'':' disabled'}>✓ 파티 저장${dirty?' (바뀐 내용 있음)':''}</button><button type="button" id="gtcancel">${dirty?'되돌리고 닫기':'닫기'}</button></div><p class="cat gnote">🔑 칸은 파티 비밀번호(숫자 4자리)예요. 파장에게 알려 주면 그 파티의 라운드별 무기와 빈자리를 직접 바꿀 수 있어요. 기본값은 1파티 0000, 2파티 1111 … 6파티 5555예요. 자동 편성은 정보를 입력한 단원을 사냥력 높은 순으로 1파티부터 채워요(길드 랭킹은 상위 5파티 합산).</p>`
+   ${GUILD.admin?(ed?`<div class="gsave"><label class="jf" style="min-width:0"><span>파티 인원</span><select id="gtsize">${[2,3,4].map(x=>`<option${x===size?' selected':''}>${x}</option>`).join('')}</select></label><button type="button" id="gtauto">🔀 파티 안 정리 · 빈자리 채우기</button><button type="button" id="gtadd">＋ 파티 추가</button><span style="flex:1"></span><button type="button" class="pri" id="gtput"${dirty?'':' disabled'}>✓ 파티 저장${dirty?' (바뀐 내용 있음)':''}</button><button type="button" id="gtcancel">${dirty?'되돌리고 닫기':'닫기'}</button></div><p class="cat gnote">🔑 칸은 파티 비밀번호(숫자 4자리)예요. 파장에게 알려 주면 그 파티의 라운드별 무기와 빈자리를 직접 바꿀 수 있어요. 기본값은 1파티 0000, 2파티 1111 … 6파티 5555예요. 「파티 안 정리」는 파티원을 다른 파티로 옮기지 않아요. 파티마다 사냥력 높은 순으로 줄을 세우고, 빈자리가 있으면 파티 없는 단원(정보 입력한 사람)을 사냥력 순으로 1파티부터 채워요. 저장 전까지는 반영 안 돼요.</p>`
      :`<div class="gsave"><button type="button" id="gtedit">🛠️ 파티 짜기 · 비밀번호</button></div>`):''}`;
   const $=id=>document.getElementById(id),msg=t=>{const m=$('gtmsg');if(m)m.textContent=t;};
   const apply=j=>{GUILD.team=j.team;GUILD.abs=j.abs;if(j.plan)GUILD.plan=j.plan;};
@@ -2074,8 +2075,7 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
   $('gtcancel').onclick=()=>{GUILD.tdraft=null;GUILD.tedit=false;paintTeam();};
   $('gtsize').onchange=()=>{dr.size=+$('gtsize').value;paintTeam();};
   $('gtadd').onclick=()=>{const k=dr.parties.length;dr.parties.push({id:'',name:`${k+1}파티`,leader:null,members:[],pin:String(k%10).repeat(4)});paintTeam();};
-  $('gtauto').onclick=()=>{if(dr.parties.some(p=>p.members.length)&&!confirm('지금 파티 구성을 지우고 사냥력 순으로 새로 짤까요? (파티 이름·비밀번호는 그대로, 저장 전까지는 반영 안 돼요)'))return;
-    const np=gTeamAuto(live,profs,dr.size);dr.parties=np.map((p,k)=>Object.assign({},dr.parties[k]||{id:'',name:p.name,pin:String(k%10).repeat(4)},{members:p.members,leader:null}));paintTeam();};
+  $('gtauto').onclick=()=>{if(!dr.parties.length){alert('먼저 「＋ 파티 추가」로 파티를 만들어 주세요.');return;}dr.parties=gTeamAuto(dr.parties,live,profs,dr.size);paintTeam();};
   el.querySelectorAll('[data-nm]').forEach(i=>i.onchange=()=>{dr.parties[+i.dataset.nm].name=i.value.trim()||`${+i.dataset.nm+1}파티`;paintTeam();});
   el.querySelectorAll('[data-pin]').forEach(i=>i.onchange=()=>{const v=i.value.trim();if(!/^\d{4}$/.test(v)){alert('비밀번호는 숫자 4자리예요.');i.value=dr.parties[+i.dataset.pin].pin||'';return;}dr.parties[+i.dataset.pin].pin=v;paintTeam();});
   el.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{dr.parties.splice(+b.dataset.del,1);paintTeam();});
