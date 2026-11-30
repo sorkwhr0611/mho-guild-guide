@@ -1705,7 +1705,7 @@ async function joinApi(method,body,qs=''){
 }
 const fmtT=ms=>{const d=new Date(ms);return `${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;};
 // 백련의 증표 단계 (높은 순, 길마 확인). 목록에 없으면 직접 적을 수 있어요
-const JBADGE=['산맥을 넘는 폭풍','전승의 여행자','전설의 명장','수렵의 달인','역전의 달인'];
+const JBADGE=['산맥을 넘는 폭풍','전승의 여행자','전설의 명장','수렵 마스터','역전의 달인','중견 개척자','노련한 탐험가','믿음직한 선배','초보 모험가','신참 모험가'];
 function joinList(){
   if(!onNetlify()) return `<p class="cat" style="margin:0">신청 현황은 공략집 사이트에서 볼 수 있어요 → <a href="${SITE}/#join" target="_blank" rel="noopener">${SITE.replace('https://','')}</a></p>`;
   if(JOIN.err) return `<p class="jmsg err" style="margin:0">${esc(JOIN.err)}</p>`;
