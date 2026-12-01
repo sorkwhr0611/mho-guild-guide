@@ -1960,7 +1960,7 @@ function gUpSat(){const k=new Date(Date.now()+9*36e5);const sat=GUILD.sat||kstSa
 /* ---- 길드전 고정 파티 (내 정보 → 라운드별 무기 자동 추천 → 파장 수정 · 확인 체크 · 댓글) ---- */
 const GPICK=['미도리','스티리아','프레야']; /* 픽업 캐릭터: 같은 무기면 먼저 추천 */
 const GPW=[1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2];const gpwL=v=>v<=1.5?'1.5만↓':v>=2.2?'2.2만↑':v.toFixed(1)+'만';
-const gbrL=x=>x===0?'명함':x+'돌';
+const gbrL=x=>x===0?'명함':x>=6?'풀돌':x+'돌';
 const GEL=['불','물','번개','얼음','용'];
 /* 주인공 무기-속성 조합 (예전 저장분은 무기×속성으로 풀어요) */
 const gHS=pf=>pf&&Array.isArray(pf.hs)&&pf.hs.length?pf.hs:(pf?(pf.hw||[]).flatMap(w=>((pf.he||[]).length?pf.he:['']).map(e=>[w,e])):[]);
