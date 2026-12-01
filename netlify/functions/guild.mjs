@@ -30,7 +30,10 @@ const activeOn = (m, d) => (!m.from || m.from <= d) && (!m.to || d < m.to);
 // 다음 주 토요일까지는 미리 만들어 둘 수 있어요
 const nextSaturday = () => new Date(new Date(lastSaturday() + "T00:00:00Z").getTime() + 7 * 864e5).toISOString().slice(0, 10);
 // 파티 비밀번호: 따로 정하지 않았으면 1파티 0000, 2파티 1111 … 6파티 5555
-const pinOf = (team, pt) => pt.pin || String(Math.max(0, (team.parties || []).indexOf(pt)) % 10).repeat(4);
+const FIXED = 6; // 1~6파티는 고정 파티(파장 비밀번호), 7파티부터는 누구나 넣고 빼는 자유 파티
+const pIdx = (team, pt) => Math.max(0, (team.parties || []).indexOf(pt));
+const pinOf = (team, pt) => (pIdx(team, pt) >= FIXED ? "" : pt.pin || String(pIdx(team, pt) % 10).repeat(4));
+const canLead = (team, pt, pin, admin) => admin || pIdx(team, pt) >= FIXED || clip(pin, 8) === pinOf(team, pt);
 const isSat = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && new Date(d + "T00:00:00Z").getUTCDay() === 6;
 
 function pollView(p, admin) {
@@ -289,7 +292,7 @@ export default async (req) => {
       L.push({ id: uid("c"), at: Date.now(), nick: m.name, text });
       if (L.length > MAX_CM) L.splice(0, L.length - MAX_CM);
     } else {
-      if (!isAdmin && !(clip(b.pin, 8) === pinOf(team, pt))) return err("pin", 403);
+      if (!canLead(team, pt, b.pin, isAdmin)) return err("pin", 403);
       pl.cm[pt.id] = L.filter((c) => c.id !== clip(b.id, 40));
     }
     await store.setJSON("tplan:" + d, pl);
@@ -300,13 +303,13 @@ export default async (req) => {
     const team = await getTeam();
     // 비밀번호만으로 내 파티 찾기 (파장 모드 들어가기)
     if (String(b.op || "") === "who") {
-      const pt = (team.parties || []).find((x) => pinOf(team, x) === clip(b.pin, 8));
+      const pt = (team.parties || []).find((x) => pinOf(team, x) && pinOf(team, x) === clip(b.pin, 8));
       if (!pt) return err("pin", 403);
       return json({ ok: true, pid: pt.id, name: pt.name });
     }
     const pt = (team.parties || []).find((x) => x.id === clip(b.pid, 20));
     if (!pt) return err("not_found", 404);
-    if (!isAdmin && !(clip(b.pin, 8) === pinOf(team, pt))) return err("pin", 403);
+    if (!canLead(team, pt, b.pin, isAdmin)) return err("pin", 403);
     const op = String(b.op || "");
     if (op === "check") return json({ ok: true });
     if (op === "pick") {
@@ -347,7 +350,7 @@ export default async (req) => {
       const leader = members.includes(clip(p.leader, 40)) ? clip(p.leader, 40) : null;
       const id = clip(p.id, 20) || uid("t");
       const old = (team.parties || []).find((x) => x.id === id);
-      const pin = /^\d{4}$/.test(String(p.pin || "")) ? String(p.pin) : (old && old.pin) || String(i % 10).repeat(4); // 기본: 1파티 0000, 2파티 1111 …
+      const pin = i >= FIXED ? "" : /^\d{4}$/.test(String(p.pin || "")) ? String(p.pin) : (old && old.pin) || String(i % 10).repeat(4); // 기본: 1파티 0000, 2파티 1111 … (7파티부터 비번 없음)
       return { id, name: clip(p.name, 20) || `${i + 1}파티`, leader, members, pin };
     });
     team.size = size; team.parties = parties; team.at = Date.now();
