@@ -1985,10 +1985,10 @@ function gPlanFor(p,profs,wk){const R=gwWeek(wk),P=((GUILD.plan||{})[wk]||{}).pi
   return R.map(r=>{const auto=gRec(p.members,profs,r),set=pp[r.n]||{},out={};p.members.forEach(id=>{const k=set[id];if(k){const [c,w,e]=k.split('|');const o=gOpts(profs[id]).find(x=>x.c===c&&x.w===w&&(!e||x.e===e))||{c,w,e:e||'',br:0};out[id]={o,man:true};}else if(auto[id])out[id]={o:auto[id],man:false};});
     const ok=!(r.w||[]).length||Object.values(out).some(x=>r.w.includes(x.o.w));return {r,out,ok};});}
 const gwWeek=wk=>(D.gwar&&D.gwar.date===wk&&D.gwar.rounds)||[];
-/* 파티 정리: 파티원은 그대로 두고, 파티 안에서 사냥력 높은 순으로 줄 세운 뒤 빈자리만 파티 없는 단원(정보 입력한 사람, 사냥력 순)으로 채워요 */
+/* 파티 정리: 파장은 자기 파티 맨 위에 고정, 파티원은 그대로 두고, 파티 안에서 사냥력 높은 순으로 줄 세운 뒤 빈자리만 파티 없는 단원(정보 입력한 사람, 사냥력 순)으로 채워요 */
 function gTeamAuto(parties,members,profs,size){const pw=id=>(profs[id]||{}).pw||0;const placed=new Set(parties.flatMap(p=>p.members));
   const free=members.filter(m=>profs[m.id]&&!placed.has(m.id)).sort((a,b)=>pw(b.id)-pw(a.id)).map(m=>m.id);
-  return parties.map(p=>{const ms=p.members.slice();while(ms.length<size&&free.length)ms.push(free.shift());ms.sort((a,b)=>pw(b)-pw(a));return Object.assign({},p,{members:ms});});}
+  return parties.map(p=>{const ms=p.members.slice();while(ms.length<size&&free.length)ms.push(free.shift());ms.sort((a,b)=>(b===p.leader)-(a===p.leader)||pw(b)-pw(a));return Object.assign({},p,{members:ms,leader:p.leader||null});});}
 function teamText(){const T=GUILD.team,wk=gUpSat(),A=new Set(GUILD.abs[wk]||[]),by=Object.fromEntries(GUILD.roster.map(m=>[m.id,m])),profs=T.prof||{};
   return `⚔️ ${md(wk)} 길드전 고정 파티\n`+T.parties.map(p=>{const pl=gPlanFor(p,profs,wk);
     return `\n[${p.name}] ${p.members.length}/${T.size}명\n`+p.members.map(id=>{const m=by[id];if(!m)return '';const pf=profs[id];
@@ -2046,8 +2046,8 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
   const waitBox=`<section class="gwait"><div class="gwh"><b>대기 멤버 ${wait.length}명</b><small class="cat">파티가 없는 단원이에요${myLead&&myLead.members.length<size?` · 「＋」를 누르면 ${esc(myLead.name)}에 들어가요`:''}</small></div>${wait.length?`<div class="gwl">${wait.map(m=>`<span class="gwm"><b>${esc(m.name)}</b>${pwTag(m.id)}${ed?`<select data-mv="${esc(m.id)}" aria-label="${esc(m.name)} 파티 보내기"><option value="">파티로 →</option>${parties.map((q,j)=>`<option value="${j}"${q.members.length>=size?' disabled':''}>${esc(q.name)}${q.members.length>=size?' (꽉 참)':''}</option>`).join('')}</select>`:myLead&&myLead.members.length<size?`<button type="button" class="gwadd2" data-in2="${esc(m.id)}" aria-label="${esc(m.name)} 우리 파티에 넣기">＋</button>`:''}</span>`).join('')}</div>`:'<p class="cat" style="margin:0">모두 파티에 들어가 있어요.</p>'}</section>`;
   const leadBtn=GUILD.admin?'':myLead?`<button type="button" class="gpbtn on" id="gtlead">🔓 ${esc(myLead.name)} 파장 모드 끄기</button>`:`<button type="button" class="gpbtn" id="gtlead">🔑 파장 모드</button>`;
   el.innerHTML=gwarHTML(true)+meBox+(ed?`
-   <div class="gsave gmbar"><b>🛠️ 파티 관리</b><label class="gmsz">인원<select id="gtsize">${[2,3,4].map(x=>`<option${x===size?' selected':''}>${x}</option>`).join('')}</select></label><button type="button" id="gtadd">＋ 파티</button><button type="button" id="gtauto" title="파티원은 그대로 두고, 파티 안에서 사냥력 순으로 정리 + 빈자리만 채워요">🔀 정리·빈자리 채우기</button><span style="flex:1"></span><button type="button" class="pri" id="gtput"${dirty?'':' disabled'}>✓ 저장${dirty?' (바뀜)':''}</button><button type="button" id="gtcancel">${dirty?'취소':'닫기'}</button></div>
-   <p class="cat gnote">👑 누르면 파장 · ✕ 누르면 대기로 · 빈자리 칸에서 대기 멤버 넣기 · 「비번」은 파장 비밀번호(숫자 4자리, 기본 1파티 0000 … 6파티 5555). 다 바꾼 뒤 <b>✓ 저장</b>을 눌러야 반영돼요.</p>
+   <div class="gsave gmbar"><b>🛠️ 파티 관리</b><label class="gmsz">인원<select id="gtsize">${[2,3,4].map(x=>`<option${x===size?' selected':''}>${x}</option>`).join('')}</select></label><button type="button" id="gtadd">＋ 파티</button><button type="button" id="gtauto" title="파장·파티원은 그대로 두고, 파티 안에서 사냥력 순으로 정리 + 빈자리만 채워요">🔀 정리·빈자리 채우기</button><span style="flex:1"></span><button type="button" class="pri" id="gtput"${dirty?'':' disabled'}>✓ 저장${dirty?' (바뀜)':''}</button><button type="button" id="gtcancel">${dirty?'취소':'닫기'}</button></div>
+   <p class="cat gnote">👑 누르면 파장(자동 정리해도 그 파티에 고정) · ✕ 누르면 대기로 · 빈자리 칸에서 대기 멤버 넣기 · 「비번」은 파장 비밀번호(숫자 4자리, 기본 1파티 0000 … 6파티 5555). 다 바꾼 뒤 <b>✓ 저장</b>을 눌러야 반영돼요.</p>
    ${parties.length?`<div class="gtl gml">${parties.map(mcard).join('')}</div>`:'<p class="cat">「＋ 파티」를 눌러 파티를 만들어 주세요.</p>'}
    ${waitBox}
    ${noP.length?`<details class="ggone"><summary>내 정보 안 적은 단원 ${noP.length}명</summary><p class="cat">${noP.map(m=>esc(m.name)).join(', ')}</p></details>`:''}`
