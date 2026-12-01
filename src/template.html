@@ -1982,8 +1982,10 @@ function gRec(members,profs,r){const res={};members.forEach(id=>{const L=gOpts(p
   return res;}
 /* 파장이 바꾼 무기가 있으면 그걸, 없으면 자동 추천 */
 function gPlanFor(p,profs,wk){const R=gwWeek(wk),P=((GUILD.plan||{})[wk]||{}).picks||{},pp=P[p.id]||{};
-  return R.map(r=>{const auto=gRec(p.members,profs,r),set=pp[r.n]||{},out={};p.members.forEach(id=>{const k=set[id];if(k){const [c,w,e]=k.split('|');const o=gOpts(profs[id]).find(x=>x.c===c&&x.w===w&&(!e||x.e===e))||{c,w,e:e||'',br:0};out[id]={o,man:true};}else if(auto[id])out[id]={o:auto[id],man:false};});
+  return R.map(r=>{const auto=gRec(p.members,profs,r),set=pp[r.n]||{},out={},sg=gRsig(r);p.members.forEach(id=>{let k=set[id];if(k&&k.includes('#')){const [kk,ks]=k.split('#');k=ks===sg?kk:'';}if(k){const [c,w,e]=k.split('|');const o=gOpts(profs[id]).find(x=>x.c===c&&x.w===w&&(!e||x.e===e))||{c,w,e:e||'',br:0};out[id]={o,man:true};}else if(auto[id])out[id]={o:auto[id],man:false};});
     const ok=!(r.w||[]).length||Object.values(out).some(x=>r.w.includes(x.o.w));return {r,out,ok};});}
+/* 라운드 정보 지문: 몬스터·약점·보너스 무기가 바뀌면 파장이 바꾼 칸은 자동 추천으로 돌아가요 */
+const gRsig=r=>{let h=0;const t=[r.mon,r.weak,(r.w||[]).join('/')].join('|');for(const c of t)h=(h*31+c.charCodeAt(0))>>>0;return h.toString(36);};
 const gwWeek=wk=>(D.gwar&&D.gwar.date===wk&&D.gwar.rounds)||[];
 /* 파티 정리: 파장은 자기 파티 맨 위에 고정, 파티원은 그대로 두고, 파티 안에서 사냥력 높은 순으로 줄 세운 뒤 빈자리만 파티 없는 단원(정보 입력한 사람, 사냥력 순)으로 채워요 */
 function gTeamAuto(parties,members,profs,size){const pw=id=>(profs[id]||{}).pw||0;const placed=new Set(parties.flatMap(p=>p.members));
@@ -2104,7 +2106,7 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
   el.querySelectorAll('[data-in2]').forEach(b=>b.onclick=async()=>{if(!myLead)return;b.disabled=true;await lead(myLead.id,{op:'mem',members:[...myLead.members,b.dataset.in2]});paintTeam();});
   el.querySelectorAll('[data-cdel]').forEach(b=>b.onclick=async()=>{const [pid,id]=b.dataset.cdel.split('|');if(!confirm('이 댓글을 지울까요?'))return;
     try{const j=await guildApi('POST',{action:'team.cmdel',date:wk,pid,id,pin:gPin.get(pid)});apply(j);GUILD.cmOpen=pid;}catch(e){alert(gmsg(e));}paintTeam();});
-  el.querySelectorAll('select[data-pick]').forEach(s=>s.onchange=async()=>{const [pid,n,mid]=s.dataset.pick.split('|');s.disabled=true;await lead(pid,{op:'pick',date:wk,n:+n,mid,opt:s.value});paintTeam();});
+  el.querySelectorAll('select[data-pick]').forEach(s=>s.onchange=async()=>{const [pid,n,mid]=s.dataset.pick.split('|');s.disabled=true;const r=gwWeek(wk).find(x=>String(x.n)===String(n));await lead(pid,{op:'pick',date:wk,n:+n,mid,opt:s.value&&r?s.value+'#'+gRsig(r):s.value});paintTeam();});
   el.querySelectorAll('[data-out]').forEach(b=>b.onclick=async()=>{const [pid,id]=b.dataset.out.split('|');const p=(T.parties||[]).find(x=>x.id===pid);if(!p||!confirm(`${by[id].name}을(를) 파티에서 뺄까요?`))return;await lead(pid,{op:'mem',members:p.members.filter(x=>x!==id)});paintTeam();});
   el.querySelectorAll('select[data-in]').forEach(s=>s.onchange=async()=>{const pid=s.dataset.in,p=(T.parties||[]).find(x=>x.id===pid);if(!p||!s.value)return;s.disabled=true;await lead(pid,{op:'mem',members:[...p.members,s.value]});paintTeam();});
   if(!GUILD.admin)return;

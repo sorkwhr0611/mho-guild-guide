@@ -317,7 +317,7 @@ export default async (req) => {
       const pl = await getPlan(d);
       const P = (pl.picks[pt.id] = pl.picks[pt.id] || {});
       const R = (P[n] = P[n] || {});
-      const opt = clip(b.opt, 30);
+      const opt = clip(b.opt, 48); // "캐릭터|무기|속성#라운드지문"
       if (opt) R[mid] = opt; else delete R[mid];
       await store.setJSON("tplan:" + d, pl);
       return json({ ok: true, ...(await teamView()) });
