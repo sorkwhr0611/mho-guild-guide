@@ -24677,6 +24677,18 @@
      "12/02",
      "공략 업데이트",
      [
+      "생태 10 시간 실측(☆13 37초 vs ☆16 66초) 외",
+      "생태 10: 같은 프레야로 융광종 도스기르오스 ☆13 36.70초 · ☆16 1분 06초 (사진 1) · 루카 파티 필드 28 · 44초 vs 둥지 22 · 34초",
+      "조사 포인트 주간 상한: 생태 10은 20,000 (사진 1) · 생태 9는 17,500(확인 중) · 수렵혼옥 Ⅵ는 수천 개씩 쌓여요",
+      "서포터는 생존 스킬보다 방어구 14강이 먼저 · 디아네로(흑디아)는 53랭쯤부터 · 해머 융광 안쟈나프는 다리 · 몸통 위주",
+      "추천 장비 GameWith(헤보 19:40 갱신) · game8 확인 — 바뀐 세트 없어요"
+     ],
+     "dc-18142"
+    ],
+    [
+     "12/02",
+     "공략 업데이트",
+     [
       "차액 번개 실착 · 남는 삽화는 연금 계산 외",
       "주인공 차지액스 번개: 실제 장비 화면(14/14)이 GameWith 추천과 같아요 · 범용 연격 강화 7 vs 장전 강화 7 (사진 2)",
       "삽화: 빛 물감 = 경험치 5,000 · 물감으로 레벨 업, 남는 삽화는 연금(5장 → 1장) (사진 2) · 빛 물감 설명 바로잡음",
@@ -34498,20 +34510,21 @@
    "id": "dc-17436",
    "cat": "무기·세팅",
    "title": "흑각룡(디아네로) 방어구로 용속성 맞추기",
-   "date": "11-19",
+   "date": "12-02",
    "wt": "헤비보우건",
    "lines": [
     "흑각룡(디아블로스 아종) 방어구가 열리면서 용속성 세팅을 새로 짤 수 있어요.",
     "디아네로헬름 Ⅵ(레어도 13): 용속성 대미지 UP 2 · 두려움 없는 자 1 · 가드 테크닉 1",
     "디아네로코일 Ⅵ(레어도 13): 용속성 대미지 UP 3 · 기절 내성 1",
     "2세트 효과로 가드 불능 공격을 막을 수 있어서, 헤비보우건 기준으론 기존 용속성 세팅의 업그레이드판이라는 평이에요.",
-    "스크린숏은 헤비보우건 용속성 세팅 두 가지 예시예요."
+    "스크린숏은 헤비보우건 용속성 세팅 두 가지 예시예요.",
+    "디아네로 세트 = 흑디아(디아블로스 아종) 방어구예요. 처음부터 레어도 13이라 모험 랭크 53쯤부터 만들 수 있어요(답변 여러 개). 허리는 일반 디아블로스 꼬리와 같은 소재라 미리 만들 수 있어요(12/02)."
    ],
    "images": [
     "bn_17436_1",
     "bn_17436_2"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=17436"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=17436 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29652"
   },
   {
    "id": "dc-17611",
@@ -34750,13 +34763,14 @@
     "글라이더 게이지 상한 강화를 끝까지 하려면 경목이 2,000개 정도 필요해요. 연금할 때 경목만큼은 빼고 하세요.",
     "@img:bn_28279_0",
     "발명 → 글라이더 「에너지 상한」은 단계마다 경목 100개가 들어요(화면: 14/20단계). 20단계면 경목 2,000개라서, 경목은 연금에 넣지 말고 발명에 쓰세요. 출장 채집 시설이 있으면 금방 모여요(12/01).",
-    "글라이더 에너지 상한을 끝까지 올렸으면 그다음엔 경목을 연금에 넣어도 된다는 답이 많아요. 포획용 아이템은 경목보다 다른 재료가 먼저 모자라서, 경목이 남아돌아요(12/02 답변 여러 개)."
+    "글라이더 에너지 상한을 끝까지 올렸으면 그다음엔 경목을 연금에 넣어도 된다는 답이 많아요. 포획용 아이템은 경목보다 다른 재료가 먼저 모자라서, 경목이 남아돌아요(12/02 답변 여러 개).",
+    "조사 포인트 주간 상한은 생태 레벨에 따라 달라요 — 생태 10 화면은 「이번 주 상한 20,000 · 매주 월요일 05:00 초기화」, 생태 9는 17,500이라는 답이 있어요(확인 중). 「생태 레벨 10, 올릴까 말까」 글에 화면이 있어요."
    ],
    "images": [
     "bn_17987_1",
     "bd_6524_1"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=17987 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28091 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28279 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29506"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=17987 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28091 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28279 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29506 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29631"
   },
   {
    "id": "dc-18066",
@@ -34847,12 +34861,23 @@
     "올리기 전 체크: 생태 10 필드 = 전부 ☆16이라 Ⅵ 중에서도 제일 높은 쪽이에요. 지금 세팅으로 Ⅴ 몬스터와 Ⅵ 몬스터를 잡는 시간이 얼마나 차이 나는지 재 보고 정하세요. 「둥지 Ⅵ 한 번 쳐 보고 정하면 된다」는 답도 있어요.",
     "특히 속성별 무기가 아직 다 14강이 아니면, 약한 속성 몬스터에서 시간이 확 늘어요. 속성별 무기 14강 전에는 별로라는 데 동의하는 답이 여럿이에요. 작성자는 사냥력 14,000 · 지배자 무기 14강 2개 · 제작 무기 12~13강일 때 올렸다가 숙제가 4시간까지 걸렸대요.",
     "누구한테 맞나: 매일 긴급 퀘스트 2 · 4회를 다 털고 필드 몬스터를 전부 잡으며 삽화작을 하는 사람은 생태 9가 편해요(삽화작은 9와 10 차이가 없어요). 아직 방어구 강화에 Ⅵ 소재가 필요하면 필드에서 바로 Ⅵ 소재가 나오는 생태 10이 편하다는 후기도 있어요 — 「Ⅵ 소재 모으려고 둥지 돈 시간이 아깝다, 더 빨리 찍을 걸」. 이미 둥지로 장비 파밍을 끝냈으면 올릴 이유가 거의 없어요.",
-    "참고: 산맥 대미지 +20%는 다른 「주는 대미지」와 합산이라 산맥을 뚫어도 ☆13 → ☆16 체감을 다 메우진 못했다는 후기가 또 나왔어요."
+    "참고: 산맥 대미지 +20%는 다른 「주는 대미지」와 합산이라 산맥을 뚫어도 ☆13 → ☆16 체감을 다 메우진 못했다는 후기가 또 나왔어요.",
+    "■ 12/02 밤 추가 (같은 몬스터 시간 실측 · 조사 포인트 상한)",
+    "@img:bn_29640_1",
+    "같은 사람 · 같은 세팅(프레야 사냥력 18,518)으로 둥지 융광종 도스기르오스를 쳐 봤더니 ☆13은 36.70초, ☆16은 1분 06초였어요 — 거의 2배예요(콤보 실수 없이 잘 묶었을 때 기준 · 작성자 화면). 생태 10 필드는 전부 ☆16이라 이 차이가 필드 몬스터마다 붙어요.",
+    "다만 로딩 · 이동 · 갈무리 시간까지 치면 「30초 vs 1분」이 아니라 「1분 30초 vs 2분」 정도라는 답도 있어요.",
+    "풀돌 4명 파티(루카 사냥력 18,510) 영상 비교: 생태 10 필드(오의를 채운 상태)에서 융광종 푸케푸케 28초 · 융광종 도스쟈그라스 44초, 둥지 Ⅴ(☆13 · 처음엔 오의 없이)에서는 22초 · 34초였어요. 작성자 결론은 「삽화작 · 긴급 퀘스트로 필드를 매일 도는 사람은 고민해 보고, 업적 · 조사 노트를 다 채울 거면 올려라」예요.",
+    "수렵혼옥 Ⅵ는 생각보다 안 모자라요. 생태 9로 긴급 퀘스트 · 둥지만 돌았는데 수천 개(3,000 · 3,700 · 4,882개 화면)가 쌓였다는 글이 여럿이라, 혼옥 때문에 생태 10을 올릴 필요는 적다는 답이 많아요. 부위 소재(안쟈나프 꼬리 등)가 먼저 모자라요.",
+    "@img:bn_29631_1",
+    "생태 레벨이 높으면 조사 포인트 주간 상한도 올라가요 — 생태 10 화면은 「이번 주 상한 20,000」, 생태 9는 17,500이라는 답이 있어요(확인 중). 매주 월요일 05:00에 초기화돼요. 한 주 상한 차이가 정기환 6개쯤이라, 남는 한도는 연금으로 채워 두라는 답이에요.",
+    "사냥력 기준 체감(제보): 메인 딜러 1.5만 미만이면 주인공 기준 많이 힘들고, 1.5만 이상이면 긴급 퀘스트는 느려져도 Ⅵ 소재를 따로 안 모아도 돼서 비슷하고, 1.75만 이상이면 「생태 9 시절보다 조금 단단한 정도」래요. 산맥을 먼저 다 찍는 걸 전제로 한 얘기예요.",
+    "무기 강화 기준 한 줄 정리(답변): 속성 무기가 11~12강인데 매일 필드를 싹 도는 사람 → 올리지 마세요. 11~12강이라도 긴급 퀘스트만 하는 사람, 또는 속성 무기가 13~14강이면 → 올려도 돼요.",
+    "포획 퀘스트를 자주 날린다면 오히려 생태 10이 편하다는 의견도 있어요 — 생태 9에선 딜이 너무 세서 포획 전에 쓰러뜨리기 쉽대요."
    ],
    "images": [
     "bn_19838_1"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=18142 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19838 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19831 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20040 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20326 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21603 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21647 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21716 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25576 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25625 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25918 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26682 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26703 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27111 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27122 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28497 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28520 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28527 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29222 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29231 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29208 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29492 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29473 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29439 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29519 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29551 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29554 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29545 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29567 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29528",
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=18142 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19838 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19831 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20040 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20326 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21603 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21647 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21716 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25576 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25625 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25918 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26682 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26703 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27111 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27122 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28497 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28520 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28527 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29222 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29231 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29208 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29492 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29473 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29439 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29519 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29551 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29554 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29545 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29567 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29528 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29640 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29645 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29631 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29602 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29605 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29708 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29608 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29601 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29639",
    "video": "dc"
   },
   {
@@ -35619,7 +35644,7 @@
     "몬스터·사냥"
    ],
    "title": "융광종 토벌 요령 (푸케푸케 · 안쟈나프 · 리오레우스)",
-   "date": "11-30",
+   "date": "12-02",
    "wt": "해머",
    "lines": [
     "■ 익스트림 융광종 리오레우스 (11/29 밤)",
@@ -35668,14 +35693,17 @@
     "독 내성 3이어도 융광종 푸케푸케 독에 걸릴 수 있어요 — 「맹독」이라 그렇대요. 꼬리 가스 · 입으로 쏘는 건 안 걸리고, 바닥에 깔린 독엔 걸렸다는 제보예요. 내성 3을 맞추느라 시간 쓰지 마세요.",
     "■ 높은 단계 보상 (11/30 답변)",
     "10단계 넘게 깨도 「소탕」은 안 떠요. 단계별 보상을 다 받으려면 그 단계를 직접 여러 번(예: 13단계면 3번 더) 깨야 해요.",
-    "융광종 토벌 체험 기간(정식 교체 전)에 깨면 융광 코인을 주지 않아요 — 맨 처음 융광종 토벌이 열렸을 때만 체험 클리어에도 줬어요(11/30 답변 여러 개 · 퀘스트 설명 참고)."
+    "융광종 토벌 체험 기간(정식 교체 전)에 깨면 융광 코인을 주지 않아요 — 맨 처음 융광종 토벌이 열렸을 때만 체험 클리어에도 줬어요(11/30 답변 여러 개 · 퀘스트 설명 참고).",
+    "■ 해머로 융광종 안쟈나프(시련 8층)가 안 잡힐 때 (12/02 답변)",
+    "무한 어퍼는 머리를 노려도 안쟈나프가 휙 지나가면서 목에 맞기 쉬워 딜이 새요. 평소엔 다리 · 몸통을 계속 치고, 투구 깨기를 넣을 때만 머리로 바꾸세요.",
+    "물 속성 공명을 켜고 서포터 · 미도리를 데려가 딜을 쌓으면 남는 체력 반 칸~한 칸은 메꿔진대요. 해머가 손에 안 맞으면 물 헤비보우건이 더 편하다는 답도 있어요."
    ],
    "images": [
     "bn_20978_1",
     "bn_18067_1",
     "bn_18067_2"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=18692 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19764 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20978 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21281 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24941 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24883 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26235 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27155 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27432"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=18692 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19764 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20978 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21281 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24941 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24883 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26235 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27155 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27432 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29679"
   },
   {
    "id": "dc-18811",
@@ -36230,10 +36258,11 @@
     "메인 조작 2명만 풀투자하고 나머지는 파티에 적당히 나눠 넣는 게 보통이에요. 이렇게 해도 마스터 격투장 올 S가 됐다는 후기예요(답변 여러 개).",
     "■ 12/01 추가 (서브 페페 같은 버퍼)",
     "서브는 미도리처럼 딜이 센 모험가가 아니면 유틸로 맞춰요 — 제압 시간을 늘리는 코어 + 은혜처럼 오의 충전이 높은 세트, 방어구는 가호 5 · 체력 증강 쪽을 아무거나 걸쳐도 된다는 답이에요(제보).",
-    "■ 12/02 제보 (솔플 동료 장비 간단히): 코어 패시브가 오의 충전 쪽인 모험가는 가호 · 회복 장비나 풍압 내성 3 + 파오우르무 삽화, 속성 대미지 쪽인 모험가는 속성 6~7 + 가호 정도로 맞춘대요. 생존 세팅은 방호보다 가호 5 + 체력 강화 · 체력 회복 위주가 낫다는 답이에요."
+    "■ 12/02 제보 (솔플 동료 장비 간단히): 코어 패시브가 오의 충전 쪽인 모험가는 가호 · 회복 장비나 풍압 내성 3 + 파오우르무 삽화, 속성 대미지 쪽인 모험가는 속성 6~7 + 가호 정도로 맞춘대요. 생존 세팅은 방호보다 가호 5 + 체력 강화 · 체력 회복 위주가 낫다는 답이에요.",
+    "■ 12/02 밤 제보 (서포터가 자꾸 쓰러질 때): 가호 5 · 체력 강화 3을 넣어도 12강 방어구로는 지배자 · 익스트림에서 한 방에 나가떨어졌는데, 방어구를 14강으로 올리니 생존 스킬이 없어도 확 덜 쓰러졌대요. 생존 스킬보다 방어구 강화 단계가 먼저예요(답변 2개). 다만 연달아 맞으면 쓰러지는 건 같아요."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19627 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20963 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20965 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21018 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21183 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21203 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21296 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21322 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21315 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21299 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22166 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25216 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25320 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25586 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25604 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25591 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26667 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26653 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26678 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26546 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26728 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28209 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28271 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28748 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27602 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28751 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28504 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28849 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29009 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29194 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29244 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29255 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29318 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29285 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29336 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29423"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19627 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20963 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20965 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21018 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21183 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21203 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21296 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21322 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21315 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21299 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22166 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25216 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25320 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25586 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25604 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25591 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26667 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26653 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26678 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26546 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26728 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28209 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28271 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28748 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27602 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28751 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28504 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28849 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29009 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29194 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29244 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29255 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29318 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29285 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29336 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29423 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29672"
   },
   {
    "id": "dc-19679",
