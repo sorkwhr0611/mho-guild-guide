@@ -30,10 +30,12 @@ const activeOn = (m, d) => (!m.from || m.from <= d) && (!m.to || d < m.to);
 // 다음 주 토요일까지는 미리 만들어 둘 수 있어요
 const nextSaturday = () => new Date(new Date(lastSaturday() + "T00:00:00Z").getTime() + 7 * 864e5).toISOString().slice(0, 10);
 // 파티 비밀번호: 따로 정하지 않았으면 1파티 0000, 2파티 1111 … 6파티 5555
-const FIXED = 6; // 1~6파티는 고정 파티(파장 비밀번호), 7파티부터는 누구나 넣고 빼는 자유 파티
+// 앞에서부터 fixed개는 고정 파티(파장 비밀번호), 그 뒤는 누구나 넣고 빼는 자유 파티. 길마가 개수를 정해요(기본 6).
+const FIXED = 6;
+const fixedOf = (team) => (Number.isInteger(team.fixed) ? Math.max(0, Math.min(MAX_PARTIES, team.fixed)) : FIXED);
 const pIdx = (team, pt) => Math.max(0, (team.parties || []).indexOf(pt));
-const pinOf = (team, pt) => (pIdx(team, pt) >= FIXED ? "" : pt.pin || String(pIdx(team, pt) % 10).repeat(4));
-const canLead = (team, pt, pin, admin) => admin || pIdx(team, pt) >= FIXED || clip(pin, 8) === pinOf(team, pt);
+const pinOf = (team, pt) => (pIdx(team, pt) >= fixedOf(team) ? "" : pt.pin || String(pIdx(team, pt) % 10).repeat(4));
+const canLead = (team, pt, pin, admin) => admin || pIdx(team, pt) >= fixedOf(team) || clip(pin, 8) === pinOf(team, pt);
 const isSat = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && new Date(d + "T00:00:00Z").getUTCDay() === 6;
 
 function pollView(p, admin) {
@@ -86,7 +88,10 @@ export default async (req) => {
     const keys = blobs.map((b) => b.key).sort().slice(-KEEP_ATT);
     const att = {};
     (await Promise.all(keys.map((k) => store.get(k, { type: "json" })))).filter(Boolean).forEach((a) => (att[a.date] = a.present));
-    return json({ admin: isAdmin, saturday: lastSaturday(), roster: roster.members, polls: polls.map((p) => pollView(p, isAdmin)), att, team: tv.team, abs: tv.abs, plan: tv.plan });
+    // 출석부 통계용: 지난 길드전마다 미리 「불참」을 눌러 둔(불참 고지) 단원
+    const absHist = {};
+    (await Promise.all(Object.keys(att).map((d) => store.get("abs:" + d, { type: "json" })))).filter(Boolean).forEach((a) => (absHist[a.date] = a.ids || []));
+    return json({ admin: isAdmin, saturday: lastSaturday(), roster: roster.members, polls: polls.map((p) => pollView(p, isAdmin)), att, absHist, team: tv.team, abs: tv.abs, plan: tv.plan });
   }
   if (req.method !== "POST") return err("method", 405);
 
@@ -345,15 +350,17 @@ export default async (req) => {
     const size = Math.max(2, Math.min(4, parseInt(b.size, 10) || team.size || 4)); // 게임 파티는 최대 4명
     const ok = new Set(roster.members.filter((m) => !m.to || m.to > lastSaturday()).map((m) => m.id));
     const used = new Set();
+    const fx = parseInt(b.fixed, 10);
+    const fixed = Number.isInteger(fx) ? Math.max(0, Math.min(MAX_PARTIES, fx)) : fixedOf(team); // 고정 파티 개수 (길마가 정해요)
     const parties = (Array.isArray(b.parties) ? b.parties : []).slice(0, MAX_PARTIES).map((p, i) => {
       const members = (Array.isArray(p.members) ? p.members : []).map((x) => clip(x, 40)).filter((x) => ok.has(x) && !used.has(x) && used.add(x)).slice(0, size);
       const leader = members.includes(clip(p.leader, 40)) ? clip(p.leader, 40) : null;
       const id = clip(p.id, 20) || uid("t");
       const old = (team.parties || []).find((x) => x.id === id);
-      const pin = i >= FIXED ? "" : /^\d{4}$/.test(String(p.pin || "")) ? String(p.pin) : (old && old.pin) || String(i % 10).repeat(4); // 기본: 1파티 0000, 2파티 1111 … (7파티부터 비번 없음)
+      const pin = i >= fixed ? "" : /^\d{4}$/.test(String(p.pin || "")) ? String(p.pin) : (old && old.pin) || String(i % 10).repeat(4); // 기본: 1파티 0000, 2파티 1111 … (자유 파티는 비번 없음)
       return { id, name: clip(p.name, 20) || `${i + 1}파티`, leader, members, pin };
     });
-    team.size = size; team.parties = parties; team.at = Date.now();
+    team.size = size; team.parties = parties; team.fixed = fixed; team.at = Date.now();
     await store.setJSON("team", team);
     return json({ ok: true, ...(await teamView()) });
   }

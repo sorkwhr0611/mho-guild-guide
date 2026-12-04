@@ -1113,6 +1113,10 @@ details.gtme>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;
 .gwm select{font:inherit;font-size:13px;padding:3px 4px;border-radius:7px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink)}
 .gwadd2{font:inherit;font-size:15px;font-weight:800;width:28px;height:28px;border-radius:50%;border:0;background:var(--accent);color:#fff;cursor:pointer}
 .gmbar{position:sticky;top:72px;z-index:4}.gmbar b{font-size:15px}.gmsz{display:inline-flex;align-items:center;gap:4px;font-size:14px}.gmsz select{font:inherit;padding:5px;border-radius:8px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink)}
+.gmmv{display:flex;flex-wrap:wrap;gap:6px}.gmmv button{font:inherit;font-size:13px;padding:4px 10px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}.gmmv button:disabled{opacity:.4;cursor:default}.gmmv .gmfx{margin-left:auto}.gmmv .gmfx.on{border-color:#c9a227;background:#fff6d8;color:#7a5a00}
+.gmhelp{margin:4px 0 10px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel)}.gmhelp summary{cursor:pointer;font-weight:700}.gmhelp summary small{font-weight:400;margin-left:6px}.gmhelp dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 12px;margin:8px 0 2px;font-size:14px;line-height:1.5}.gmhelp dt{font-weight:700;white-space:nowrap}.gmhelp dd{margin:0;color:var(--ink)}
+@media(max-width:560px){.gmhelp dl{grid-template-columns:1fr;gap:2px}.gmhelp dd{margin-bottom:6px}.gmmv .gmfx{margin-left:0}}
+.gmisc{white-space:nowrap}.gmis{display:block;font-size:11px;color:var(--muted);margin-top:1px}.gmis .gmy{color:#2f7a3a}.gmis .gmn{color:#b4431f;font-weight:700}
 .gml{align-items:start}.gmc{display:grid;gap:8px;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel)}
 .gmh{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.gmh .gtname{flex:1;min-width:6em;width:auto;font-size:16px}.gmh .gtn{font-size:14px;color:var(--muted)}.gmh .gpin{font-size:13px;color:var(--muted);gap:4px}
 .gcrown{font:inherit;font-size:15px;line-height:1;border:0;background:none;cursor:pointer;opacity:.25;filter:grayscale(1);padding:2px}.gcrown.on{opacity:1;filter:none}
@@ -1857,7 +1861,7 @@ function paintAdmBar(){let el=document.getElementById('admbar');if(!el){el=docum
   if($('admoff'))$('admoff').onclick=async()=>{try{localStorage.removeItem(ADMK)}catch(_){}JOIN.admin=false;JOIN.wedit=false;GUILD.admin=false;GUILD.per=null;GUILD.xls=null;GUILD.xatt=null;GUILD.tdraft=null;await loadJoin();await loadGuild();paintAdmBar();};}
 async function loadGuild(){
   if(!onNetlify()){GUILD.err='local';paintGuild();return;}
-  try{const j=await guildApi('GET');Object.assign(GUILD,{loaded:true,err:'',admin:!!j.admin,roster:j.roster||[],polls:j.polls||[],att:j.att||{},sat:j.saturday||kstSat(),team:j.team||{size:4,roles:{},parties:[]},abs:j.abs||{},plan:j.plan||{}});if(!GUILD.day)GUILD.day=GUILD.sat;}
+  try{const j=await guildApi('GET');Object.assign(GUILD,{loaded:true,err:'',admin:!!j.admin,roster:j.roster||[],polls:j.polls||[],att:j.att||{},sat:j.saturday||kstSat(),team:j.team||{size:4,roles:{},parties:[]},abs:j.abs||{},absHist:j.absHist||{},plan:j.plan||{}});if(!GUILD.day)GUILD.day=GUILD.sat;}
   catch(e){GUILD.err='load';}
   setTimeout(paintAdmBar,0);
   paintGuild();}
@@ -1935,8 +1939,8 @@ function paintAtt(){const el=document.getElementById('gatt');if(!el)return;const
     <p><b class="ok">참여 ${yes.length}명</b> ${yes.length?yes.map(m=>esc(m.name)).join(', '):'<span class="cat">아직 없어요</span>'}</p>
     <p><b class="gno">미참여 ${no.length}명</b> <span class="gnl">${no.map(m=>esc(m.name)).join(', ')}</span></p></div>
    <details class="gstat"${GUILD.statOpen?' open':''}><summary>📊 단원별 길드전 참여 통계</summary>${(()=>{const S0=attStats();const tots=[...new Set(S0.map(x=>x.tot))].sort((a,b)=>b-a);const mx=tots[0]||0;
-     const row=x=>`<tr${x.miss>=2?' class="gwarn"':x.miss?' class="gmiss"':''}><td class="gan">${esc(x.m.name)}${x.tot<mx&&x.m.from?` <small class="gsince">${md(x.m.from)}~</small>`:''}</td><td>${x.on}회 / ${x.tot}회</td><td><b>${x.rate}%</b></td><td>${x.streak?x.streak+'주':'–'}</td><td>${x.miss?x.miss+'주':'–'}</td><td>${x.last?md(x.last):'–'}</td></tr>`;
-     return `<p class="cat gnote">단원이었던 길드전 횟수별로 나눠서, 각 묶음 안에서 참여율 낮은 순이에요. <span class="gk gk1">주황</span> = 지난 길드전 미참여 · <span class="gk gk2">보라</span> = 2주 이상 연속 미참여</p><div class="tw"><table class="gatab nostack gstt"><thead><tr><th>단원</th><th>참여 / 단원이었던 길드전</th><th>참여율</th><th>연속 참여</th><th>연속 미참여</th><th>마지막 참여</th></tr></thead><tbody>${tots.map(t=>{const G=S0.filter(x=>x.tot===t).sort((a,b)=>a.rate-b.rate||b.miss-a.miss);
+     const row=x=>`<tr${x.miss>=2?' class="gwarn"':x.miss?' class="gmiss"':''}><td class="gan">${esc(x.m.name)}${x.tot<mx&&x.m.from?` <small class="gsince">${md(x.m.from)}~</small>`:''}</td><td>${x.on}회 / ${x.tot}회</td><td><b>${x.rate}%</b></td><td>${x.streak?x.streak+'주':'–'}</td><td class="gmisc">${x.miss?`${x.miss}주<small class="gmis"><span class="gmy">고지 ${x.ann}</span> · <span class="gmn">무고지 ${x.miss-x.ann}</span></small>`:'–'}</td><td>${x.last?md(x.last):'–'}</td></tr>`;
+     return `<p class="cat gnote">단원이었던 길드전 횟수별로 나눠서, 각 묶음 안에서 참여율 낮은 순이에요. <span class="gk gk1">주황</span> = 지난 길드전 미참여 · <span class="gk gk2">보라</span> = 2주 이상 연속 미참여 · 연속 미참여 옆 <b>고지</b> = 미리 「불참」을 눌러 알린 주 · <b>무고지</b> = 알리지 않고 빠진 주</p><div class="tw"><table class="gatab nostack gstt"><thead><tr><th>단원</th><th>참여 / 단원이었던 길드전</th><th>참여율</th><th>연속 참여</th><th>연속 미참여</th><th>마지막 참여</th></tr></thead><tbody>${tots.map(t=>{const G=S0.filter(x=>x.tot===t).sort((a,b)=>a.rate-b.rate||b.miss-a.miss);
        return `<tr class="gsg"><td colspan="6">${t===mx?`길드전 ${t}번 모두 단원이었던 사람 · ${G.length}명`:`최근에 들어온 단원 · 길드전 ${t}번 (${G.length}명)`}</td></tr>`+G.map(row).join('');}).join('')}</tbody></table></div>`;})()}</details>
    <details class="ghist"${GUILD.histOpen?' open':''}><summary>📅 최근 길드전 참여 기록 보기 (${hist.length}주)</summary><div class="tw gattw"><table class="gatab nostack"><thead><tr><th>단원</th>${hist.slice().reverse().map(x=>`<th${x===d?' class="cur"':''}>${md(x)}</th>`).join('')}<th>합계</th></tr></thead><tbody>
    ${rows.map(m=>{let c=0;const cells=hist.slice().reverse().map(x=>{if(!gact(m,x))return '<td class="cat">–</td>';const on=(GUILD.att[x]||[]).includes(m.id);if(on)c++;return `<td>${on?'✓':''}</td>`;}).join('');return `<tr><td class="gan">${esc(m.name)}</td>${cells}<td><b>${c}</b></td></tr>`;}).join('')}</tbody></table></div><p class="cat gnote">– = 그 주엔 단원이 아니었어요.</p></details>
@@ -1983,6 +1987,8 @@ document.addEventListener('change',async e=>{if(e.target.id!=='gwfile')return;co
   msg.textContent='올리는 중…';try{const images=await Promise.all(fs.map(gwImg));let nick='';try{nick=(JSON.parse(localStorage.getItem('mho-nick')||'""')||'');}catch(_){}
   const r=await fetch('/api/gwshot',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'upload',nick,images})});const j=await r.json().catch(()=>({}));
   if(!r.ok)throw j;msg.textContent=`✅ ${images.length}장 올렸어요! 다음 자동 업데이트(2시간마다) 때 읽어서 반영해요.`;const el=document.getElementById('gwlist');if(el){delete el.dataset.l;gwShotLoad();}}catch(err){msg.textContent='올리지 못했어요. 잠시 뒤 다시 해 주세요.';}e.target.value='';});
+/* 고정(주력) 파티 개수: 길마가 정해요. 정한 적 없으면 예전처럼 앞 6개 */
+const gFixOf=T=>Number.isInteger(T&&T.fixed)?T.fixed:6;
 function gUpSat(){const k=new Date(Date.now()+9*36e5);const sat=GUILD.sat||kstSat();return k.getUTCDay()===6?sat:new Date(new Date(sat+'T00:00:00Z').getTime()+7*864e5).toISOString().slice(0,10);}
 /* ---- 길드전 고정 파티 (내 정보 → 라운드별 무기 자동 추천 → 파장 수정 · 확인 체크 · 댓글) ---- */
 const GPICK=['미도리','스티리아','프레야']; /* 픽업 캐릭터: 같은 무기면 먼저 추천 */
@@ -2027,11 +2033,11 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
   const T=GUILD.team||{size:4,parties:[]},profs=T.prof||{},wk=gUpSat(),A=new Set(GUILD.abs[wk]||[]),PL=(GUILD.plan||{})[wk]||{picks:{},ack:{},cm:{}},ACK=PL.ack||{};
   const live=gsort(GUILD.roster.filter(m=>gact(m,wk)));const by=Object.fromEntries(GUILD.roster.map(m=>[m.id,m]));
   if(GUILD.admin&&!GUILD.tedit)GUILD.tdraft=null;
-  if(GUILD.admin&&GUILD.tedit&&!GUILD.tdraft)GUILD.tdraft={size:Math.min(4,T.size||4),parties:JSON.parse(JSON.stringify(T.parties||[]))};
+  if(GUILD.admin&&GUILD.tedit&&!GUILD.tdraft)GUILD.tdraft={size:Math.min(4,T.size||4),fixed:gFixOf(T),parties:JSON.parse(JSON.stringify(T.parties||[]))};
   const ed=GUILD.admin&&GUILD.tdraft&&GUILD.tedit;
   const sig=P=>JSON.stringify(P.map(p=>[p.name,p.leader||null,p.members,p.pin||'']));
-  const dirty=GUILD.admin&&GUILD.tdraft&&(GUILD.tdraft.size!==Math.min(4,T.size||4)||sig(GUILD.tdraft.parties)!==sig(T.parties||[]));
-  const D0=ed?GUILD.tdraft:{size:Math.min(4,T.size||4),parties:T.parties||[]};const size=Math.min(4,D0.size||4);
+  const dirty=GUILD.admin&&GUILD.tdraft&&(GUILD.tdraft.size!==Math.min(4,T.size||4)||GUILD.tdraft.fixed!==gFixOf(T)||sig(GUILD.tdraft.parties)!==sig(T.parties||[]));
+  const D0=ed?GUILD.tdraft:{size:Math.min(4,T.size||4),fixed:gFixOf(T),parties:T.parties||[]};const size=Math.min(4,D0.size||4);
   const parties=D0.parties.map(p=>Object.assign({},p,{members:p.members.filter(id=>by[id])}));
   const placed=new Set(parties.flatMap(p=>p.members));
   const withP=live.filter(m=>profs[m.id]),noP=live.filter(m=>!profs[m.id]),free=withP.filter(m=>!placed.has(m.id));
@@ -2048,7 +2054,7 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
     <div class="gadvs"><div class="gadv own" data-adv="주인공"><div class="gadh">${PHT('주인공','gci')}<b>주인공</b><small class="cat">무기·속성 자유</small></div><div class="gcpw">${cpSel('주인공')}<div class="gwdd"><button type="button" class="gwddb" id="gwddb" aria-expanded="false" aria-haspopup="true"><span class="cat">무기·속성</span><b id="gwddv">—</b></button></div></div><div class="gwddp" id="gwddp" hidden><small class="cat">① 무기 하나</small><div class="gtw">${GWPN.map(w=>`<button type="button" class="gwb gwh" data-w="${w}" aria-pressed="false">${w}</button>`).join('')}</div><small class="cat">② 속성 하나</small><div class="gtw">${GEL.map(e=>`<button type="button" class="gwb gwe" data-e="${e}" aria-pressed="false">${ic(e)}${e}</button>`).join('')}</div><button type="button" class="gbtn gwadd" id="gwadd">＋ 이 조합 추가</button><small class="cat">추가한 조합 (여러 개 가능)</small><div class="gwlist" id="gwhsl"></div><button type="button" class="gbtn2 gwddok" id="gwddok">다 골랐어요</button></div>${brRow('주인공')}</div>${adv.map(advCard).join('')}</div>
     <div class="gtb"><button type="button" class="gbtn" id="gtsave">내 정보 저장</button><button type="button" class="gbtn2" id="gtabs">${md(wk)} 길드전 불참</button><button type="button" class="gbtn2" id="gtback">불참 취소</button>${myP?'<button type="button" class="gbtn2" id="gtclr">내 정보 지우기</button>':''}</div>
     <div class="jmsg" id="gtmsg" role="status">${me?`${esc(me.name)} · ${myP?`저장됨: 사냥력 ${gpwL(myP.pw)} · 캐릭터 ${Object.keys(myP.ch).length}명`:'아직 정보를 안 적었어요'}${A.has(me.id)?` · ${md(wk)} 불참으로 표시됨`:''}`:''}</div></details>`;
-  const GFIX=6;const pFree=p=>parties.indexOf(p)>=GFIX;const unlocked=p=>GUILD.admin||pFree(p)||!!gPin.get(p.id);
+  const GFIX=Math.min(D0.fixed??6,parties.length);const pFree=p=>parties.indexOf(p)>=GFIX;const unlocked=p=>GUILD.admin||pFree(p)||!!gPin.get(p.id);
   const cell=(p,x,id,ul)=>{const o=x.out[id];const pf=profs[id];
     const sel=ul&&pf?`<select data-pick="${esc(p.id)}|${x.r.n}|${esc(id)}" aria-label="${esc(by[id].name)} ${x.r.n}라운드 무기 바꾸기"><option value="">자동 추천${o&&!o.man?' ('+esc(o.o.c)+' '+gws(o.o.w)+')':''}</option>${gOpts(pf).map(q=>`<option value="${esc(gKey(q))}"${o&&o.man&&gKey(o.o)===gKey(q)?' selected':''}>${esc(q.c)} ${gws(q.w)}${q.c==='주인공'&&q.e?' '+esc(q.e):''} · ${gbrL(q.br)}${q.pw?' · '+gpwL(q.pw):''}</option>`).join('')}</select><i class="gpe">✎</i>`:'';
     if(!o)return `<td class="gpc none${sel?' ed':''}">${pf?'—':'정보 없음'}${sel}</td>`;
@@ -2056,7 +2062,7 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
   const wait=live.filter(m=>!placed.has(m.id)).sort((a,b)=>(A.has(a.id)-A.has(b.id))||((profs[b.id]||{}).pw||0)-((profs[a.id]||{}).pw||0)||a.name.localeCompare(b.name,'ko'));
   const waitIn=wait.filter(m=>!A.has(m.id)),waitAbs=wait.length-waitIn.length,absIn=parties.reduce((t,p)=>t+p.members.filter(id=>A.has(id)).length,0);
   const pwTag=id=>profs[id]?`<span class="gpw">${gpwL(profs[id].pw)}</span>`:'<span class="grole gr-n">정보 없음</span>';
-  const myLead=!GUILD.admin&&parties.find((p,i)=>i<6&&p.id&&gPin.get(p.id));
+  const myLead=!GUILD.admin&&parties.find((p,i)=>i<GFIX&&p.id&&gPin.get(p.id));
   const waitOpts=`${wait.map(m=>`<option value="${esc(m.id)}">${esc(m.name)}${profs[m.id]?' · '+gpwL(profs[m.id].pw):' · 정보 없음'}${A.has(m.id)?' · ❌불참':''}</option>`).join('')}`;
   const card=(p,i)=>{const n=p.members.length,ab=p.members.filter(id=>A.has(id)).length,ul=unlocked(p),pl=gPlanFor(p,profs,wk),ack=p.members.filter(id=>ACK[id]).length;
     const mine=me&&p.members.includes(me.id);const cms=(PL.cm||{})[p.id]||[];
@@ -2064,7 +2070,7 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
     const empty=Math.max(0,size-n);
     const emptyRow=ul&&wait.length?`<li class="gpm empty in"><select data-in="${esc(p.id)}" aria-label="빈자리에 대기 멤버 넣기"><option value="">＋ 빈자리 · 대기 멤버 넣기</option>${waitOpts}</select></li>`:'<li class="gpm empty">빈자리</li>';
     const tbl=pl.length&&n?`<div class="gptw"><table class="gpt"><thead><tr><th></th>${pl.map(x=>`<th><b>${x.r.n}R</b> ${ic(x.r.weak)}<br><small class="${x.ok?'ok':'no'}">${(x.r.w||[]).length?gws(x.r.w.join('/'))+(x.ok?' ✓':' ✗'):'보너스 없음'}</small></th>`).join('')}</tr></thead><tbody>${p.members.map(id=>`<tr><th title="${esc(by[id].name)}">${esc(by[id].name)}</th>${profs[id]?pl.map(x=>cell(p,x,id,ul)).join(''):`<td class="gpc none" colspan="${pl.length}">아직 내 정보를 안 적었어요</td>`}</tr>`).join('')}</tbody></table></div>`:'';
-    return `<article class="gtc gtc2x${ul&&!GUILD.admin&&!pFree(p)?' lead':''}" data-pid="${esc(p.id)}"><div class="gth"><h3>${esc(p.name)}</h3>${i<6?'<span class="grole gr-top" title="1~6파티는 주력 고정 파티">주력</span>':''}${pFree(p)?'<span class="grole gr-n" title="고정 파티가 아니라 누구나 사람·무기를 바꿀 수 있어요">자유 파티</span>':ul&&!GUILD.admin?'<span class="gplk">🔓 파장 모드</span>':''}<span class="gtn">${n-ab}/${size}명${ab?` · <b class="gabs2">불참 ${ab}</b>`:''} · 확인 ${ack}/${n}</span></div>
+    return `<article class="gtc gtc2x${ul&&!GUILD.admin&&!pFree(p)?' lead':''}" data-pid="${esc(p.id)}"><div class="gth"><h3>${esc(p.name)}</h3>${i<GFIX?'<span class="grole gr-top" title="길마가 정한 주력 고정 파티예요">주력</span>':''}${pFree(p)?'<span class="grole gr-n" title="고정 파티가 아니라 누구나 사람·무기를 바꿀 수 있어요">자유 파티</span>':ul&&!GUILD.admin?'<span class="gplk">🔓 파장 모드</span>':''}<span class="gtn">${n-ab}/${size}명${ab?` · <b class="gabs2">불참 ${ab}</b>`:''} · 확인 ${ack}/${n}</span></div>
       <ul class="gpml">${p.members.map(mrow).join('')}${Array(empty).fill(emptyRow).join('')}</ul>
       ${ul&&n?`<details class="gpinfo"${GUILD.infoOpen===p.id?' open':''} data-info="${esc(p.id)}"><summary>👀 파티원 캐릭터 정보 <small class="cat">파장이 보고 조합 짜기</small></summary><div class="gpil">${p.members.map(id=>{const pf=profs[id];if(!pf)return `<div class="gpir"><b>${esc(by[id].name)}</b><span class="cat">아직 내 정보를 안 적었어요</span></div>`;
         const L=Object.entries(pf.ch).sort((a,b)=>(((pf.cp||{})[b[0]]||0)-((pf.cp||{})[a[0]]||0))||b[1]-a[1]).map(([c,br])=>{const cp=(pf.cp||{})[c];const hs=c==='주인공'?gHS(pf).map(([w,e])=>gws(w)+(e?'-'+e:'')).join('·'):'';const a=GADV().find(x=>x.n===c);
@@ -2075,19 +2081,29 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
       ${p.id?`<details class="gcm"${GUILD.cmOpen===p.id?' open':''} data-cmd="${esc(p.id)}"><summary>💬 파티 댓글 ${cms.length?`<b>${cms.length}</b>`:''}</summary><ul>${cms.map(c=>`<li><b>${esc(c.nick)}</b> <small class="cat">${fmtT(c.at)}</small>${ul?`<button type="button" class="gfx" data-cdel="${esc(p.id)}|${esc(c.id)}" title="지우기">✕</button>`:''}<div>${esc(c.text)}</div></li>`).join('')||'<li class="cat">아직 댓글이 없어요.</li>'}</ul><div class="gcmf"><input maxlength="200" data-cmt="${esc(p.id)}" placeholder="${me?esc(me.name)+'(으)로 댓글 쓰기':'위 「내 정보」에 닉네임을 먼저 적어 주세요'}"><button type="button" data-cms="${esc(p.id)}">등록</button></div></details>`:''}</article>`;};
   /* 길마 관리 화면: 파티마다 이름 · 비밀번호 · 파장 · 파티원만 간단히 */
   const mcard=(p,i)=>{const n=p.members.length,ab=p.members.filter(id=>A.has(id)).length;
-    return `<article class="gmc"><div class="gmh"><input class="gtname" data-nm="${i}" maxlength="20" value="${esc(p.name)}" aria-label="파티 이름">${i<6?`<label class="gpin" title="파장 비밀번호">비번<input data-pin="${i}" maxlength="4" inputmode="numeric" value="${esc(p.pin||'')}" aria-label="${esc(p.name)} 비밀번호"></label>`:'<span class="grole gr-n" title="7파티부터는 비번 없이 누구나 넣고 빼요">자유</span>'}<span class="gtn">${n-ab}/${size}${ab?` <b class="gabs2">불참 ${ab}</b>`:''}</span><button type="button" class="gfx" data-del="${i}" title="파티 지우기" aria-label="${esc(p.name)} 지우기">🗑</button></div>
+    return `<article class="gmc"><div class="gmh"><input class="gtname" data-nm="${i}" maxlength="20" value="${esc(p.name)}" aria-label="파티 이름">${i<GFIX?`<label class="gpin" title="파장 비밀번호 — 파장이 「🔑 파장 모드」에 넣으면 이 파티를 고칠 수 있어요">파장 비번<input data-pin="${i}" maxlength="4" inputmode="numeric" value="${esc(p.pin||'')}" aria-label="${esc(p.name)} 파장 비밀번호"></label>`:'<span class="grole gr-n" title="자유 파티는 비번 없이 누구나 넣고 빼요">자유 · 비번 없음</span>'}<span class="gtn">${n-ab}/${size}${ab?` <b class="gabs2">불참 ${ab}</b>`:''}</span><button type="button" class="gfx" data-del="${i}" title="파티 지우기 (파티원은 대기로 가요)" aria-label="${esc(p.name)} 지우기">🗑</button></div>
+      <div class="gmmv"><button type="button" data-up="${i}"${i?'':' disabled'} title="한 칸 앞으로" aria-label="${esc(p.name)} 앞으로">▲ 앞으로</button><button type="button" data-dn="${i}"${i<parties.length-1?'':' disabled'} title="한 칸 뒤로" aria-label="${esc(p.name)} 뒤로">▼ 뒤로</button><button type="button" class="gmfx${i<GFIX?'':' on'}" data-fx="${i}">${i<GFIX?'🎲 자유 파티로 바꾸기':'⭐ 고정 파티로 바꾸기'}</button></div>
       <ul class="gpml">${p.members.map(id=>`<li class="gpm${A.has(id)?' abs':''}"><button type="button" class="gcrown${id===p.leader?' on':''}" data-lead="${i}|${esc(id)}" title="${id===p.leader?'파장':'파장으로 정하기'}" aria-pressed="${id===p.leader}">👑</button><b>${esc(by[id].name)}</b>${pwTag(id)}${A.has(id)?'<span class="gabs2">불참</span>':''}<span style="flex:1"></span>${absBtn(by[id])}<button type="button" class="gfx" data-rm="${i}|${esc(id)}" title="대기로 빼기" aria-label="${esc(by[id].name)} 빼기">✕</button></li>`).join('')}${Array(Math.max(0,size-n)).fill(wait.length?`<li class="gpm empty in"><select data-add="${i}" aria-label="대기 멤버 넣기"><option value="">＋ 대기 멤버 넣기</option>${waitOpts}</select></li>`:'<li class="gpm empty">빈자리</li>').join('')}</ul></article>`;};
   const absBtn=m=>GUILD.admin?`<button type="button" class="gwabs${A.has(m.id)?' on':''}" data-abs="${esc(m.id)}" title="${md(wk)} 길드전 ${A.has(m.id)?'불참 취소':'불참으로 표시'}" aria-pressed="${A.has(m.id)}">${A.has(m.id)?'취소':'불참'}</button>`:'';
   const waitBox=`<section class="gwait"><div class="gwh"><b>대기 멤버 ${waitIn.length}명${waitAbs?` <span class="gabs">${md(wk)} 불참 ${waitAbs}명</span>`:''}</b><small class="cat">파티가 없는 단원이에요${waitAbs?' · 불참한 사람은 랜덤 배정 · 빈자리 채우기에서 빠져요':''}${myLead&&myLead.members.length<size?` · 「＋」를 누르면 ${esc(myLead.name)}에 들어가요`:''}</small></div>${waitIn.length?`<div class="gwl">${waitIn.map(m=>`<span class="gwm"><b>${esc(m.name)}</b>${pwTag(m.id)}${absBtn(m)}${ed?`<select data-mv="${esc(m.id)}" aria-label="${esc(m.name)} 파티 보내기"><option value="">파티로 →</option>${parties.map((q,j)=>`<option value="${j}"${q.members.length>=size?' disabled':''}>${esc(q.name)}${q.members.length>=size?' (꽉 참)':''}</option>`).join('')}</select>`:myLead&&myLead.members.length<size?`<button type="button" class="gwadd2" data-in2="${esc(m.id)}" aria-label="${esc(m.name)} 우리 파티에 넣기">＋</button>`:''}</span>`).join('')}</div>`:`<p class="cat" style="margin:0">${waitAbs?'불참한 사람 말고는 모두 파티에 들어가 있어요.':'모두 파티에 들어가 있어요.'}</p>`}${waitAbs?`<div class="gwl gwal"><span class="gwlab">❌ ${md(wk)} 불참</span>${wait.filter(m=>A.has(m.id)).map(m=>`<span class="gwm abs"><b>${esc(m.name)}</b>${absBtn(m)}</span>`).join('')}</div>`:''}</section>`;
   /* 1~6파티(주력) / 구분선 + 안내 / 7파티부터(자유) */
   const gSplit=(fn,cls)=>{const a=parties.slice(0,GFIX),b=parties.slice(GFIX);
-    return `<h3 class="gsec">⭐ 주력 파티 <small>1~${GFIX}파티 · 고정</small></h3><div class="${cls}">${a.map((p,i)=>fn(p,i)).join('')}</div>`+
-      `<div class="gfreeh"><b>📢 ${GFIX+1}파티부터는 자유 파티예요</b><span>${GFIX+1}·${GFIX+2}파티에 있더라도 <b>주력 파티에 빈자리가 생기면 주력으로 옮겨질 수 있어요.</b> 길드전 전까지 꼭 다시 확인해 주세요!</span></div>`+
-      (b.length?`<h3 class="gsec">🎲 자유 파티 <small>${GFIX+1}파티부터 · 누구나 넣고 빼기</small></h3><div class="${cls}">${b.map((p,i)=>fn(p,i+GFIX)).join('')}</div>`:`<p class="cat" style="margin:0">아직 자유 파티가 없어요.</p>`);};
+    return (a.length?`<h3 class="gsec">⭐ 주력 파티 <small>고정 ${a.length}개 · 파장 비번으로 관리</small></h3><div class="${cls}">${a.map((p,i)=>fn(p,i)).join('')}</div>`:`<p class="cat" style="margin:0">고정(주력) 파티가 없어요.${ed?' 파티 카드의 「⭐ 고정 파티로 바꾸기」로 정해요.':''}</p>`)+
+      `<div class="gfreeh"><b>📢 ${a.length?`주력 파티 ${a.length}개 다음부터는 자유 파티예요`:'모든 파티가 자유 파티예요'}</b><span>자유 파티에 있더라도 <b>주력 파티에 빈자리가 생기면 주력으로 옮겨질 수 있어요.</b> 길드전 전까지 꼭 다시 확인해 주세요!</span></div>`+
+      (b.length?`<h3 class="gsec">🎲 자유 파티 <small>${b.length}개 · 누구나 넣고 빼기</small></h3><div class="${cls}">${b.map((p,i)=>fn(p,i+GFIX)).join('')}</div>`:`<p class="cat" style="margin:0">아직 자유 파티가 없어요.</p>`);};
   const leadBtn=GUILD.admin?'':myLead?`<button type="button" class="gpbtn on" id="gtlead">🔓 ${esc(myLead.name)} 파장 모드 끄기</button>`:`<button type="button" class="gpbtn" id="gtlead">🔑 파장 모드</button>`;
   el.innerHTML=gwarHTML(true)+meBox+(ed?`
-   <div class="gsave gmbar"><b>🛠️ 파티 관리</b><label class="gmsz">인원<select id="gtsize">${[2,3,4].map(x=>`<option${x===size?' selected':''}>${x}</option>`).join('')}</select></label><button type="button" id="gtadd">＋ 파티</button><button type="button" id="gtrand" title="1~6파티와 이미 있는 자유 파티는 그대로 두고, 대기 멤버 중 내 정보를 입력한 사람만(이번 주 불참 제외) 빈자리 → 새 파티 순으로 랜덤 배정해요">🎲 7파티~ 랜덤 배정</button>${absIn?`<button type="button" id="gtabsout" title="파티에 들어가 있는 ${md(wk)} 불참자를 전부 대기로 빼요">❌ 불참 ${absIn}명 빼기</button>`:''}<button type="button" id="gtauto" title="파장·파티원은 그대로 두고, 파티 안에서 사냥력 순으로 정리 + 빈자리만 채워요">🔀 정리·빈자리 채우기</button><span style="flex:1"></span><button type="button" class="pri" id="gtput"${dirty?'':' disabled'}>✓ 저장${dirty?' (바뀜)':''}</button><button type="button" id="gtcancel">${dirty?'취소':'닫기'}</button></div>
-   <p class="cat gnote">👑 누르면 파장(자동 정리해도 그 파티에 고정) · ✕ 누르면 대기로 · 「🎲 7파티~ 랜덤 배정」은 이미 있는 파티는 섞지 않고, 대기 멤버(내 정보 입력한 사람 · 이번 주 불참 제외)만 자유 파티 빈자리 → 새 파티 순으로 랜덤으로 넣어요 · 빈자리 칸에서 대기 멤버 넣기 · 「비번」은 1~6파티 파장 비밀번호(숫자 4자리, 기본 1파티 0000 … 6파티 5555). 7파티부터는 비번 없이 누구나 넣고 빼요. 다 바꾼 뒤 <b>✓ 저장</b>을 눌러야 반영돼요.</p>
+   <div class="gsave gmbar"><b>🛠️ 파티 관리</b><label class="gmsz">파티당 인원<select id="gtsize">${[2,3,4].map(x=>`<option value="${x}"${x===size?' selected':''}>${x}명</option>`).join('')}</select></label><label class="gmsz">고정 파티<select id="gtfix">${Array.from({length:parties.length+1},(_,x)=>`<option value="${x}"${x===GFIX?' selected':''}>${x?`앞 ${x}개`:'없음'}</option>`).join('')}</select></label><button type="button" id="gtadd">＋ 파티 추가</button><button type="button" id="gtrand">🎲 자유 파티 랜덤 배정</button>${absIn?`<button type="button" id="gtabsout">❌ 불참자 ${absIn}명 대기로</button>`:''}<button type="button" id="gtauto">🔀 빈자리 자동 채우기</button><span style="flex:1"></span><button type="button" class="pri" id="gtput"${dirty?'':' disabled'}>✓ 저장${dirty?' (바뀜)':''}</button><button type="button" id="gtcancel">${dirty?'취소':'닫기'}</button></div>
+   <details class="gmhelp"${GUILD.mhelp===false?'':' open'}><summary>❓ 버튼 설명 <small class="cat">무엇을 바꿔도 <b>✓ 저장</b>을 눌러야 단원들에게 보여요</small></summary><dl>
+     <dt>파티당 인원</dt><dd>한 파티에 넣을 최대 인원(2~4명)이에요. 게임 파티는 최대 4명이에요.</dd>
+     <dt>고정 파티</dt><dd>앞에서부터 몇 개를 주력(고정) 파티로 둘지 정해요. 고정 파티는 파장 비밀번호가 있어서 파장만 사람·무기를 바꿀 수 있고, 나머지는 자유 파티라 누구나 넣고 빼요. 파티 카드의 「▲ 앞으로 · ▼ 뒤로」로 순서를 바꾸거나 「⭐ 고정 파티로 / 🎲 자유 파티로 바꾸기」를 눌러도 돼요.</dd>
+     <dt>＋ 파티 추가</dt><dd>맨 뒤에 빈 파티를 하나 만들어요.</dd>
+     <dt>🎲 자유 파티 랜덤 배정</dt><dd>고정 파티와 이미 있는 자유 파티의 사람은 그대로 두고, <b>대기 멤버</b>(내 정보를 입력한 사람 · 이번 주 불참 제외)만 자유 파티 빈자리부터 랜덤으로 넣어요. 남는 사람은 새 자유 파티를 만들어 넣고 파장도 랜덤으로 정해요.</dd>
+     ${absIn?`<dt>❌ 불참자 대기로</dt><dd>파티(고정 포함)에 들어가 있는 ${md(wk)} 불참자 ${absIn}명을 전부 대기 멤버로 빼요. 빈자리는 아래 「빈자리 자동 채우기」로 채워요.</dd>`:''}
+     <dt>🔀 빈자리 자동 채우기</dt><dd>지금 파티 구성(파장 · 파티원)은 그대로 두고, 빈자리에 대기 멤버를 사냥력 높은 순으로 채운 뒤 파티 안을 사냥력 순으로 정렬해요.</dd>
+     <dt>👑 · ✕ · 불참</dt><dd>👑 = 파장으로 정하기 · ✕ = 파티에서 빼서 대기로 · 불참 = 이번 주 불참 표시(다시 누르면 취소).</dd>
+     <dt>파장 비번</dt><dd>고정 파티마다 숫자 4자리예요(기본 1파티 0000, 2파티 1111 …). 파장이 「🔑 파장 모드」에 넣으면 자기 파티를 고칠 수 있어요.</dd>
+     <dt>✓ 저장 · 닫기</dt><dd>✓ 저장 = 바꾼 내용을 반영 · 취소(닫기) = 저장 안 한 변경은 버리고 나가요.</dd></dl></details>
    ${parties.length?gSplit(mcard,'gtl gml'):'<p class="cat">「＋ 파티」를 눌러 파티를 만들어 주세요.</p>'}
    ${waitBox}
    ${noP.length?`<details class="ggone"><summary>내 정보 안 적은 단원 ${noP.length}명</summary><p class="cat">${noP.map(m=>esc(m.name)).join(', ')}</p></details>`:''}`
@@ -2155,12 +2171,20 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
   if(!ed)return;const dr=GUILD.tdraft;dr.parties=parties;
   $('gtcancel').onclick=()=>{GUILD.tdraft=null;GUILD.tedit=false;paintTeam();};
   $('gtsize').onchange=()=>{dr.size=+$('gtsize').value;paintTeam();};
-  $('gtadd').onclick=()=>{const k=dr.parties.length;dr.parties.push({id:'',name:`${k+1}파티`,leader:null,members:[],pin:k<6?String(k%10).repeat(4):''});paintTeam();};
-  $('gtrand').onclick=()=>{const FIX=6;const out=dr.parties.slice(FIX).reduce((t,p)=>t+p.members.filter(id=>A.has(id)).length,0);const pool=waitIn.map(m=>m.id).filter(id=>profs[id]),skip=waitIn.length-pool.length;
+  {const hp=el.querySelector('.gmhelp');if(hp)hp.ontoggle=()=>{GUILD.mhelp=hp.open;};}
+  const fixPin=()=>dr.parties.forEach((p,k)=>{if(k<dr.fixed&&!/^\d{4}$/.test(p.pin||''))p.pin=String(k%10).repeat(4);});
+  $('gtfix').onchange=()=>{dr.fixed=+$('gtfix').value;fixPin();paintTeam();};
+  const mv=(i,j)=>{const [p]=dr.parties.splice(i,1);dr.parties.splice(j,0,p);};
+  el.querySelectorAll('[data-up]').forEach(b=>b.onclick=()=>{const i=+b.dataset.up;if(i>0){mv(i,i-1);fixPin();paintTeam();}});
+  el.querySelectorAll('[data-dn]').forEach(b=>b.onclick=()=>{const i=+b.dataset.dn;if(i<dr.parties.length-1){mv(i,i+1);fixPin();paintTeam();}});
+  el.querySelectorAll('[data-fx]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fx;const F=Math.min(dr.fixed,dr.parties.length);
+    if(i<F){mv(i,F-1);dr.fixed=F-1;}else{mv(i,F);dr.fixed=F+1;}fixPin();paintTeam();});
+  $('gtadd').onclick=()=>{const k=dr.parties.length;dr.parties.push({id:'',name:`${k+1}파티`,leader:null,members:[],pin:k<dr.fixed?String(k%10).repeat(4):''});paintTeam();};
+  $('gtrand').onclick=()=>{const FIX=GFIX;const out=dr.parties.slice(FIX).reduce((t,p)=>t+p.members.filter(id=>A.has(id)).length,0);const pool=waitIn.map(m=>m.id).filter(id=>profs[id]),skip=waitIn.length-pool.length;
     if(!pool.length&&!out){alert('새로 넣을 사람이 없어요. (대기 멤버 중 내 정보를 입력한 사람만, 이번 주 불참은 빼고 랜덤으로 넣어요)');return;}
     for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}
     const room=dr.parties.slice(FIX).reduce((t,p)=>t+Math.max(0,dr.size-p.members.filter(id=>!A.has(id)).length),0);const newN=Math.max(0,Math.ceil((pool.length-room)/dr.size));
-    if(!confirm(`이미 있는 자유 파티(${FIX+1}파티~)는 그대로 두고, 대기 멤버 중 내 정보를 입력한 ${pool.length}명을 랜덤으로 넣을까요?\n· 기존 자유 파티 빈자리 ${room}칸 먼저 채우고\n· 남는 사람은 새 파티 ${newN}개를 만들어 넣어요 (새 파티 파장도 랜덤)${skip?`\n· 내 정보를 안 적은 ${skip}명은 대기로 남아요`:''}${out?`\n· 자유 파티에 있던 ${md(wk)} 불참 ${out}명은 대기로 빼요`:''}${waitAbs?`\n· ${md(wk)} 불참 ${waitAbs}명은 빼고 짜요`:''}\n(저장 전까지는 반영 안 돼요)`))return;
+    if(!confirm(`고정 파티 ${FIX}개와 이미 있는 자유 파티의 사람은 그대로 두고, 대기 멤버 중 내 정보를 입력한 ${pool.length}명을 랜덤으로 넣을까요?\n· 기존 자유 파티 빈자리 ${room}칸 먼저 채우고\n· 남는 사람은 새 파티 ${newN}개를 만들어 넣어요 (새 파티 파장도 랜덤)${skip?`\n· 내 정보를 안 적은 ${skip}명은 대기로 남아요`:''}${out?`\n· 자유 파티에 있던 ${md(wk)} 불참 ${out}명은 대기로 빼요`:''}${waitAbs?`\n· ${md(wk)} 불참 ${waitAbs}명은 빼고 짜요`:''}\n(저장 전까지는 반영 안 돼요)`))return;
     dr.parties.slice(FIX).forEach(p=>{p.members=p.members.filter(id=>!A.has(id));if(p.leader&&!p.members.includes(p.leader))p.leader=null;});
     dr.parties.slice(FIX).forEach(p=>{while(p.members.length<dr.size&&pool.length)p.members.push(pool.shift());if(!p.leader&&p.members.length)p.leader=p.members[Math.floor(Math.random()*p.members.length)];});
     while(pool.length){const k=dr.parties.length;const ms=pool.splice(0,dr.size);dr.parties.push({id:'',name:`${k+1}파티`,leader:ms[Math.floor(Math.random()*ms.length)],members:ms,pin:''});}
@@ -2170,14 +2194,14 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
   $('gtauto').onclick=()=>{if(!dr.parties.length){alert('먼저 「＋ 파티 추가」로 파티를 만들어 주세요.');return;}dr.parties=gTeamAuto(dr.parties,live.filter(m=>!A.has(m.id)),profs,dr.size);paintTeam();};
   el.querySelectorAll('[data-nm]').forEach(i=>i.onchange=()=>{dr.parties[+i.dataset.nm].name=i.value.trim()||`${+i.dataset.nm+1}파티`;paintTeam();});
   el.querySelectorAll('[data-pin]').forEach(i=>i.onchange=()=>{const v=i.value.trim();if(!/^\d{4}$/.test(v)){alert('비밀번호는 숫자 4자리예요.');i.value=dr.parties[+i.dataset.pin].pin||'';return;}dr.parties[+i.dataset.pin].pin=v;paintTeam();});
-  el.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{const p=dr.parties[+b.dataset.del];if(p.members.length&&!confirm(`${p.name}을(를) 지울까요? 파티원은 대기 멤버로 가요.`))return;dr.parties.splice(+b.dataset.del,1);paintTeam();});
+  el.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{const p=dr.parties[+b.dataset.del];if(p.members.length&&!confirm(`${p.name}을(를) 지울까요? 파티원은 대기 멤버로 가요.`))return;dr.parties.splice(+b.dataset.del,1);if(+b.dataset.del<dr.fixed)dr.fixed--;paintTeam();});
   el.querySelectorAll('[data-lead]').forEach(b=>b.onclick=()=>{const [i,id]=b.dataset.lead.split('|');const p=dr.parties[+i];p.leader=p.leader===id?null:id;paintTeam();});
   el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{const [i,id]=b.dataset.rm.split('|');const p=dr.parties[+i];p.members=p.members.filter(x=>x!==id);if(p.leader===id)p.leader=null;paintTeam();});
   el.querySelectorAll('select[data-add]').forEach(sl=>sl.onchange=()=>{if(!sl.value)return;const p=dr.parties[+sl.dataset.add];if(p.members.length<dr.size)p.members.push(sl.value);paintTeam();});
   el.querySelectorAll('select[data-mv]').forEach(sl=>sl.onchange=()=>{const id=sl.dataset.mv;dr.parties.forEach(p=>{p.members=p.members.filter(x=>x!==id);if(p.leader===id)p.leader=null;});
     if(sl.value!==''){const p=dr.parties[+sl.value];if(p.members.length>=dr.size){alert(`${p.name}은(는) 이미 ${dr.size}명이에요.`);paintTeam();return;}p.members.push(id);}paintTeam();});
   $('gtput').onclick=async()=>{const bt=$('gtput');bt.disabled=true;bt.textContent='저장 중…';
-    try{const j=await guildApi('POST',{action:'team.save',size:dr.size,parties:dr.parties});apply(j);GUILD.tdraft=null;GUILD.tedit=false;}catch(e){alert(gmsg(e));}paintTeam();};}
+    try{const j=await guildApi('POST',{action:'team.save',size:dr.size,fixed:Math.min(dr.fixed,dr.parties.length),parties:dr.parties});apply(j);GUILD.tdraft=null;GUILD.tedit=false;}catch(e){alert(gmsg(e));}paintTeam();};}
 /* 단원명부 */
 function gprev(d){return new Date(new Date(d+'T00:00:00Z').getTime()-7*864e5).toISOString().slice(0,10);}
 function gdiffBanner(d){const pv=gprev(d),R=GUILD.roster;
@@ -2489,11 +2513,11 @@ function guildSummary(d){const R=gsort(GUILD.roster.filter(m=>gact(m,d))),P=new 
   L.push('',`👉 ${SITE}/#join`);return L.join('\n');}
 async function copyText(t){try{await navigator.clipboard.writeText(t);return true;}catch(_){const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand('copy');}catch(__){}ta.remove();return ok;}}
 /* ---- 단원별 참여 통계 ---- */
-function attStats(){const weeks=satList().filter(x=>x<=GUILD.sat).reverse();
+function attStats(){const weeks=satList().filter(x=>x<=GUILD.sat).reverse();const AH=Object.assign({},GUILD.absHist||{},GUILD.abs||{});
   return gsort(GUILD.roster.filter(m=>gact(m,GUILD.sat))).map(m=>{const ws=weeks.filter(x=>gact(m,x));const on=ws.filter(x=>(GUILD.att[x]||[]).includes(m.id));
     let st=0;for(let i=ws.length-1;i>=0;i--){if((GUILD.att[ws[i]]||[]).includes(m.id))st++;else break;}
-    let miss=0;for(let i=ws.length-1;i>=0;i--){if(!(GUILD.att[ws[i]]||[]).includes(m.id))miss++;else break;}
-    return {m,tot:ws.length,on:on.length,rate:ws.length?Math.round(on.length/ws.length*100):0,streak:st,miss,last:on.length?on[on.length-1]:''};});}
+    let miss=0,ann=0;for(let i=ws.length-1;i>=0;i--){if(!(GUILD.att[ws[i]]||[]).includes(m.id)){miss++;if((AH[ws[i]]||[]).includes(m.id))ann++;}else break;}
+    return {m,tot:ws.length,on:on.length,rate:ws.length?Math.round(on.length/ws.length*100):0,streak:st,miss,ann,last:on.length?on[on.length-1]:''};});}
 /* 엑셀 O/X → 출석 바로 반영 (명부에 없는 이름은 그 주부터 단원으로 추가) */
 async function applyAttRows(rows,d){const R0=GUILD.roster.filter(m=>gact(m,d));const have=new Set(R0.map(m=>gnorm(m.name)));
   const unknown=rows.filter(x=>x.att!==null&&!have.has(gnorm(x.name))).map(x=>x.name);
