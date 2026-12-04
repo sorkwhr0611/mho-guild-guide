@@ -2314,9 +2314,9 @@ const ARTGV={4:{회심:[[1.75,.19],[2.34,.26],[2.80,.31],[3.51,.39]],오의:[[1.
 const artLv=(x,lv)=>+(x[0]+(lv-1)*x[1]).toFixed(2);
 const ARTMAX={4:{회심:3.51,오의:3.62},3:{오의:3.34,속성:4.88},1:{회심:1.84,오의:1.81,속성:3.11}};
 const ARTSETS=['작염','빙상','용뢰','수어','파룡','맹력','공명','은혜','수호','무예','인도','강룡의 폭풍 위엄'];
-const ARTFIX={'크샬다오라':[['오의',2.92,5.80],['속성',4.27,8.50]],'루가 에알다':[['오의',2.92,5.80],['속성',4.27,8.50]]};
+const ARTFIX={'크샬다오라':[['오의',2.92,5.80],['속성',4.27,8.50]],'루가 에알다':[['오의',2.92,5.80],['속성',4.27,8.50]],'네르기간테':[['속성',4.27,8.50]]};
 const ATIER=['하','중','상','최상'];
-function artOptDef(m){const c=(D.artdb[m]||[0])[0];if(ARTFIX[m])return ['속성','오의'];return c===4?['회심','오의']:c===3?['속성','오의']:['회심','회심'];}
+function artOptDef(m){const c=(D.artdb[m]||[0])[0];if(ARTFIX[m])return ARTFIX[m].length>1?['속성','오의']:['속성','속성'];return c===4?['회심','오의']:c===3?['속성','오의']:['회심','회심'];}
 function artVal(m,o,t,lv10){if(ARTFIX[m]){const f=ARTFIX[m].find(x=>x[0]===o);return f?(lv10?f[2]:f[1]):0;}const c=(D.artdb[m]||[0])[0];const G=((ARTGV[c]||{})[o]||[])[t];if(!G)return 0;return artLv(G,lv10?10:1);}
 function simSanitize(){const A=D.sim.armor,SK=D.sim.skills;
   if(!Array.isArray(SIM.pick)||SIM.pick.length!==5)SIM.pick=[-1,-1,-1,-1,-1];
