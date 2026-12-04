@@ -89,7 +89,9 @@ def parse_g8(path):
     return out
 
 GW_ADV={'577455':'류노스케','577456':'브릭스','577458':'아케니아','577459':'케레스','577460':'엔쇼우','577461':'루카','577462':'폴리오','577463':'라야','577464':'매들린','577465':'미도리','561564':'페페','583506':'로드','586524':'프레야','588284':'스티리아'}
-G8_ADV={'784183':'미도리','784185':'페페','784186':'케레스','784187':'루카','784188':'엔쇼우','784189':'아케니아','784190':'매들린','784193':'라야','784194':'폴리오','808772':'브릭스','808773':'류노스케','833427':'로드'}
+G8_ADV={'784183':'미도리','784185':'페페','784186':'케레스','784187':'루카','784188':'엔쇼우','784189':'아케니아','784190':'매들린','784193':'라야','784194':'폴리오','808772':'브릭스','808773':'류노스케','833427':'로드','784184':'프레야','844486':'스티리아','833873':'헤이즈'}
+GW_ADV['583505']='헤이즈'  # 12/04: 아직 추천 세트 없음(기술 설명만)
+G8_SKIP=['793951','793959','838735','838782','838808','838995','839624','839629','839767','840804','840809','840812','785407','785408','785409','785410','785411','785412','833436','833437']  # 모험가가 아닌 game8 페이지(무기 목록 · 동반자 · 주인공 등) — 매번 다시 받지 않게
 HERO_ORDER=[('헤비보우건',6),('대검',6),('태도',6),('쌍검',6),('랜스',6),('활',6),('차지액스',6),('해머',6)]  # 11/23 20시: 차지액스에도 対通常種(범용) 세트가 생겼어요
 UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130.0 Safari/537.36'
 def get(url,out):
@@ -107,6 +109,21 @@ def show(tag,arm_jp,sk_jp,cur):
 if __name__=='__main__':
     out=sys.argv[1] if len(sys.argv)>1 else '/tmp/gear_sync'; os.makedirs(out,exist_ok=True)
     B={b['name']:b for b in D['builds'] if b.get('group')=='adv'}
+    # 새 모험가 자동 발견 — GameWith 캐릭터 목록(559700)과 game8 모험가 링크에 있는데 위 목록에 없는 페이지도 같이 읽어요
+    NEWADV=[]
+    try:
+        s=open(get('https://gamewith.jp/mhoutlanders/559700',f'{out}/gw_559700.html')).read()
+        for id,jp in re.findall(r"class=\"_head\">.*?<a href='https://gamewith.jp/mhoutlanders/(\d+)' >([^<]+)</a>",s):
+            if id not in GW_ADV and '主人公' not in jp: GW_ADV[id]=jp; NEWADV.append(f'GameWith {jp} ({id})')
+        s=open(get('https://game8.jp/mhoutlanders/784183',f'{out}/g8_784183.html')).read()
+        known=set(G8_ADV)|set(G8_SKIP)
+        for id,jp in re.findall(r'href="https://game8.jp/mhoutlanders/(\d+)"[^>]*>\s*<img[^>]*alt="([^"]+?)画像"',s):
+            if id in known: continue
+            known.add(id)
+            t=re.search(r'<title>([^<]*)',open(get(f'https://game8.jp/mhoutlanders/{id}',f'{out}/g8c_{id}.html')).read())
+            if t and 'の評価とおすすめ装備' in t.group(1) and '主人公' not in t.group(1): G8_ADV[id]=jp; NEWADV.append(f'game8 {jp} ({id})')  # 모험가 페이지만 (동반자 = 「の評価とおすすめキャラ」)
+    except Exception as e: print('!! 모험가 목록 확인 실패',e)
+    for x in NEWADV: print('!! 새 모험가 페이지(목록에 없음):',x,'→ 한국어 이름 확인 · D.builds · 모험가 글 · 스킬표 추가, GW_ADV/G8_ADV에 등록')
     for id,n in GW_ADV.items():
         f=get(f'https://gamewith.jp/mhoutlanders/{id}',f'{out}/gw_{id}.html'); s=open(f).read()
         i=s.find('最終更新'); up=re.sub(r'<[^>]+>|\s+',' ',s[i:i+120])[:32]
