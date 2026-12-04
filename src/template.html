@@ -1834,7 +1834,8 @@ GERR.role='역할을 골라 주세요.';GERR.pw='가진 캐릭터마다 투력�
 const gmsg=e=>GERR[e&&e.code]||'저장이 안 됐어요. 잠시 뒤 다시 해 주세요.';
 const GSTART='2026-11-14'; /* 출석부 첫 주 */
 function satList(n=99){const out=[];const cur=GUILD.sat||kstSat();let d=new Date(new Date(cur+'T00:00:00Z').getTime()+7*864e5);for(let i=0;i<n;i++){const x=d.toISOString().slice(0,10);if(x<GSTART)break;out.push(x);d=new Date(d.getTime()-7*864e5);}return out;}
-const satLabel=x=>`${md(x)} (토)${x===GUILD.sat?' · 이번 주':x>GUILD.sat?' · 다음 주 (미리)':''}`;
+/* 이번 주 = 다가오는(또는 오늘) 토요일 길드전. 금요일엔 내일 길드전이 이번 주예요 */
+const satLabel=x=>{const w=gUpSat();return `${md(x)} (토)${x===w?' · 이번 주':x===gprev(w)?' · 지난주':x>w?' · 다음 주 (미리)':''}`;};
 function kstSat(){const k=new Date(Date.now()+9*36e5);return new Date(k.getTime()-((k.getUTCDay()+1)%7)*864e5).toISOString().slice(0,10);}
 const md=d=>{const [,m,dd]=d.split('-');return `${+m}/${+dd}`;};
 function guildSections(){return `
@@ -1861,7 +1862,7 @@ function paintAdmBar(){let el=document.getElementById('admbar');if(!el){el=docum
   if($('admoff'))$('admoff').onclick=async()=>{try{localStorage.removeItem(ADMK)}catch(_){}JOIN.admin=false;JOIN.wedit=false;GUILD.admin=false;GUILD.per=null;GUILD.xls=null;GUILD.xatt=null;GUILD.tdraft=null;await loadJoin();await loadGuild();paintAdmBar();};}
 async function loadGuild(){
   if(!onNetlify()){GUILD.err='local';paintGuild();return;}
-  try{const j=await guildApi('GET');Object.assign(GUILD,{loaded:true,err:'',admin:!!j.admin,roster:j.roster||[],polls:j.polls||[],att:j.att||{},sat:j.saturday||kstSat(),team:j.team||{size:4,roles:{},parties:[]},abs:j.abs||{},absHist:j.absHist||{},plan:j.plan||{}});if(!GUILD.day)GUILD.day=GUILD.sat;}
+  try{const j=await guildApi('GET');Object.assign(GUILD,{loaded:true,err:'',admin:!!j.admin,roster:j.roster||[],polls:j.polls||[],att:j.att||{},sat:j.saturday||kstSat(),team:j.team||{size:4,roles:{},parties:[]},abs:j.abs||{},absHist:j.absHist||{},plan:j.plan||{}});if(!GUILD.day)GUILD.day=gUpSat();}
   catch(e){GUILD.err='load';}
   setTimeout(paintAdmBar,0);
   paintGuild();}
@@ -1925,7 +1926,7 @@ function gscript(n){const c=String(n||'').trim().charAt(0);if(/[가-힣ㄱ-ㅎ�
 function gsort(R){return R.slice().sort((x,y)=>{const a=gscript(x.name),b=gscript(y.name);if(a!==b)return a-b;return GCOL[['ko','en','ja','x'][a]].compare(x.name,y.name);});}
 const gact=(m,d)=>(!m.from||m.from<=d)&&(!m.to||d<m.to);
 function paintAtt(){const el=document.getElementById('gatt');if(!el)return;const off=gOff();if(off){el.innerHTML=off;return;}
-  const days=satList(),hist=days.filter(x=>x<=GUILD.sat).slice(0,8),d=GUILD.day||GUILD.sat,P=new Set(GUILD.att[d]||[]);
+  const days=satList(),hist=days.filter(x=>x<=GUILD.sat).slice(0,8),d=GUILD.day||gUpSat(),P=new Set(GUILD.att[d]||[]);
   const R=gsort(GUILD.roster.filter(m=>gact(m,d)));
   if(!GUILD.sel||GUILD.selDay!==d){GUILD.sel=new Set(P);GUILD.selDay=d;}
   const S=GUILD.sel,add=[...S].filter(i=>!P.has(i)),del=[...P].filter(i=>!S.has(i));
@@ -2211,12 +2212,12 @@ function gprev(d){return new Date(new Date(d+'T00:00:00Z').getTime()-7*864e5).to
 function gdiffBanner(d){const pv=gprev(d),R=GUILD.roster;
   if(d<=GSTART)return `<div class="gdiff"><b>📣 ${md(d)} 단원 변동</b><span class="cat">출석부 첫 주예요. 다음 주부터 지난주 대비 들어온·나간 단원을 보여줘요.</span></div>`;
   const inn=gsort(R.filter(m=>gact(m,d)&&!gact(m,pv))),out=gsort(R.filter(m=>gact(m,pv)&&!gact(m,d)));
-  const lab=d===GUILD.sat?`이번 주(${md(d)})`:`${md(d)} 주`;
+  const lab=d===gUpSat()?`이번 주(${md(d)})`:`${md(d)} 주`;
   if(!inn.length&&!out.length)return `<div class="gdiff"><b>📣 ${lab} 단원 변동</b><span class="cat">지난주(${md(pv)})와 같아요. 들어오거나 나간 단원이 없어요.</span></div>`;
   return `<div class="gdiff on"><b>📣 ${lab} 단원 변동 <small class="cat">지난주 ${md(pv)} 대비</small></b>${inn.length?`<div><span class="gdin">🆕 들어온 단원 ${inn.length}명</span> ${inn.map(m=>esc(m.name)).join(', ')}</div>`:''}${out.length?`<div><span class="gdout">👋 나간 단원 ${out.length}명</span> ${out.map(m=>esc(m.name)).join(', ')}</div>`:''}</div>`;}
 function gperiod(m){return m.from&&m.to?`${md(m.from)}~${md(m.to)} 전 주까지`:m.from?`${md(m.from)}부터`:m.to?`~${md(m.to)} 전 주까지`:'';}
 function paintRoster(){const el=document.getElementById('groster');if(!el)return;const off=gOff();if(off){el.innerHTML=off;return;}
-  const A=GUILD.admin,days=satList(),rd=GUILD.rday||GUILD.sat,R=GUILD.roster;
+  const A=GUILD.admin,days=satList(),rd=GUILD.rday||gUpSat(),R=GUILD.roster;
   const now=gsort(R.filter(m=>gact(m,rd))),gone=gsort(R.filter(m=>!gact(m,rd)));
   const wkopt=(cur,first)=>`<option value="">${first}</option>`+days.map(x=>`<option value="${x}"${x===cur?' selected':''}>${satLabel(x)}</option>`).join('');
   const ed=A&&GUILD.edit&&R.find(m=>m.id===GUILD.edit);
@@ -2253,7 +2254,7 @@ function paintRoster(){const el=document.getElementById('groster');if(!el)return
     $('gedx').onclick=()=>{GUILD.edit=null;paintRoster();};
     $('geds').onclick=async()=>{const n=$('gedn').value.trim(),f=$('gedf').value,t=$('gedt').value;try{if(n&&n!==ed.name)GUILD.roster=(await guildApi('POST',{action:'roster.rename',id,name:n})).roster;
       if(f!==(ed.from||'')||t!==(ed.to||''))GUILD.roster=(await guildApi('POST',{action:'roster.period',id,from:f,to:t})).roster;GUILD.edit=null;}catch(e){alert(gmsg(e));}paintAtt();paintRoster();};
-    $('gedleave').onclick=async()=>{try{GUILD.roster=(await guildApi('POST',{action:'roster.period',id,from:ed.from||'',to:GUILD.sat})).roster;GUILD.edit=null;}catch(e){alert(gmsg(e));}paintAtt();paintRoster();};
+    $('gedleave').onclick=async()=>{try{GUILD.roster=(await guildApi('POST',{action:'roster.period',id,from:ed.from||'',to:gUpSat()})).roster;GUILD.edit=null;}catch(e){alert(gmsg(e));}paintAtt();paintRoster();};
     $('gedd').onclick=async()=>{if(!confirm(`${ed.name}님을 명부에서 완전히 지울까요? 지난 길드전 참여 기록에서도 사라져요.\n(길드를 나간 거라면 "이번 주부터 나감"을 누르면 기록이 남아요)`))return;try{GUILD.roster=(await guildApi('POST',{action:'roster.del',id})).roster;GUILD.edit=null;}catch(e){alert(gmsg(e));}paintAtt();paintRoster();};}
   if($('grclear'))$('grclear').onclick=async()=>{const v=prompt(`단원명부 ${R.length}명과 모든 길드전 참여 기록을 지워요. 되돌릴 수 없어요.\n계속하려면 "전체삭제"라고 입력해 주세요.`);if(v===null)return;if(v.trim()!=='전체삭제'){alert('입력이 달라서 지우지 않았어요.');return;}
     try{const j=await guildApi('POST',{action:'roster.clear'});GUILD.roster=j.roster;GUILD.att={};GUILD.sel=null;GUILD.ocr='단원명부를 비웠어요.';}catch(e){alert(gmsg(e));}paintAtt();paintRoster();};
@@ -2278,8 +2279,8 @@ async function paintHomeGuild(){const el=document.getElementById('hguild');if(!e
   const pv=gprev(d),inn=gsort(GUILD.roster.filter(m=>gact(m,d)&&!gact(m,pv))),out=gsort(GUILD.roster.filter(m=>gact(m,pv)&&!gact(m,d)));
   const polls=(GUILD.polls||[]).filter(p=>!p.closed);
   el2.hidden=false;
-  el2.innerHTML=`<div class="hgh"><b>🛡️ 이번 주 길드 현황</b><span class="cat">${md(d)} (토) 기준</span></div>
-   <div class="hgg"><button type="button" class="hgc hgw" data-gsub="길드전 출석부"><span class="cat">다음 길드전 · 토 오후 8:15</span><b data-gw2>…</b><span class="cat" data-gw3>20분 진행 · 모험단 격투장</span></button><button type="button" class="hgc" data-gsub="길드전 출석부"><span class="cat">길드전 참여</span><b>${n}<small> / ${R.length}명</small></b><span class="hgbar"><i style="width:${pct}%"></i></span><span class="cat">${pct}% 참여</span></button>
+  el2.innerHTML=`<div class="hgh"><b>🛡️ 이번 주 길드 현황</b><span class="cat">${md(gUpSat())} (토) 길드전 주</span></div>
+   <div class="hgg"><button type="button" class="hgc hgw" data-gsub="길드전 출석부"><span class="cat">다음 길드전 · 토 오후 8:15</span><b data-gw2>…</b><span class="cat" data-gw3>20분 진행 · 모험단 격투장</span></button><button type="button" class="hgc" data-gsub="길드전 출석부"><span class="cat">${d===gUpSat()?'이번 주':'지난'} 길드전 참여 · ${md(d)}</span><b>${n}<small> / ${R.length}명</small></b><span class="hgbar"><i style="width:${pct}%"></i></span><span class="cat">${pct}% 참여</span></button>
    <button type="button" class="hgc" data-gsub="투표"><span class="cat">진행 중 투표</span><b>${polls.length}<small>개</small></b><span class="cat hgt">${polls.length?esc(polls[0].title)+(polls.length>1?` 외 ${polls.length-1}개`:''):'지금은 없어요'}</span></button>
    <button type="button" class="hgc" data-gsub="단원명부"><span class="cat">단원 변동 (지난주 대비)</span><b>${d<=GSTART?'첫 주':`+${inn.length} <small>/ −${out.length}</small>`}</b><span class="cat hgt">${inn.length?'🆕 '+esc(inn.slice(0,4).map(m=>m.name).join(', '))+(inn.length>4?' …':''):''}${out.length?' 👋 '+esc(out.slice(0,4).map(m=>m.name).join(', '))+(out.length>4?' …':''):''}${!inn.length&&!out.length?'변동 없어요':''}</span></button></div>`;
   gwTick();el2.querySelectorAll('[data-gsub]').forEach(b=>b.onclick=()=>{go('join');setTimeout(()=>{const t=[...document.querySelectorAll('nav.subnav button')].find(x=>x.textContent.trim().startsWith(b.dataset.gsub));if(t)t.click();},50);});}
