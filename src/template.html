@@ -2276,7 +2276,7 @@ async function paintHomeGuild(){const el=document.getElementById('hguild');if(!e
   if(!GUILD.loaded&&!GUILD.homeLoading){GUILD.homeLoading=true;try{await loadGuild();}catch(_){}GUILD.homeLoading=false;}
   const el2=document.getElementById('hguild');if(!el2||!GUILD.loaded)return;
   const d=GUILD.sat,R=GUILD.roster.filter(m=>gact(m,d)),P=new Set(GUILD.att[d]||[]),n=R.filter(m=>P.has(m.id)).length,pct=R.length?Math.round(n/R.length*100):0;
-  const pv=gprev(d),inn=gsort(GUILD.roster.filter(m=>gact(m,d)&&!gact(m,pv))),out=gsort(GUILD.roster.filter(m=>gact(m,pv)&&!gact(m,d)));
+  const wd=gUpSat(),pv=gprev(wd),inn=gsort(GUILD.roster.filter(m=>gact(m,wd)&&!gact(m,pv))),out=gsort(GUILD.roster.filter(m=>gact(m,pv)&&!gact(m,wd)));
   const polls=(GUILD.polls||[]).filter(p=>!p.closed);
   el2.hidden=false;
   el2.innerHTML=`<div class="hgh"><b>🛡️ 이번 주 길드 현황</b><span class="cat">${md(gUpSat())} (토) 길드전 주</span></div>
