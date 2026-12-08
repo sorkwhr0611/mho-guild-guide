@@ -3316,7 +3316,7 @@ function renderGift(){
   clearBar(); const Gf=D.gifts; const q=st.q.trim();
   const tierOf=n=>Object.keys(Gf.tier).find(k=>Gf.tier[k].includes(n));
   const gi=n=>`<span class="gft t${tierOf(n)}" data-tip="${esc(n)}"><img src="${GI[n]}" alt="" loading="lazy" decoding="async"><span>${esc(n)}<i>${tierOf(n)} +${({대:1500,중:300,소:150})[tierOf(n)]}</i></span></span>`;
-  const rows=Object.entries(Gf.like).filter(([c,l])=>!q||c.includes(q)||l.some(n=>n.includes(q))).map(([c,l])=>`<tr><td class="kr"><span class="nm">${PHT(c,'sm')}<span>${esc(c)}</span></span></td><td><div class="gl">${l.map((n,i)=>`${i?'<span class="arr">›</span>':''}${gi(n)}`).join('')}</div>${Gf.unk.includes(c)?'<div class="cat" style="white-space:normal">좋아하는 선물 조사 중 · 일단 여행 기념 앨범</div>':''}</td></tr>`).join('');
+  const rows=Object.entries(Gf.like).filter(([c,l])=>!q||c.includes(q)||l.some(n=>n.includes(q))).map(([c,l])=>`<tr><td class="kr"><span class="nm">${PHT(c,'sm')}<span>${esc(c)}</span></span></td><td><div class="gl">${l.map((n,i)=>`${i?'<span class="arr">›</span>':''}${gi(n)}`).join('')}</div>${Gf.unk.includes(c)?'<div class="cat" style="white-space:normal">좋아하는 선물 조사 중 · 일단 여행 기념 앨범</div>':''}${(Gf.dislike||{})[c]?`<div class="cat" style="white-space:normal">🙅 싫어함(인연 ×0.5): ${Gf.dislike[c].map(esc).join(' · ')}</div>`:''}</td></tr>`).join('');
   const liked=new Set(Object.values(Gf.like).flat());
   const tiers=Object.entries(Gf.tier).map(([k,l])=>`<div class="tierrow"><b class="tb t${k}">${k}</b><div class="gl">${l.map(n=>`<span class="gft t${k}${liked.has(n)?'':' dim'}" data-tip="${esc(n)}"><img src="${GI[n]}" alt="" loading="lazy" decoding="async"><span>${esc(n)}</span></span>`).join('')}</div></div>`).join('');
   document.getElementById('grid').innerHTML=`<h2 class="sec">모험가별 추천 선물 <small>왼쪽부터 우선 · 대/중/소 = 인연 상승량</small></h2>
@@ -3326,8 +3326,8 @@ function renderGift(){
   <section class="box"><h3>몇 개 줘야 하나 계산기</h3><label class="calc">남은 포인트 (게임 인연 화면 게이지)<input id="bpNeed" type="number" min="0" step="100" value="30000" inputmode="numeric"></label>
   <label class="calc">주는 선물<select id="bpGift"><option value="1500">좋아하는 대 (1,500)</option><option value="1000">보통 대 (1,000)</option><option value="300">좋아하는 중 (300)</option><option value="150">좋아하는 소 (150)</option></select></label>
   <div class="calcout" id="bpOut"></div><div class="cat" style="white-space:normal">하루 5개 제한 기준으로 며칠 걸리는지도 같이 계산해요.</div></section></div>
-  <h2 class="sec">선물별 인연 상승량 <small>흐린 건 좋아하는 모험가가 확인 안 된 선물</small></h2>
-  <section class="box full">${tiers}<div class="cat" style="white-space:normal">흐린 선물은 공략 사이트 기준으로 좋아하는 모험가가 없어요. 좋아하는 선물을 다 쓴 뒤에 키우는 모험가에게 주세요.</div></section>
+  <h2 class="sec">선물별 인연 상승량 <small>기본 대 1,000 · 중 200 · 소 100 (좋아하면 1.5배)</small></h2>
+  <section class="box full">${tiers}<div class="cat" style="white-space:normal">선물에 마우스를 올리거나 눌러 보면 좋아하는 모험가가 나와요. 싫어하는 모험가에게 주면 인연이 절반만 올라요.</div></section>
   <h2 class="sec">인연 규칙·보상</h2>
   <div class="c2"><section class="box"><h3>규칙</h3><ul>${Gf.rules.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>
   <section class="box"><h3>인연 레벨 보상</h3><div class="tw"><table><tbody>${Gf.reward.map(r=>`<tr><td class="part">${r[0]}</td><td>${r[0]==='Lv10'?IC['공명의 결정']+' ':''}${esc(r[1])}</td></tr>`).join('')}</tbody></table></div><div class="cat" style="white-space:normal">Lv10 공명의 결정 말고는 꾸미기 보상이라 전투력엔 영향 없어요.</div></section></div>`;
