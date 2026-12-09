@@ -2018,7 +2018,7 @@ const gFixOf=T=>Number.isInteger(T&&T.fixed)?T.fixed:6;
 function gUpSat(){const k=new Date(Date.now()+9*36e5);const sat=GUILD.sat||kstSat();return k.getUTCDay()===6?sat:new Date(new Date(sat+'T00:00:00Z').getTime()+7*864e5).toISOString().slice(0,10);}
 /* ---- 길드전 고정 파티 (내 정보 → 라운드별 무기 자동 추천 → 파장 수정 · 확인 체크 · 댓글) ---- */
 const GPICK=['미도리','스티리아','프레야']; /* 픽업 캐릭터: 같은 무기면 먼저 추천 */
-const GPW=[1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2];const gpwL=v=>v<=1.5?'1.5만↓':v>=2.2?'2.2만↑':v.toFixed(1)+'만';
+const GPW=[0,1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2];const gpwL=v=>v<1.5?'1.5만 미만':v>=2.2?'2.2만↑':v.toFixed(1)+'만';
 const gbrL=x=>x===0?'명함':x>=6?'풀돌':x+'돌';
 const GEL=['불','물','번개','얼음','용'];
 /* 주인공 무기-속성 조합 (예전 저장분은 무기×속성으로 풀어요) */
@@ -2030,7 +2030,7 @@ const gPin={get:pid=>{try{return (JSON.parse(sessionStorage.getItem('mho-tpin')|
   set:(pid,v)=>{try{const o=JSON.parse(sessionStorage.getItem('mho-tpin')||'{}');if(v)o[pid]=v;else delete o[pid];sessionStorage.setItem('mho-tpin',JSON.stringify(o));}catch(e){}}};
 /* 한 사람이 고를 수 있는 (캐릭터, 무기) 목록 */
 function gOpts(pf){if(!pf)return [];const A=Object.fromEntries(GADV().map(x=>[x.n,x]));const out=[];
-  Object.entries(pf.ch||{}).forEach(([c,br])=>{const pw=(pf.cp||{})[c]||pf.pw||0;if(c==='주인공')gHS(pf).forEach(([w,e])=>out.push({c,w,e,br,pw}));else{const a=A[c];if(a&&a.w)out.push({c,w:a.w,e:a.e,br,pw});}});return out;}
+  Object.entries(pf.ch||{}).forEach(([c,br])=>{const cpv=(pf.cp||{})[c];if(cpv===0)return;const pw=cpv||pf.pw||0;if(c==='주인공')gHS(pf).forEach(([w,e])=>out.push({c,w,e,br,pw}));else{const a=A[c];if(a&&a.w)out.push({c,w:a.w,e:a.e,br,pw});}});return out;}
 /* 고정 규칙: 픽업 > 그 외 모험가 > 주인공, 캐릭터 사냥력·돌파 높을수록, 약점 속성이면 더 위 */
 const gScore=(o,r)=>(GPICK.includes(o.c)?30:o.c==='주인공'?10:20)+o.br*2+Math.round(((o.pw||1.5)-1.5)*30)+(o.e&&r&&o.e===r.weak?15:0);
 const gKey=o=>o?o.c+'|'+o.w+(o.c==='주인공'&&o.e?'|'+o.e:''):'';
@@ -2116,7 +2116,7 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
   const R=gwWeek(wk);
   const adv=GADV();const myCh=(myP&&myP.ch)||{};
   const brRow=(n)=>{const v=myCh[n];return `<span class="gbr" data-ch="${esc(n)}">${['없음',0,1,2,3,4,5,6].map((x,i)=>{const val=i?x:'';const on=i?v===x:v===undefined;return `<button type="button" data-v="${val}" class="${on?'on':''}" aria-pressed="${on}">${i?gbrL(x):'없음'}</button>`;}).join('')}</span>`;};
-  const cpSel=n=>{const v=((myP&&myP.cp)||{})[n]??(myP&&myCh[n]!==undefined&&!myP.cp?myP.pw:undefined);return `<label class="gcp"><span>투력</span><select data-cp="${esc(n)}" aria-label="${esc(n)} 사냥력"><option value="">—</option>${GPW.map(x=>`<option value="${x}"${v===x?' selected':''}>${gpwL(x)}</option>`).join('')}</select></label>`;};
+  const cpSel=n=>{const v=((myP&&myP.cp)||{})[n]??(myP&&myCh[n]!==undefined&&!myP.cp?myP.pw:undefined);return `<label class="gcp"><span>투력</span><select data-cp="${esc(n)}" aria-label="${esc(n)} 사냥력"><option value="">—</option>${GPW.map(x=>`<option value="${x}"${v===x?' selected':''}>${x?gpwL(x):'1.5만 미만 (파티 배치 안 해요)'}</option>`).join('')}</select></label>`;};
   const advCard=a=>`<div class="gadv${myCh[a.n]!==undefined?' own':''}" data-adv="${esc(a.n)}"><div class="gadh">${PHT(a.n,'gci')}<b>${esc(a.n)}</b>${GPICK.includes(a.n)?'<span class="gpk">픽업</span>':''}<small class="cat">${a.w?esc(a.w):'무기 확인 중'}${a.e?' · '+ic(a.e)+esc(a.e):''}</small></div>${cpSel(a.n)}${brRow(a.n)}</div>`;
   const meOpen=GUILD.meOpen!==undefined?GUILD.meOpen:!myP;
   const meBox=`<details class="gtme" id="gtme"${meOpen?' open':''}><summary class="gh3 gmes"><span>🙋 내 정보</span><small class="cat">${me&&myP?`${esc(me.name)} · 캐릭터 ${Object.keys(myP.ch).length}명 · 최고 투력 ${gpwL(myP.pw)} 저장됨 — 눌러서 ${meOpen?'접기':'고치기'}`:'처음 한 번만 입력해요 · 캐릭터·돌파·투력'}</small></summary>
@@ -2148,7 +2148,7 @@ function paintTeam(){const el=document.getElementById('gteam');if(!el)return;con
       <ul class="gpml">${p.members.map(mrow).join('')}${Array(empty).fill(emptyRow).join('')}</ul>
       ${ul&&n?`<details class="gpinfo"${GUILD.infoOpen===p.id?' open':''} data-info="${esc(p.id)}"><summary>👀 파티원 캐릭터 정보 <small class="cat">파장이 보고 조합 짜기</small></summary><div class="gpil">${p.members.map(id=>{const pf=profs[id];if(!pf)return `<div class="gpir"><b>${esc(by[id].name)}</b><span class="cat">아직 내 정보를 안 적었어요</span></div>`;
         const L=Object.entries(pf.ch).sort((a,b)=>(((pf.cp||{})[b[0]]||0)-((pf.cp||{})[a[0]]||0))||b[1]-a[1]).map(([c,br])=>{const cp=(pf.cp||{})[c];const hs=c==='주인공'?gHS(pf).map(([w,e])=>gws(w)+(e?'-'+e:'')).join('·'):'';const a=GADV().find(x=>x.n===c);
-          return `<span class="gpic${GPICK.includes(c)?' pk':''}${br>=4?' hb':''}">${PHT(c,'gci')}<span><b>${esc(c)}</b> ${gbrL(br)}${cp?` · <em>${gpwL(cp)}</em>`:''}<small>${c==='주인공'?esc(hs||'무기 미입력'):a&&a.w?esc(a.w)+(a.e?' · '+esc(a.e):''):''}</small></span></span>`;}).join('');
+          return `<span class="gpic${GPICK.includes(c)?' pk':''}${br>=4?' hb':''}">${PHT(c,'gci')}<span><b>${esc(c)}</b> ${gbrL(br)}${cp!==undefined?` · <em>${gpwL(cp)}</em>`:''}<small>${c==='주인공'?esc(hs||'무기 미입력'):a&&a.w?esc(a.w)+(a.e?' · '+esc(a.e):''):''}</small></span></span>`;}).join('');
         return `<div class="gpir"><b>${esc(by[id].name)}</b><div class="gpics">${L}</div></div>`;}).join('')}</div></details>`:''}
       ${tbl}${R.length&&n?`<p class="cat gpnote">${ul?'<span class="ghbk">노란 칸</span> = 4돌 이상 · ✎ 칸을 누르면 캐릭터·무기를 바꿀 수 있고 바로 저장돼요. 「자동 추천」을 고르면 되돌아가요.':'<span class="ghbk">노란 칸</span> = 4돌 이상 · 주황 테두리 = 파장이 정한 무기 · 초록 ✓ = 보너스 무기'}</p>`:''}
       ${mine&&!top?ackB:''}

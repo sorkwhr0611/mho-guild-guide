@@ -8,7 +8,7 @@ const ADMIN_HASH = "af7f1a19a732de19eaae3eff4946ddad736ab5d5f64fdb7a965212a11972
 const MAX_POLLS = 100, MAX_OPTS = 20, MAX_ROSTER = 300, KEEP_ATT = 26, MAX_PARTIES = 40;
 const ROLES = ["atk", "dis", "sup", "dps", "any"]; // 돌격형 · 교란형 · 지원형 (dps·any는 예전 값)
 const WEAPONS = ["대검", "태도", "쌍검", "랜스", "해머", "헤비보우건", "활", "차지액스"];
-const PW = [1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2]; // 사냥력(만) 구간: 1.5 = 1.5만 이하, 2.2 = 2.2만 이상
+const PW = [0, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2]; // 사냥력(만) 구간: 0 = 1.5만 미만(파티 배치 안 함), 2.2 = 2.2만 이상
 const MAX_CM = 60;
 const ELEMS = ["불", "물", "번개", "얼음", "용"]; // 주인공 속성
 
