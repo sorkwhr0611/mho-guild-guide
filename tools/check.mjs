@@ -128,6 +128,8 @@ if (br) try {
       const res = await fetch(`http://localhost:${port}${u.pathname === "/" ? "/index.html" : u.pathname}`);
       return r.fulfill({ status: res.status, body: Buffer.from(await res.arrayBuffer()), headers: { "content-type": res.headers.get("content-type") || "application/octet-stream" } });
     });
+    { const fx = JSON.parse(GFX), p0 = fx.team.parties[0], nm = (fx.roster.find((m) => m.id === p0.members[1]) || {}).name || "";
+      await p.addInitScript(([nm, pid]) => { try { localStorage.setItem("mho-guild-nick", JSON.stringify(nm)); sessionStorage.setItem("mho-tpin", JSON.stringify({ [pid]: "0000" })); } catch (e) {} }, [nm, p0.id]); }
     await p.goto("https://mho-guild-guide.pages.dev/#join"); await p.waitForTimeout(1500);
     await p.evaluate(() => go("join")); await p.waitForTimeout(800);
     const sb = p.getByText("고정 파티", { exact: true }).first(); if (await sb.count()) { await sb.click(); await p.waitForTimeout(1200); }
@@ -137,6 +139,9 @@ if (br) try {
           c.querySelectorAll(".gpt tbody tr").forEach((tr) => { const t = [...tr.querySelectorAll("td.gpc:not(.none) .gci")].map((i) => i.getBoundingClientRect().top); if (t.length > 1 && Math.max(...t) - Math.min(...t) > 2) out.push("고정 파티 표 칸 안 그림 높이가 달라요 " + nm); }); });
         const rows = {}; cards.forEach((c) => { const k = Math.round(c.getBoundingClientRect().top); (rows[k] = rows[k] || []).push(c); });
         for (const R of Object.values(rows)) { if (R.length < 2) continue; const b = R.map((c) => c.getBoundingClientRect().bottom); if (Math.max(...b) - Math.min(...b) > 2) out.push("나란한 고정 파티 카드 바닥이 달라요"); const t = R.map((c) => { const x = c.querySelector(".gpt"); return x ? x.getBoundingClientRect().top : null; }).filter((x) => x !== null); if (t.length > 1 && Math.max(...t) - Math.min(...t) > 2) out.push("나란한 고정 파티 표 시작 높이가 달라요"); const m = R.map((c) => { const x = c.querySelector(".gcm"); return x ? x.getBoundingClientRect().top : null; }).filter((x) => x !== null); if (m.length > 1 && Math.max(...m) - Math.min(...m) > 2) out.push("나란한 고정 파티 댓글 줄 높이가 달라요"); } });
+      if (!document.querySelector(".gtop1 .gpt")) out.push("내 파티(위 카드) 표가 안 떠요(점검용 데이터)");
+      document.querySelectorAll(".gpt td *").forEach((e) => { if (parseFloat(getComputedStyle(e).fontSize) > 18) out.push("고정 파티 표 안 글자가 너무 커요 " + e.tagName.toLowerCase() + "." + (e.className || "")); });
+      document.querySelectorAll(".gpt .gbon").forEach((e) => { if (e.getBoundingClientRect().height > 24) out.push("보너스 배지가 너무 커요"); });
       if (document.documentElement.scrollWidth > innerWidth + 1) out.push("페이지 가로 스크롤");
       return [...new Set(out)]; });
     for (const x of r) F(`[${w}px · 길드 고정 파티] ${x}`);
