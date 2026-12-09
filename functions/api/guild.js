@@ -70,7 +70,22 @@ export async function onRequest({ request: req, env }) {
   const getAtt = async (d) => (await store.get("att:" + d, { type: "json" })) || { date: d, present: [] };
 
   // 길드전 고정 파티: 단원별 역할(돌격형·교란형·지원형) + 길마가 짠 파티 + 주마다 불참 표시
-  const getTeam = async () => (await store.get("team", { type: "json" })) || { size: 4, roles: {}, parties: [] };
+  const getTeam = async () => {
+    const team = (await store.get("team", { type: "json" })) || { size: 4, roles: {}, parties: [] };
+    // 12/09 한 번만: 예전 「1.5만↓」(1.5)로 저장된 캐릭터 투력을 「전투불가」(0)로 바꿔요.
+    // 새 목록이 올라간 뒤(12/09 13:26 KST) 다시 저장한 사람과 길마(아루루루루)는 빼요.
+    if (!team.pwMig15 && team.prof) {
+      const KEEP = new Set(["mmwlk22nekatoj"]), CUT = 1796790398000;
+      for (const [id, p] of Object.entries(team.prof)) {
+        if (KEEP.has(id) || !p || (p.at || 0) >= CUT || !p.cp) continue;
+        for (const c of Object.keys(p.cp)) if (p.cp[c] === 1.5) p.cp[c] = 0;
+        const v = Object.values(p.cp); p.pw = v.length ? Math.max(...v) : p.pw;
+      }
+      team.pwMig15 = 1;
+      await store.setJSON("team", team);
+    }
+    return team;
+  };
   const getAbs = async (d) => (await store.get("abs:" + d, { type: "json" })) || { date: d, ids: [] };
   const teamWeeks = () => [...new Set([lastSaturday(), nextSaturday()])];
   // 주별 파티 계획: 파장이 바꾼 무기(picks) · 단원 확인(ack) · 파티별 댓글(cm)
