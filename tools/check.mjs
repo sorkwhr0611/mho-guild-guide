@@ -68,6 +68,12 @@ for (let i = 0; i < bl.length; i++) for (let j = i + 1; j < bl.length; j++) {
   const a = toks(bl[i].title), b = toks(bl[j].title); const inter = [...a].filter((x) => b.has(x)).length; const uni = new Set([...a, ...b]).size;
   if (uni && inter >= 2 && inter / uni >= 0.6) conflicts.push(`비슷한 주제의 공략 2개: 「${bl[i].title}」(${bl[i].date}) · 「${bl[j].title}」(${bl[j].date}) → 최신 글 하나로 합칠지 확인`);
 }
+/* 날짜별로 쌓인 글: 소주제 정리 대상 (실패 아님 · 보고만) */
+for (const b of bl) {
+  const L = b.lines || [];
+  const dated = L.filter((l) => /^■\s*\d{1,2}\/\d{1,2}/.test(l) && !/최근 바뀐 점/.test(l)).length;
+  if (dated >= 6) conflicts.push(`정리 필요한 글: 「${b.title}」 ${L.length}줄 · 날짜 소제목 ${dated}개 → 소주제(■ 기술/세팅/…)로 합치고 맨 위 「■ 최근 바뀐 점」만 남기기`);
+}
 
 /* 2) 화면 검사 (Playwright) */
 const MIME = { ".html": "text/html", ".js": "text/javascript", ".jpg": "image/jpeg", ".png": "image/png", ".json": "application/json", ".webmanifest": "application/manifest+json", ".svg": "image/svg+xml" };
