@@ -122,7 +122,10 @@ if (br) try {
     await p.close();
   }
   /* 길드 고정 파티 표: 가짜 단원 데이터(tools/guild_fixture.json)로 칸 높이 · 카드 바닥 정렬 확인 */
-  const GFX = readFileSync(new URL("./guild_fixture.json", import.meta.url), "utf8");
+  const GFX = (() => { const fx = JSON.parse(readFileSync(new URL("./guild_fixture.json", import.meta.url), "utf8"));
+    /* 점검용 데이터의 길드전 토요일을 가장 최근(KST · 오늘 포함) 토요일로 맞춰요 — 날짜가 지나면 표가 안 뜨는 걸 막아요 */
+    const k = new Date(Date.now() + 9 * 3600e3); k.setUTCDate(k.getUTCDate() - ((k.getUTCDay() + 1) % 7)); fx.saturday = k.toISOString().slice(0, 10);
+    return JSON.stringify(fx); })();
   for (const w of [360, 390, 768, 1280, 1440, 2300]) {
     const p = await br.newPage({ viewport: { width: w, height: 900 } });
     const errs = []; p.on("pageerror", (e) => errs.push(e.message));
