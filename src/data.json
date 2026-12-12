@@ -26433,8 +26433,47 @@
   ],
   "couponnote": "입력: 위쪽 메뉴 이벤트 센터 → 왼쪽 \"코드 교환\" → 입력 후 교환. 대소문자까지 정확히. 코드는 계정당 1번. ⚠️ 「틱톡 가입하면 프레야 · 광룡 대검 · 루타 코인 1만 개를 주는 쿠폰」 같은 영상은 사기예요 — 가입 추천인 보상을 노린 광고래요(답변 여럿 · 12/12). 코드는 공식 공지와 이 표에서만 확인하세요.",
   "upd": {
-   "asof": "12/12 기준",
+   "asof": "12/13 기준",
    "items": [
+    [
+     "12/13",
+     "공략 업데이트",
+     [
+      "루카 질풍의 우레 vs 강주약 스태미나 측정",
+      "둘 다 쓰면 스킬1 뒤 스태미나 25%가 남아요",
+      "평타 → 스킬1은 스태미나가 오히려 살짝 차요(사진)"
+     ],
+     "dc-20626"
+    ],
+    [
+     "12/13",
+     "공략 업데이트",
+     [
+      "모험가 돌파는 2돌까지 체감이 커요",
+      "「심기일체」 표시 조건 · 메인 딜러는 오의 충전보다 딜",
+      "모험가 팁 글을 주제별로 다시 묶었어요"
+     ],
+     "tips-adv"
+    ],
+    [
+     "12/13",
+     "공략 업데이트",
+     [
+      "화로(패스)는 한 주 최대 18레벨",
+      "12/25까지 남은 주 × 18레벨로 계산하고 사세요",
+      "과금 정리 글을 주제별로 다시 묶었어요"
+     ],
+     "money-pack-1118"
+    ],
+    [
+     "12/13",
+     "공략 업데이트",
+     [
+      "지배자 무기 각성, 지금은 더 돌리지 마세요",
+      "12/25 시즌이 끝나면 각성 효과가 사라져요"
+     ],
+     "tips-ruler"
+    ],
     [
      "12/12",
      "이벤트",
@@ -37604,63 +37643,75 @@
    "id": "tips-adv",
    "cat": "모험가",
    "title": "모험가 장비·각인 팁 20가지",
-   "date": "12-08",
+   "date": "12-13",
    "lines": [
-    "■ 12/08 (페페 체공 루프 · 동료는 락온 부위를 쳐요)",
+    "■ 최근 바뀐 점",
+    "(12/13) 돌파 체감 · 「심기일체」 표시 → 아래 「깨달음 · 돌파」",
+    "(12/13) 메인 딜러에 오의 충전을 잘 안 다는 이유 → 아래 「오의 · 전투」",
+    "(12/13) 날짜별로 나뉘어 있던 팁을 주제별로 다시 묶었어요",
+    "■ 처음 키우기 · 각인 재료",
+    "처음엔 주인공 + 주력 딜러 1명에 몰아요 — 재화가 모자라서 여러 명을 같이 못 키워요. 격투장은 파티 두 개가 필요하니 1파티·2파티 메인 딜러를 하나씩 정해 키우고, 서포터(브릭스 등)는 장비부터 맞추며 절반쯤 따라 키우면 돼요. 삽화 강화는 엔드 콘텐츠라 나중에 해도 돼요.",
+    "공명의 결정(각인 강화 소재)은 모험가 인연 Lv10 보상, 매일 연속 조사 사냥에서 운 좋으면 최대 3개 나와요(답변). 융광종 보수 교환 칸은 품절되면 끝이라 인연 선물을 꾸준히 해 두세요.",
+    "인연 선물은 튜토리얼 보상 말고 인연 스토리(짝수 레벨) 보상에 뜨는 선물을 보고 주세요 — 류노스케처럼 튜토리얼 보상과 좋아하는 게 다른 모험가가 있어요(음식 · 고기). 인연 레벨이 4쯤 되면 좋아하는 선물에 따봉 표시가 떠요(12/12 답변 여럿). 사이트 「🎁 인연 선물」 표에도 모험가별 추천 선물이 정리돼 있어요.",
+    "무속성 명석은 버리지 말아요 — 각인 오른쪽 코어 스탯 각인은 주인공이 아니어도 무속성 명석을 먹어요. 미도리는 마지막 각인에 무속성 명석이 들어가요. 주인공 각인을 다 찍었으면 남는 명석을 다른 모험가에게 써요(답변 여러 건). 속성 코어 모험가는 그 속성 명석을 먹고(프레야 = 불), 회심 · 오의 충전 효율 코어는 무속성 명석을 먹는다는 제보예요(11/29).",
+    "@img:bn_26845_0",
+    "각인 명석은 핵심 능력치 종류 따라 달라요 — 주인공 말고는 각인에 대부분 그 모험가의 속성 명석이 들어가요. 마지막 핵심 능력치가 회심이면 무색 명석(미도리 · 케레스), 속성 대미지면 속성 명석(프레야 = 불속성 대미지 UP Ⅴ)이에요(답변 여러 개). 무색 명석만 쌓아 두지 말고 속성 명석이 모자라면 교환을 챙기세요.",
+    "마지막 각인은 처음 한 번만 명석 — 미도리 마지막 각인은 원생의 명석 9,400개가 들어가요. 4번 올리는데 명석은 첫 단계만 쓰고 나머지 3단계는 제니만 들어요(주인공 80레벨 회심 각인과 같은 방식).",
+    "각인은 사냥력에 크게 잡혀요 — 특히 메인 조작 기준 맨 왼쪽 줄 각인이 사냥력을 많이 올린대요(답변 여러 개).",
+    "■ 장비 · 무기 고르기",
+    "코어 패시브부터 읽고 스탯을 정해요 — 모험가 정보의 코어 패시브 설명에 그 캐릭터가 원하는 스탯이 다 나와요. 미도리는 회심·속성 회심 대미지, 페페는 물속성 공격, 케레스는 회심 계열이지만 오의 디버프가 걸려 있을 때만 대미지가 올라요.",
+    "성장 가이드의 \"다음 장비 추천\"대로 맞추면 편해요 — 성장 가이드 → 장비 탭의 \"다음 장비 추천\"대로 끼우고, 방어구를 강화하면 희귀도에 맞는 장비까지 올라와요. 무기는 자기 속성 무기만 강화하세요. 삽화도 \"메인 조작 외\" 추천으로 자동 장착하면 돼요.",
+    "속성 캐릭터는 반드시 자기 속성 장비 — 특화 강화·코어 패시브 때문에 주 속성 외 장비를 끼면 사냥력이 조금밖에 안 올라요. 페페(물)에게 불 무기를 주는 식은 손해예요.",
+    "지원·교란 모험가도 장비를 챙기면 버프가 세져요 — 지원·교란형 코어 패시브는 파티 버프라서, 아케니아에게 용속성 장비를 입히면 실드·회심 보너스가 늘어요. 패시브 1단계는 속성 명석 700~1000개 정도로 열려요. 매들린은 오의 충전, 브릭스는 번개 속성 강화로 맞춘 예시가 있어요. 다만 아케니아는 용속성을 올려도 동료에게 가는 회심 버프는 안 늘고 실드만 늘어요(코어 패시브 회심은 본인만 · 11/23 공식 답변).",
+    "SSR 각인이 제일 세게 들어가요 — 같은 설명이라도 실제 적용은 특화 SSR 35% > 주인공 30% > 특화 SR 25% 정도라는 측정이 있어요.",
+    "동료 동반자는 SSR이면 충분해요 — 직접 조작하지 않는 동료의 동반자는 그냥 SSR 동반자를 끼우면 돼요. 전용 동반자가 아니어도 괜찮고, 브릭스에겐 제압 시간 +15% 동반자를 쓴다는 제보가 있어요. 5속성을 다 챙겨 주는 동반자는 없어서, 깡 속성 대미지가 높은(체급 좋은) SSR이면 된대요.",
+    "융광 활성 세팅은 회심 각인 모험가 위주 — 각인 · 코어 패시브에 회심이 있는 주인공 · 미도리는 「융광 활성 + 불굴 + 속성 7」이 좋고, 프레야처럼 속성 공격력 위주인 모험가는 「속성 7 + 주력 무기 스킬」로 맞추자는 의견이 있어요. 일반 몬스터는 「무기 스킬 7 + 융광 활성 + 불굴 + 회심격」이 세다는 답이 많아요.",
+    "편성 · 장비 프리셋 — 파티는 편성창 · 대기창의 편성 프리셋으로, 메인 모험가 장비는 모험가별 장비 프리셋으로 한 번에 바꿔요. 동반자는 프리셋에 안 들어가서 따로 바꿔야 해요(답변). 저장한 장비 세트를 지우려면 세트 옆 점 세 개 → 삭제예요(답변 2개).",
+    "「일괄 강화」 버튼은 무기까지 같이 올려요 — 장비창의 일괄 강화는 방어구뿐 아니라 무기도 강화해요. 무기 12강부터는 긴급 퀘스트 영웅 보상으로 하루 8개씩 모이는 지배자 소재가 들어가니 조심하세요. 분해하면 지배자 소재는 돌려받지만 몬스터 고유 소재는 절반만 돌아와요(12/02 답변).",
+    "삽화 돌려 쓰기 주의 — 새 모험가를 시험하려고 삽화를 옮기면 원래 모험가의 삽화 칸이 비어요. 빈 채로 지배자를 4번 돌고서야 알았다는 사례가 있으니, 시험이 끝나면 장비 세트(프리셋)로 다시 끼워 두세요.",
+    "채집 갈 땐 모험가도 바꿔요 — 모험가마다 서바이벌 고유 스킬이 달라요. 채집할 땐 채집에 맞는 모험가로 바꾸고 채집 세트를 맞춰서 다니세요.",
+    "■ 상태이상 · 서포터",
+    "상태이상 무기는 타수가 많은 모험가가 잘 걸어요 — 브릭스 · 스티리아가 제일 잘 건다는 답이 여럿이에요. 류노스케도 잘 거는 편이래요.",
+    "프레야 · 류노스케에게 수면 무기를 줬는데 한 번도 못 봤다면, 그 모험가는 속성 무기를 들리고 상태이상은 브릭스 · 스티리아에게 맡기세요(답변 여럿).",
+    "상태이상 무기는 서포터에게만 — 같은 랜스로 비교했더니 속성 공격력 109가 상태창에선 378로 3배 넘게 뻥튀기됐어요. 딜러가 상태이상(깡공) 무기를 끼면 크게 약해지니 서포터 전용으로 쓰세요.",
+    "서포터 상태이상 무기는 효과가 들쭉날쭉해요 — 주인공 외 모험가는 상태이상 무기로도 특화가 켜진다는 글이 있지만, 아케니아에게 마비·수면 랜스를 줘도 상태이상을 거의 못 건다는 실험 글도 있어요. 브릭스(수면 대검)는 잘 걸었어요. 캐릭터마다 다를 수 있어요(확인 중).",
+    "수면 vs 마비 — 이 게임 마비는 금방 풀리는 편이라, 자는 동안 때리고 수면참 + 깨는 모션까지 때릴 수 있는 수면이 더 여유롭다는 의견이 많아요. 다만 같은 상태이상을 계속 걸면 내성이 붙으니 서포터 1~2명은 수면, 1~2명은 마비로 둘 다 거는 게 제일 좋대요.",
+    "메인이 교란형이면 1돌 아케니아도 서브로 쓸 만하지만, 메인이 돌격형이면 딜 서포터(프레야 · 스티리아 · 브릭스)에 밀려 자리가 없다는 답이에요.",
+    "같은 속성 모험가끼리 맞추는 「공명」 효과는 부위 파괴 효율 쪽이라, 공명 하나 때문에 원하지 않는 모험가를 억지로 넣을 필요는 없다는 의견이 많아요.",
+    "■ 깨달음 · 돌파",
+    "돌파 체감은 2돌까지가 커요 — 대부분 모험가는 돌파해도 기믹은 그대로고 딜만 올라서 그 뒤는 완만해요. 스티리아처럼 1돌부터 운용이 바뀌거나 케레스처럼 증가 폭이 큰 모험가는 체감이 크대요. 명함으로 못 깰 콘텐츠는 거의 없지만, 메인 딜러로 쓸 거면 교환으로 1~2돌은 해 주라는 답이 많아요(12/13 답변 여럿).",
+    "파티 대기실에서 이름 밑에 뜨는 「심기일체」는 칭호가 아니에요 — 그 모험가를 풀돌하고 전용 장비까지 풀돌해 끼웠을 때 뜬다는 답이에요(답변 여럿). 모험가마다 따로 붙고, 다른 동반자로 바꾸면 사라진대요(제보 · 확인 중).",
+    "깨달음(돌파) 포인트는 사냥력 숫자에 안 잡혀요 — 돌파한 모험가는 표시된 사냥력보다 실제로 더 세서, 사냥력만 보고 들어가면 생각보다 쉬운 경우가 많대요(답변 여러 개).",
+    "■ 오의 · 전투",
+    "돌격형 vs 교란형 딜은 몬스터 따라 달라요 — 오의 게이지는 몬스터 체력을 깎는 만큼 차요. 약한 몬스터는 오의가 자주 돌아서 오의 뒤 딜이 강한 교란형(예: 케레스 뼈가시)도 돌격형만큼 나와요. 고룡처럼 단단하거나 제약(모험가 대미지 감소 · 체력 증가)이 붙으면 오의가 늦게 차서, 기본 딜이 꾸준한 돌격형이 더 유리해요.",
+    "메인 딜러에 오의 충전을 잘 안 다는 이유 — 오의 게이지는 몬스터 체력을 깎고 부위를 부술수록 차서, 오의 충전 효율보다 딜 · 부위 파괴를 올리는 게 결국 오의도 빨리 돌려요. 서브 3명이 연계기 · 제압을 릴레이로 넣다 보면 오의는 알아서 돌아 있어요. 오의 충전은 매들린처럼 각인 · 버프가 오의 충전에 비례하는 모험가나, 네르기간테 기록 도전처럼 한 명만 전략적으로 쓸 때 단대요(12/13 답변 여럿).",
+    "오의는 처음 동작에만 무적이에요 — 오의를 쓰는 내내 무적인 게 아니라 시작 부분만 무적이고, 미도리의 대간파(찰나의 간파 필살기)는 무적이 아니라 슈퍼 아머라 대미지는 그대로 들어와요(제보). 미도리 찰나의 간파는 한 템포 빠르게 눌러야 잘 터져요.",
+    "아케니아 회심 버프는 오의만 파티 전체 — 오의로 동료에게 주는 회심률은 오의 기본값 8%이고, 코어 패시브의 추가 회심은 아케니아 본인만 받아요. 공식 고객센터(본사 문의)가 '의도된 설계'라고 답했고, 헷갈리는 표기는 나중에 고칠 수 있대요(11/23). 그래서 동료 입장에선 '회심 8% 버퍼'로 생각하면 돼요.",
+    "동료(서브 모험가)는 내가 락온한 부위를 때려요(답변 2) — 꼬리를 락온하고 미도리 오의를 쓰면 꼬리가 잘린대요. 자르고 싶은 부위에 락온해 두세요.",
+    "■ 페페",
     "페페 메인 루프: 체공(스킬2) → 평타 → 필살(스킬3) → 다시 체공(스킬2) 반복이에요. 락온을 걸어도 옆으로 떨어질 때가 많은데 두 가지로 막아요(작성자 팁).",
     "① 스킬3을 쓰고 스킬2로 다시 다가갈 때 방향키에서 손을 떼요 — 방향키를 누르고 있으면 옆으로 빠져요.",
     "② 몸통에 락온해서 체공한 뒤, 공중에서 락온 목표를 바꿔 딜을 넣어요. 체공이 길어서 할 만해요.",
     "페페는 체공 중 딜이 7할이라 체공 강화부터 맞추는 게 정배래요 — 서서 때리는 딜은 약해요(답변). 물 약점 융광종 상대로 쓸 만하고, 풀돌이 아니면 주인공 물 헤보가 낫다는 의견이에요(작성자).",
-    "동료(서브 모험가)는 내가 락온한 부위를 때려요(답변 2) — 꼬리를 락온하고 미도리 오의를 쓰면 꼬리가 잘린대요. 자르고 싶은 부위에 락온해 두세요.",
     "페페 오의는 가끔 허공으로 날아가요 — 오의로 던지는 공이 포물선을 그려서, 큰 몬스터 상대로도 가끔 빗나간대요(후기 · 답변 여럿). 몬스터가 크게 움직일 때보다 멈춰 있을 때 쓰는 게 안전해요.",
-    "■ 12/06 (상태이상 잘 거는 모험가)",
-    "상태이상 무기는 타수가 많은 모험가가 잘 걸어요 — 브릭스 · 스티리아가 제일 잘 건다는 답이 여럿이에요. 류노스케도 잘 거는 편이래요.",
-    "프레야 · 류노스케에게 수면 무기를 줬는데 한 번도 못 봤다면, 그 모험가는 속성 무기를 들리고 상태이상은 브릭스 · 스티리아에게 맡기세요(답변 여럿).",
-    "메인이 교란형이면 1돌 아케니아도 서브로 쓸 만하지만, 메인이 돌격형이면 딜 서포터(프레야 · 스티리아 · 브릭스)에 밀려 자리가 없다는 답이에요.",
-    "■ 12/06 (공명의 결정 구하기)",
-    "공명의 결정(각인 강화 소재)은 모험가 인연 Lv10 보상, 매일 연속 조사 사냥에서 운 좋으면 최대 3개 나와요(답변). 융광종 보수 교환 칸은 품절되면 끝이라 인연 선물을 꾸준히 해 두세요.",
-    "인연 선물은 튜토리얼 보상 말고 인연 스토리(짝수 레벨) 보상에 뜨는 선물을 보고 주세요 — 류노스케처럼 튜토리얼 보상과 좋아하는 게 다른 모험가가 있어요(음식 · 고기). 인연 레벨이 4쯤 되면 좋아하는 선물에 따봉 표시가 떠요(12/12 답변 여럿). 사이트 「🎁 인연 선물」 표에도 모험가별 추천 선물이 정리돼 있어요.",
-    "처음엔 주인공 + 주력 딜러 1명에 몰아요 — 재화가 모자라서 여러 명을 같이 못 키워요. 격투장은 파티 두 개가 필요하니 1파티·2파티 메인 딜러를 하나씩 정해 키우고, 서포터(브릭스 등)는 장비부터 맞추며 절반쯤 따라 키우면 돼요. 삽화 강화는 엔드 콘텐츠라 나중에 해도 돼요.",
-    "코어 패시브부터 읽고 스탯을 정해요 — 모험가 정보의 코어 패시브 설명에 그 캐릭터가 원하는 스탯이 다 나와요. 미도리는 회심·속성 회심 대미지, 페페는 물속성 공격, 케레스는 회심 계열이지만 오의 디버프가 걸려 있을 때만 대미지가 올라요.",
-    "성장 가이드의 \"다음 장비 추천\"대로 맞추면 편해요 — 성장 가이드 → 장비 탭의 \"다음 장비 추천\"대로 끼우고, 방어구를 강화하면 희귀도에 맞는 장비까지 올라와요. 무기는 자기 속성 무기만 강화하세요. 삽화도 \"메인 조작 외\" 추천으로 자동 장착하면 돼요.",
-    "속성 캐릭터는 반드시 자기 속성 장비 — 특화 강화·코어 패시브 때문에 주 속성 외 장비를 끼면 사냥력이 조금밖에 안 올라요. 페페(물)에게 불 무기를 주는 식은 손해예요.",
-    "상태이상 무기는 서포터에게만 — 같은 랜스로 비교했더니 속성 공격력 109가 상태창에선 378로 3배 넘게 뻥튀기됐어요. 딜러가 상태이상(깡공) 무기를 끼면 크게 약해지니 서포터 전용으로 쓰세요.",
-    "지원·교란 모험가도 장비를 챙기면 버프가 세져요 — 지원·교란형 코어 패시브는 파티 버프라서, 아케니아에게 용속성 장비를 입히면 실드·회심 보너스가 늘어요. 패시브 1단계는 속성 명석 700~1000개 정도로 열려요. 매들린은 오의 충전, 브릭스는 번개 속성 강화로 맞춘 예시가 있어요. 다만 아케니아는 용속성을 올려도 동료에게 가는 회심 버프는 안 늘고 실드만 늘어요(코어 패시브 회심은 본인만 · 11/23 공식 답변).",
-    "서포터 상태이상 무기는 효과가 들쭉날쭉해요 — 주인공 외 모험가는 상태이상 무기로도 특화가 켜진다는 글이 있지만, 아케니아에게 마비·수면 랜스를 줘도 상태이상을 거의 못 건다는 실험 글도 있어요. 브릭스(수면 대검)는 잘 걸었어요. 캐릭터마다 다를 수 있어요(확인 중).",
-    "채집 갈 땐 모험가도 바꿔요 — 모험가마다 서바이벌 고유 스킬이 달라요. 채집할 땐 채집에 맞는 모험가로 바꾸고 채집 세트를 맞춰서 다니세요.",
-    "SSR 각인이 제일 세게 들어가요 — 같은 설명이라도 실제 적용은 특화 SSR 35% > 주인공 30% > 특화 SR 25% 정도라는 측정이 있어요.",
+    "■ 미도리",
     "미도리는 범용 세팅도 불 무기 — 미도리는 각인 효과로 불속성 무기일 때 대미지가 25% 넘게 올라서, 다른 속성 무기보다 불 무기가 제일 세다는 의견이 많아요. 범용 세팅도 불 무기는 그대로 두고 장비만 불속 7 대신 회피 강화 7·발도일섬 등으로 바꿔요. 불속 7 + 발도일섬 6이 딜이 제일 잘 나왔다는 제보도 있어요.",
     "미도리 연기 게이지 미리 채우기 — 필드나 연속 조사에서 몬스터가 쓰러지는 동안 시체에 스킬1 모아베기를 두 번 쓰면 연기 게이지가 가득 차고 스킬3도 2스택이 돼요. 다음 몬스터를 바로 풀 게이지로 시작할 수 있어요.",
-    "마지막 각인은 처음 한 번만 명석 — 미도리 마지막 각인은 원생의 명석 9,400개가 들어가요. 4번 올리는데 명석은 첫 단계만 쓰고 나머지 3단계는 제니만 들어요(주인공 80레벨 회심 각인과 같은 방식).",
     "미도리 「무한의 선율」 저스트 입력 — 리듬게임처럼 원이 나오고, 원이 빨갛게 될 때 누르면 돼요. 판정이 널널하고, 성공하면 「찰나의 간파」·「찰나의 대간파」가 떠요.",
-    "동료 동반자는 SSR이면 충분해요 — 직접 조작하지 않는 동료의 동반자는 그냥 SSR 동반자를 끼우면 돼요. 전용 동반자가 아니어도 괜찮고, 브릭스에겐 제압 시간 +15% 동반자를 쓴다는 제보가 있어요. 5속성을 다 챙겨 주는 동반자는 없어서, 깡 속성 대미지가 높은(체급 좋은) SSR이면 된대요.",
-    "아케니아 회심 버프는 오의만 파티 전체 — 오의로 동료에게 주는 회심률은 오의 기본값 8%이고, 코어 패시브의 추가 회심은 아케니아 본인만 받아요. 공식 고객센터(본사 문의)가 '의도된 설계'라고 답했고, 헷갈리는 표기는 나중에 고칠 수 있대요(11/23). 그래서 동료 입장에선 '회심 8% 버퍼'로 생각하면 돼요.",
     "미도리 회피 7·연기 4 vs 불속 7 — 공략 사이트엔 회피 강화 7 + 연기 4가 최고로 나와요. 발도일섬은 버프 시간이 갱신되지 않아 필살기 3타째에 버프가 꺼지거나 첫 1타에 버프가 안 붙는 문제가 있어서래요. 다만 가만히 맞고 서 있는 몬스터가 많아 회피 발동이 어렵다면, 불속 7 + 연기 4가 더 편하다는 의견도 많아요.",
-    "돌격형 vs 교란형 딜은 몬스터 따라 달라요 — 오의 게이지는 몬스터 체력을 깎는 만큼 차요. 약한 몬스터는 오의가 자주 돌아서 오의 뒤 딜이 강한 교란형(예: 케레스 뼈가시)도 돌격형만큼 나와요. 고룡처럼 단단하거나 제약(모험가 대미지 감소 · 체력 증가)이 붙으면 오의가 늦게 차서, 기본 딜이 꾸준한 돌격형이 더 유리해요.",
-    "오의는 처음 동작에만 무적이에요 — 오의를 쓰는 내내 무적인 게 아니라 시작 부분만 무적이고, 미도리의 대간파(찰나의 간파 필살기)는 무적이 아니라 슈퍼 아머라 대미지는 그대로 들어와요(제보). 미도리 찰나의 간파는 한 템포 빠르게 눌러야 잘 터져요.",
+    "미도리 1돌 깨달음은 「단풍의 선율」부터 — 스킬 대미지가 바로 오르는 단풍의 선율 → 단풍의 잔향 → 무한의 선율(단 · 단 · 무) 순서가 무난하다는 답이 많아요(11/27).",
     "미도리 깨달음은 「단풍 · 단풍 · 무한」 — 3돌까지는 이 순서가 무난하다는 의견이 많아요. 「찰나의 여운」은 모션이 빨라져 편하지만 딜 증가가 없어서 4돌 이후나 회피가 정말 어려울 때 고려해요.",
     "미도리 마지막 깨달음 「섀도우 레기온」은 오의 전용이에요 — 설명은 「오의 발동 시 스킬 대미지 +40% · 부위 파괴 효율 +20%」지만, 오의를 쓴 뒤 버프가 걸리는 게 아니라 오의 그 자체의 대미지 · 부위 파괴만 올라요. 버프 창에도 안 떠요(11/29 · 답변 여러 건). 오의 딜 비중이 작아서 미도리를 메인으로 쓸 땐 「장엄한 불꽃」보다도 우선순위가 낮고, 편하게 하려면 「찰나의 여운」(회피 무적 시간 연장 · 저스트 회피 판정 완화)도 괜찮아요. 미도리를 서브로 넣어 오의만 쓸 때 고르는 옵션이에요.",
     "@img:bn_26911_0",
     "@img:bn_21179_1",
-    "같은 속성 모험가끼리 맞추는 「공명」 효과는 부위 파괴 효율 쪽이라, 공명 하나 때문에 원하지 않는 모험가를 억지로 넣을 필요는 없다는 의견이 많아요.",
-    "수면 vs 마비 — 이 게임 마비는 금방 풀리는 편이라, 자는 동안 때리고 수면참 + 깨는 모션까지 때릴 수 있는 수면이 더 여유롭다는 의견이 많아요. 다만 같은 상태이상을 계속 걸면 내성이 붙으니 서포터 1~2명은 수면, 1~2명은 마비로 둘 다 거는 게 제일 좋대요.",
-    "삽화 돌려 쓰기 주의 — 새 모험가를 시험하려고 삽화를 옮기면 원래 모험가의 삽화 칸이 비어요. 빈 채로 지배자를 4번 돌고서야 알았다는 사례가 있으니, 시험이 끝나면 장비 세트(프리셋)로 다시 끼워 두세요.",
-    "미도리 1돌 깨달음은 「단풍의 선율」부터 — 스킬 대미지가 바로 오르는 단풍의 선율 → 단풍의 잔향 → 무한의 선율(단 · 단 · 무) 순서가 무난하다는 답이 많아요(11/27).",
-    "융광 활성 세팅은 회심 각인 모험가 위주 — 각인 · 코어 패시브에 회심이 있는 주인공 · 미도리는 「융광 활성 + 불굴 + 속성 7」이 좋고, 프레야처럼 속성 공격력 위주인 모험가는 「속성 7 + 주력 무기 스킬」로 맞추자는 의견이 있어요. 일반 몬스터는 「무기 스킬 7 + 융광 활성 + 불굴 + 회심격」이 세다는 답이 많아요.",
-    "무속성 명석은 버리지 말아요 — 각인 오른쪽 코어 스탯 각인은 주인공이 아니어도 무속성 명석을 먹어요. 미도리는 마지막 각인에 무속성 명석이 들어가요. 주인공 각인을 다 찍었으면 남는 명석을 다른 모험가에게 써요(답변 여러 건). 속성 코어 모험가는 그 속성 명석을 먹고(프레야 = 불), 회심 · 오의 충전 효율 코어는 무속성 명석을 먹는다는 제보예요(11/29).",
-    "@img:bn_26845_0",
-    "각인 명석은 핵심 능력치 종류 따라 달라요 — 주인공 말고는 각인에 대부분 그 모험가의 속성 명석이 들어가요. 마지막 핵심 능력치가 회심이면 무색 명석(미도리 · 케레스), 속성 대미지면 속성 명석(프레야 = 불속성 대미지 UP Ⅴ)이에요(답변 여러 개). 무색 명석만 쌓아 두지 말고 속성 명석이 모자라면 교환을 챙기세요.",
-    "엔쇼우 운영(답변 여러 개): 평타 두 방 뒤엔 하이퍼 아머예요. 욕심내지 말고 평타 1타 뒤 패턴을 보고 스킬1(받아치기) · 구르기 · 평타 한 대를 골라요. 「스킬1로 받아치기 → 스킬3」이 기본이고, 폴리오 오의로 막아 준 뒤 스킬3을 넣어도 좋아요. 스킬2는 거의 안 쓰고, 스킬3은 각이 나올 때만.",
-    "편성 · 장비 프리셋 — 파티는 편성창 · 대기창의 편성 프리셋으로, 메인 모험가 장비는 모험가별 장비 프리셋으로 한 번에 바꿔요. 동반자는 프리셋에 안 들어가서 따로 바꿔야 해요(답변). 저장한 장비 세트를 지우려면 세트 옆 점 세 개 → 삭제예요(답변 2개).",
-    "각인은 사냥력에 크게 잡혀요 — 특히 메인 조작 기준 맨 왼쪽 줄 각인이 사냥력을 많이 올린대요(답변 여러 개).",
-    "깨달음(돌파) 포인트는 사냥력 숫자에 안 잡혀요 — 돌파한 모험가는 표시된 사냥력보다 실제로 더 세서, 사냥력만 보고 들어가면 생각보다 쉬운 경우가 많대요(답변 여러 개).",
-    "「일괄 강화」 버튼은 무기까지 같이 올려요 — 장비창의 일괄 강화는 방어구뿐 아니라 무기도 강화해요. 무기 12강부터는 긴급 퀘스트 영웅 보상으로 하루 8개씩 모이는 지배자 소재가 들어가니 조심하세요. 분해하면 지배자 소재는 돌려받지만 몬스터 고유 소재는 절반만 돌아와요(12/02 답변)."
+    "■ 엔쇼우",
+    "엔쇼우 운영(답변 여러 개): 평타 두 방 뒤엔 하이퍼 아머예요. 욕심내지 말고 평타 1타 뒤 패턴을 보고 스킬1(받아치기) · 구르기 · 평타 한 대를 골라요. 「스킬1로 받아치기 → 스킬3」이 기본이고, 폴리오 오의로 막아 준 뒤 스킬3을 넣어도 좋아요. 스킬2는 거의 안 쓰고, 스킬3은 각이 나올 때만."
    ],
    "images": [
     "bt_adv_1",
     "bt_adv_2"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=3501 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19709 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19423 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19852 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19892 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19956 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20044 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19301 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20642 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20652 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20768 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20856 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20985 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21344 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24665 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24657 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24766 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24599 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24715 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26445 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26767 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26845 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27154 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28761 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29585 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32203 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32360 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32369 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32408 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33723 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33748 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35803"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=3501 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19709 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19423 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19852 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19892 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19956 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20044 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19301 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20642 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20652 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20768 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20856 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20985 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21344 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24665 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24657 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24766 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24599 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24715 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26445 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26767 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26845 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27154 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28761 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29585 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32203 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32360 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32369 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32408 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33723 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33748 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35803 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35844 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35824 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35869"
   },
   {
    "id": "tips-hero",
@@ -37701,15 +37752,15 @@
    "id": "tips-ruler",
    "cat": "무기·세팅",
    "title": "지배자 무기 팁 총정리 (비용 · 각성 · 제련 · 분해)",
-   "date": "12-10",
+   "date": "12-13",
    "lines": [
     "■ 최근 바뀐 점",
+    "(12/13) 시즌 끝이 가까워서 각성 옵션 더 돌리기는 비추 → 아래 「제련」",
     "(12/10) 시즌이 바뀌어도 지배자 무기는 분해하지 말고 남겨 두라는 답이 많아요 → 아래 「시즌이 끝나면」",
     "(12/10) 주인공은 지배자 무기 2개가 꼭 필요하진 않다는 답 — 14강 휘광 77개 vs 제작 47개 → 아래 「두 번째 무기 · 누구 주나」",
     "(12/09) 끝까지 만드는 비용: 제니 110만 · 휘광의 결정 77개 · 광채의 원결정 90개 → 아래 「한눈에 보기 · 비용」",
     "(12/08) 각성 옵션은 나중에 바꿀 수 있지만 제니 · 재료가 많이 들어요 → 아래 「각성 옵션 고르기」",
     "(12/07) 고객센터 답변: 시즌이 끝나면 「S0 시즌 한정」 옵션 · 각성 효과만 사라져요 → 아래 「시즌이 끝나면」",
-    "(12/06) 각성 옵션은 회심을 챙긴다는 답이 가장 많아요 → 아래 「각성 옵션 고르기」",
     "■ 한눈에 보기 · 비용 · 재료",
     "비용(지배자 무기 비용표 · 게임 화면과 일치): 생산 R9 → R14 강화 제니 65만 + 각성 5칸 × 9만 = 45만, 합계 110만 제니 · 휘광의 결정 77개 · 광채의 원결정 90개예요.",
     "제련은 1회 8만 제니 + 원결정 8개가 기본이고, 줄을 잠글수록 16만 → 24만 → 48만 → 80만으로 올라요.",
@@ -37744,6 +37795,7 @@
     "지배자 무기 각성은 너무 고민 안 해도 돼요 — 최종 강화·각성이 끝나면 제련으로 각성 옵션이 전부 랜덤으로 다시 굴러가요. 지금은 회심이든 속성이든 올리고, 제련에서 잘 뜬 걸 쓰는 게 정답이라는 의견이 많아요. 각성 제련 옵션 5개를 전부 주황(최고 등급)으로 맞추는 '졸업'까지 무리하지 말라는 의견이 많아요 — 시즌이 끝나면 각성 · 제련으로 얻은 효과는 사라져요(12/07 고객센터 답변).",
     "최종 각성까지는 하고, 제련은 한 번 정도만 돌려 볼 만하다는 의견이에요(답변 1). 시즌이 끝나면 각성 · 제련으로 얻은 효과는 사라져요(12/07 고객센터 답변).",
     "■ 제련 (옵션 다시 굴리기)",
+    "(12/13) 시즌 끝(12/25)이 얼마 안 남아서, 이미 쓸 만한 각성 · 제련 옵션이 붙었으면 회심을 노리고 더 돌리지 말라는 답이 많아요 — 각성 효과는 시즌이 끝나면 사라지고 무기 기본 스탯만 남아서 제니만 날린대요(답변 여럿).",
     "@img:bn_20707_1",
     "제련 결과는 골라서 적용해요 — 제련하면 왼쪽(기존)과 오른쪽(새 결과)이 같이 뜨고 「그만두기 · 기존 효과 선택 · 제련 결과 적용」 중에 골라요. 잘 뜬 줄은 자물쇠로 잠가 두면 다음 제련에서 빠지지만, 잠근 줄이 많을수록 비용이 올라요(1회 기본 8만 제니). 신화(주황) 옵션이 2개 뜨면 일단 가져와서 잠그고, 나머지 줄에서 회심·속성 금테를 노리는 사람이 많아요.",
     "제련은 신화(주황) 옵션이 2줄 뜨면 사실상 완성이에요 — 남은 줄 중 「○ 내성 보너스」처럼 쓸모없는 줄만 다시 돌리면 된대요(12/05 답변).",
@@ -37802,7 +37854,7 @@
     "bt_ruler_1",
     "bt_ruler_2"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=12225 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19882 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19937 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19945 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20128 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20195 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20199 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20359 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20707 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20737 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20751 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21320 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21631 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21579 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21576 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21600 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21573 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24736 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24625 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24741 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25735 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25836 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26536 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26429 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26816 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27826 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28114 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28122 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28735 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29462 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29774 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30187 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30218 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30171 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30166 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30618 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30540 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30533 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30666 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31679 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32163 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32238 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32067 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32048 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31536 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32278 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33364 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33417 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33601 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33607 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34958"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=12225 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19882 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19937 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19945 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20128 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20195 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20199 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20359 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20707 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20737 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20751 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21320 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21631 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21579 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21576 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21600 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21573 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24736 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24625 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24741 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25735 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25836 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26536 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26429 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26816 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27826 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28114 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28122 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28735 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29462 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29774 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30187 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30218 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30171 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30166 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30618 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30540 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30533 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30666 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31679 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32163 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32238 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32067 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32048 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31536 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32278 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33364 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33417 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33601 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33607 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34958 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35816"
   },
   {
    "id": "tips-life",
@@ -38064,19 +38116,25 @@
    "id": "money-pack-1118",
    "cat": "생활·편의",
    "title": "과금 패키지 효율 정리 (특별권 1장당 가격)",
-   "date": "11-30",
+   "date": "12-13",
    "lines": [
-    "■ 11/30 소과금 추천 순서 (팬 계산기 표)",
+    "■ 최근 바뀐 점",
+    "(12/13) 화로는 한 주 최대 18레벨 — 12/25까지 남은 레벨 계산 → 아래 「펑펑 화로 vs 쾅쾅 화로」",
+    "(12/12) 월정액 특전 30일 연장 = 누적 결제 500 다시 채우기 → 아래 「월정액 플랜 특전」",
+    "(12/13) 날짜별로 나뉘어 있던 내용을 주제별로 다시 묶었어요",
+    "■ 소과금 추천 순서",
+    "소과금 추천 순서: ① 월정액 플랜 → ② 쾅쾅(또는 펑펑) 화로 → ③ 초보자 팩·모험가 원정 팩 같은 1회성 팩 → ④ 주간 셀렉트(60)·한정 주간 모집 세일(300) → ⑤ 주간 붓 셀렉트(300)·월간 붓 셀렉트(980)로 제니와 붓 보충.",
+    "제니가 가장 많이 쓰이는 재화라서, 제니가 막힌 사람은 ④보다 ⑤ 붓 셀렉트를 먼저 사도 돼요. 주간 붓은 300코인에 제니 64만+붓 40, 월간 붓은 980코인에 제니 240만+붓 150이에요.",
+    "뽑기 효율만 보면 60코인짜리 주간 팩(뽑기 1회당 60)이 최고예요. 정가는 1회 150코인이에요. 680 이상 주간 팩은 뽑기당 단가가 올라가요.",
+    "'1일차로 돌아가면 할 짓' 답변에도 '월간 붓 사기', '주간패키지 사기'가 나와요.",
     "기본: 첫 결제 보너스를 받고 주간 4종(주간 셀렉트 · 한정 주간 모집 세일 · 주간 성장 지원 · 주간 모집 셀렉트)을 매주 다 사면, 한 달에 특별 모집 약 145회 → 픽업 천장을 칠 수 있는 양이에요.",
     "@img:bn_27290_1",
     "1회당 가격(표 기준): 월정액 플랜 323원 · 주간 셀렉트/한정 주간 모집 세일 1,047원 · 주간 성장 지원 1,695원 · 진홍의 맹세/빙설의 춤 모집(소) 1,710원 · 주간 모집 셀렉트 1,718원 · 모집(대) 1,897원 · 주간 모집 팩 1,908원 · 월간 셀렉트 2,032원.",
     "상점의 「진홍의 맹세-만남의 선물」 · 「빙설의 춤-만남의 선물」은 무료(특별 모집권 1장 · 기간 한정)예요. 안 받았으면 꼭 받아요.",
     "@img:bn_27290_2",
     "더 모으고 싶으면 모험가 원정 팩(SSR 확정 포함이라 표에선 빠졌어요)을 사요. 돌파할 거면 픽업 팩은 소 → 대 순서로 사요.",
-    "연속 선물 팩은 2단계(I~VII)까지가 효율이 좋아요: I~IV 14,500원 → 1회당 1,257원 · V~VII 28,000원 → 1,567원. 그 뒤는 VIII~X 1,746원 · XI~XIII 1,881원 · XIV~XVI 2,098원으로 비싸져요.",
-    "@img:bn_27290_3",
     "당장 SSR 하나를 돌파해서 메인으로 쓰고 싶으면: 주간 팩 다 사기 → 연속 선물 팩 유료 2단계까지가 순서래요. 계산기는 팬이 만든 「MHO-calculator」예요(가격은 게임 화면과 다시 확인하세요).",
-    "■ 11/27 패키지별 1장당 가격 (다시 계산)",
+    "■ 패키지별 1장당 가격 (11/27 계산)",
     "계산법: 가격 ÷ (특별 모집권 + 루타 코인 ÷ 150). 루타 150개 = 특별권 1장이라 같이 셌어요. 상시권·제니는 따로 봐요. 아카하네 코인 1개 = 17.45원(6,480 묶음 141,000원 · 8,080코인).",
     "기준선: 코인으로 특별권을 그냥 사면 1장 150코인 = 약 2,618원. 이보다 비싼 패키지는 안 사는 게 이득이에요.",
     "@img:bx_money_1",
@@ -38089,42 +38147,41 @@
     "월간 모집 셀렉트 6,480 · 월간 모집 세일 3,280 → 130코인(약 2,260~2,290원). 픽업 천장을 꼭 쳐야 할 때만이에요.",
     "현금 모집 팩: 모험가 모집-셀렉션 28,000원(약 2,333원) · 사브리 추천 141,000원(약 2,820원) · 모험가 모집-프리미엄 75,000원(약 3,000원) → 뒤의 둘은 코인 직접 교환보다 비싸요.",
     "제니가 급하면: 월간 붓 셀렉트 980 = 1,000원당 제니 약 14만 + 붓, 주간 붓 셀렉트 300 = 약 12만 + 붓.",
+    "■ 연속 선물 팩 · 기간 한정 팩",
+    "연속 선물 팩은 2단계(I~VII)까지가 효율이 좋아요: I~IV 14,500원 → 1회당 1,257원 · V~VII 28,000원 → 1,567원. 그 뒤는 VIII~X 1,746원 · XI~XIII 1,881원 · XIV~XVI 2,098원으로 비싸져요.",
+    "@img:bn_27290_3",
+    "11/27~ 기간 한정 팩: 타임 세일 팩(~12/4 11:59 · 특별 모집권 10장 · 빛나는 붓 4 · 제니 16,800) · 진홍의 맹세 · 빙설의 춤 · 연속 선물 팩(~12/11 11:59) → 「S0 후반부 업데이트」 글.",
     "■ 직접 계산할 때 자주 하는 실수",
+    "가격 표기 주의: 셀렉트 팩은 원화가 아니라 아카하네 코인(보라색 아이콘, 유료 재화) 가격이에요. 원화 환산은 '980코인 = 정가 22,000원'을 기준으로 해요.",
     "첫 결제 2배(코인당 10.88원)는 묶음마다 처음 한 번만이에요. 그 값으로 매주·매달 패키지를 계산하면 1장당 가격이 40%쯤 싸게 나와요.",
     "현금으로 사는 팩(셀렉션 28,000원 등)을 코인으로 바꿔 계산하면 안 돼요. 28,000원 ÷ 특 12장 = 2,333원이 실제 가격이에요.",
     "루타 코인이 들어 있는 팩(월간 셀렉트 300 · 주간 모집 셀렉트 450 · 주간 성장 지원 300)은 루타도 150개 = 1장으로 세야 해요. 빼면 실제보다 비싸 보여요.",
     "작은 묶음은 코인값이 비싸요: 60코인 1,400원(23.3원) · 980코인 22,000원(22.4원) · 1,280 묶음 28,000원(1,440코인 · 19.4원) · 6,480 묶음 141,000원(8,080코인 · 17.45원).",
-    "■ 이전 정리",
-    "가격 표기 주의: 셀렉트 팩은 원화가 아니라 아카하네 코인(보라색 아이콘, 유료 재화) 가격이에요. 원화 환산은 '980코인 = 정가 22,000원'을 기준으로 해요.",
-    "소과금 추천 순서: ① 월정액 플랜 → ② 쾅쾅(또는 펑펑) 화로 → ③ 초보자 팩·모험가 원정 팩 같은 1회성 팩 → ④ 주간 셀렉트(60)·한정 주간 모집 세일(300) → ⑤ 주간 붓 셀렉트(300)·월간 붓 셀렉트(980)로 제니와 붓 보충.",
-    "제니가 가장 많이 쓰이는 재화라서, 제니가 막힌 사람은 ④보다 ⑤ 붓 셀렉트를 먼저 사도 돼요. 주간 붓은 300코인에 제니 64만+붓 40, 월간 붓은 980코인에 제니 240만+붓 150이에요.",
-    "뽑기 효율만 보면 60코인짜리 주간 팩(뽑기 1회당 60)이 최고예요. 정가는 1회 150코인이에요. 680 이상 주간 팩은 뽑기당 단가가 올라가요.",
-    "'1일차로 돌아가면 할 짓' 답변에도 '월간 붓 사기', '주간패키지 사기'가 나와요.",
-    "채팅창에서 '15만원에 아카하네 3만개' 같은 대리 충전 제안은 사기·정지 위험이라는 의견이 대부분이에요.",
-    "■ 펑펑 화로 vs 쾅쾅 화로 (11/24)",
+    "■ 펑펑 화로 vs 쾅쾅 화로",
+    "(12/13) 화로는 한 주에 경험치 상한이 있어서 최대 18레벨까지만 올라요(답변 2). 일일 · 주간 퀘스트를 다 깨야 매주 18레벨을 채워요. 화로는 시즌이 끝나는 12/25까지라, 「남은 주 × 18레벨」로 60레벨(쾅쾅은 70레벨)까지 갈 수 있는지 계산하고 사세요. 남은 레벨을 루타 코인으로 채울 수 있다는 답도 있어요(제보 1 · 확인 중).",
     "쾅쾅 화로 가격엔 펑펑 화로가 포함돼 있어요. 쾅쾅을 사면 펑펑 보상까지 한 번에 다 받고, 펑펑을 먼저 샀으면 쾅쾅은 그만큼 내려간 가격으로 떠요. 한 번에 사는 게 할인이 있어 조금 더 싸대요.",
     "코지로 풀돌은 2돌(3마리)이에요. 무료(활활 화로 60레벨) 1 + 펑펑 1 + 쾅쾅 1로 맞춰요. 이번 시즌 화로가 끝나면 코지로를 얻을 곳이 없고 교환소에도 없대요(확인 중).",
     "쾅쾅 화로는 60레벨 이후 61~70레벨에서 레벨마다 제니 42만(9~10레벨이면 약 378만~420만)을 준다는 제보가 있어요. 제니가 부족하면 이 부분이 쏠쏠하대요(확인 중).",
     "@img:bn_21604_1",
     "쾅쾅 화로에선 SSR 동반자 나일 · 타이쇼 · 네가르 중 1개를 골라 받아요. 아케니아를 쓰면 나일, 엔쇼우면 타이쇼, 케레스면 네가르를 추천해요. 셋 다 안 쓰면 주인공용으로 네가르나 타이쇼를 고르면 돼요.",
-    "■ 과금 플랜 예시 (11/26 · 팬 계산기 기준)",
-    "월 2.2만 원쯤: 월정액 + 패스 → 특별 모집 약 31회/월.",
-    "월 20만 원쯤: 월정액 + 패스 + 주간 가성비 팩 4종 → 약 136회/월.",
-    "월 43만 원쯤: 위에 주간 모집(특별 모집권 30장짜리) 4번 → 약 256회/월. 픽업 풀돌은 평균 특별 모집 600회쯤(약 160만 원)이라는 계산이에요.",
-    "모험가 원정 팩(12개)은 필수라는 의견이 많아요. 월정액으로 받는 아카하네 코인 300개도 「월정액 플랜 한정 특전」 누적에 들어가요.",
-    "11/27~ 기간 한정 팩: 타임 세일 팩(~12/4 11:59 · 특별 모집권 10장 · 빛나는 붓 4 · 제니 16,800) · 진홍의 맹세 · 빙설의 춤 · 연속 선물 팩(~12/11 11:59) → 「S0 후반부 업데이트」 글.",
-    "■ 11/28 추가: 화로도 월정액 특전 누적에 들어가요",
+    "■ 월정액 플랜 특전",
     "@img:bn_25467_0",
     "「월정액 플랜 특전」은 아카하네 코인 누적 500 결제로 30일간 열려요 — 채팅 글자 · 말풍선 골드, 루타 코인 없이 모험단 호화 지급품 선택.",
     "펑펑 · 쾅쾅 화로처럼 원화로 사는 상품도 누적에 들어간다는 답이 여러 개예요. 화로 화면에 특전 안내가 뜬 뒤 사면 된대요.",
     "월정액 플랜 결제와 「월정액 플랜 특전」은 따로예요 — 월정액만 샀다고 특전이 열리진 않고 아카하네 코인 누적 500을 채워야 해요. 반대로 월정액 없이 코인 500을 채우면 특전 기간만 늘어나요(12/05 후기 2건).",
     "(12/12 게임 화면 · 답변 여럿) 특전 안내문: 「플랜의 남은 유효 기간이 7일 이하가 되면 결제 진행도를 새로 500 누적하여 유효 기간을 30일 더 연장할 수 있습니다」. 500코인으로 월정액을 사라는 뜻이 아니라, 누적 결제 500을 다시 채우면 특전(루타 코인 없이 호화 지급품 선택 등)이 30일 늘어난다는 말이에요. 월정액 플랜 자체는 7,100원(아카하네 코인 300)이라, 월정액만 사면 200을 더 채워야 특전도 같이 이어져요.",
     "@img:bn_35786_0",
-    "■ 11/30 추가: 팬 과금 플래너 업데이트",
-    "팬이 만든 과금 플래너(grasscat1204.github.io/MHO-calculator)에 아카하네 코인 탭 · 패키지 직접 입력 · 예산을 넣으면 그달 효율 순으로 추천하는 월 플랜 탭이 생겼어요. 월정액 플랜의 아카하네 코인 300 즉시 지급도 계산에 들어가요."
+    "■ 과금 플랜 예시 (팬 계산기 기준)",
+    "월 2.2만 원쯤: 월정액 + 패스 → 특별 모집 약 31회/월.",
+    "월 20만 원쯤: 월정액 + 패스 + 주간 가성비 팩 4종 → 약 136회/월.",
+    "월 43만 원쯤: 위에 주간 모집(특별 모집권 30장짜리) 4번 → 약 256회/월. 픽업 풀돌은 평균 특별 모집 600회쯤(약 160만 원)이라는 계산이에요.",
+    "모험가 원정 팩(12개)은 필수라는 의견이 많아요. 월정액으로 받는 아카하네 코인 300개도 「월정액 플랜 한정 특전」 누적에 들어가요.",
+    "팬이 만든 과금 플래너(grasscat1204.github.io/MHO-calculator)에 아카하네 코인 탭 · 패키지 직접 입력 · 예산을 넣으면 그달 효율 순으로 추천하는 월 플랜 탭이 생겼어요. 월정액 플랜의 아카하네 코인 300 즉시 지급도 계산에 들어가요.",
+    "■ 주의",
+    "채팅창에서 '15만원에 아카하네 3만개' 같은 대리 충전 제안은 사기·정지 위험이라는 의견이 대부분이에요."
    ],
    "images": [],
-   "src": "https://gamewith.ai/monster-hunter-outlanders/ko/articles/best-purchases https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21323 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21604 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22811 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22699 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21498 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22228 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25467 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27290 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27552 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31723 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31725 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35786"
+   "src": "https://gamewith.ai/monster-hunter-outlanders/ko/articles/best-purchases https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21323 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21604 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22811 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22699 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21498 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=22228 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25467 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27290 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27552 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31723 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31725 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35786 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35884"
   },
   {
    "id": "hero-awaken-box",
@@ -41165,15 +41222,15 @@
     "모험가"
    ],
    "title": "루카 운영법 (병 모으기 · 스태미나 · 차징 유지)",
-   "date": "12-12",
+   "date": "12-13",
    "lines": [
     "■ 최근 바뀐 점",
+    "(12/13) 질풍의 우레 vs 강주약 스태미나 측정 · 평타→스킬1 → 아래 「스태미나 관리」",
     "(12/12) 2돌 두 번째 깨달음 — 경뢰의 집념 vs 전광 부스트 → 아래 「깨달음 · 돌파」",
     "(12/12) 1~3돌 돌파가 바꾸는 것 · 1돌 질풍의 우레는 반대 많음 · 명함/1돌은 약하고 2돌부터 → 아래 「깨달음 · 돌파」 · 「파티 · 키울까」",
     "(12/11) 4돌 유저의 깨달음 · 장비 · 삽화 · 필드 오의 사이클 → 아래 「깨달음 · 돌파」 · 「추천 장비」 · 「오의」",
     "(12/10) 얼음 활 루카로 마스터 격투장 S 영상 → 아래 「영상 · 자료」",
     "(12/07) 깨달음 1~3번째는 사실상 고정 · 4 · 5번째 고르기 → 아래 「깨달음 · 돌파」",
-    "(12/05) 일반 몬스터 세팅 확인 → 아래 「추천 장비」 · 쉬운 사이클 제보 → 아래 「딜 사이클」",
     "■ 한눈에 보기",
     "(12/11) 4돌이면 넬기 랭킹 같은 특수한 경우 말고는 딜이 잘 나온다는 답이 여럿이에요. 번개 약점 · 비룡종을 갈아버릴 때 특히 좋고, 단점은 손가락이 아프대요.",
     "루카의 1스킬은 바로 앞에 쓴 스킬을 스태미나 소모 없이 한 번 더 써 주는 스킬이에요.",
@@ -41233,6 +41290,13 @@
     "병은 1-1로 모아요. 1스킬 뒤에 1스킬을 쓰면 자기 자신을 복사해서 병이 빨리 차요.",
     "1스킬을 광클하면 복사가 안 돼요. 앞 스킬을 쓰고 천천히 1스킬을 눌러 주세요.",
     "■ 스태미나 관리",
+    "(12/13 측정) 스킬1 한 번으로 전류병 3.8칸을 채울 때(7초) 남는 스태미나: 질풍의 우레만 = 0 · 강주약만 = 0 · 둘 다 = 25%. 강주약이 질풍의 우레와 거의 같은 만큼 스태미나 소모를 줄여 주고, 둘을 같이 쓰면 겹치지만 2배까진 아니래요(제보 · 훈련장 측정).",
+    "@img:bn_35889_0",
+    "작성자 깨달음 편성(게임 화면): 질풍의 우레 · 달리는 뇌전 · 전광 부스트 + 대미지 경감이에요.",
+    "질풍의 우레 + 강주약일 때 되는 움직임: 평타 → 스킬1. 평타 모션에서 오른손을 뒤로 펼칠 때 스킬1을 누르면 11초 동안 병 4칸을 채우고도 스태미나가 95% 남아요 — 평타→스킬1은 스태미나를 쓰지 않고 오히려 살짝 차요. 스킬1 첫 동작의 두 걸음 내딛기가 없어서 위치도 안 흐트러져요(제보).",
+    "작성자는 루카를 쓰는 콘텐츠가 6분짜리 지구력 싸움이라, 오의 깨달음 대신 질풍의 우레를 늘 단대요 — 손이 지쳐도 실수가 줄어서예요. 딜만 보면 강주약으로 버티고 질풍의 우레를 미루는 의견도 많으니(→ 위 「깨달음 · 돌파」) 손에 맞게 골라요.",
+    "@img:bn_35889_1",
+    "측정한 훈련장 화면이에요(이번 합계 31,181 · 60히트).",
     "2스킬을 쓰면 스태미나가 차고, 2스킬 저스트로 병도 채울 수 있어요.",
     "1스킬 저스트 뒤 일반 공격 한 번 → 2스킬을 쓰면 스태미나가 빨리 차요.",
     "1스킬의 스텝 차지 모션 뒤 한 발을 쏜 다음 일반 공격을 한 번 더 누르면, 스태미나 소모 없이 차징을 유지한 채 한 발 더 쏴요. 이걸로도 조금씩 관리할 수 있어요.",
@@ -41291,7 +41355,7 @@
     "원문에 시련 8층 융광종 리오레우스 플레이 영상이 있어요 — 정면에서 3-1 반복, 2스킬로 자리 잡는 장면을 보세요."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20626 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=17115 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20343 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20401 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21269 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25302 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25709 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26541 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26766 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26828 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26981 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28382 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28421 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28562 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28913 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29289 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29261 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30250 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30252 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30088 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30278 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30456 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30645 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30704 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30660 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32977 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32949 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32941 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32953 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34776 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35173 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35493 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35482 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35478 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35508 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35591",
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20626 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=17115 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20343 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20401 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21269 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25302 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25709 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26541 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26766 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26828 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26981 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28382 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28421 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28562 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28913 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29289 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29261 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30250 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30252 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30088 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30278 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30456 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30645 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30704 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30660 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32977 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32949 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32941 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32953 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34776 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35173 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35493 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35482 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35478 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35508 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35591 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35889",
    "yt": "sUTzoP6qDo4"
   },
   {
@@ -51238,15 +51302,15 @@
   "src": "gamewith 한국어판 방어구·스킬 목록 · 융광종 라도발킨·레이기에나 방어구는 mhohub(클라이언트 데이터) 11/23 · 융광종 리오하트(Ⅳ)·디아네로 머리·팔·허리는 mhohub + 인게임 스크린숏 11/24"
  },
  "gwar": {
-  "date": "2026-12-12",
-  "asof": "12/12(토)",
-  "src": "게임 화면 「도전 상세」 (12/05 길드원 제보)",
+  "date": "2026-12-19",
+  "asof": "12/19(토)",
+  "src": "게임 화면 「도전 상세」 (12/12 길드원 제보)",
   "rounds": [
    {
     "n": 1,
-    "mon": "오도가론",
+    "mon": "리오레이아",
     "star": 16,
-    "weak": "얼음",
+    "weak": "용",
     "env": [
      [
       "폭염",
@@ -51261,23 +51325,7 @@
    },
    {
     "n": 2,
-    "mon": "레이기에나",
-    "star": 16,
-    "weak": "번개",
-    "env": [
-     [
-      "비",
-      "몬스터의 얼음속성 공격 대미지 +30%"
-     ]
-    ],
-    "w": [
-     "활"
-    ],
-    "wt": "멤버 중 활을 쓰는 모험가가 있으면 멤버 전원 주는 대미지 +40%"
-   },
-   {
-    "n": 3,
-    "mon": "융광종 라도발킨",
+    "mon": "리오레우스",
     "star": 16,
     "weak": "용",
     "env": [
@@ -51292,20 +51340,37 @@
     "wt": "【모험가】 랜스로 가드 카운터를 맞히면 멤버 전원 주는 대미지 +55% (10초)"
    },
    {
-    "n": 4,
-    "mon": "융광종 레이기에나",
+    "n": 3,
+    "mon": "융광종 리오레이아",
     "star": 16,
-    "weak": "불",
+    "weak": "번개",
     "env": [
      [
-      "폭염",
-      "몬스터가 받는 불속성 대미지 +20%, 그 외 속성은 -20%"
+      "뇌우",
+      "몬스터가 받는 번개속성 대미지 +20%, 그 외 속성은 -20%"
      ]
     ],
     "w": [
-     "대검"
+     "활"
     ],
-    "wt": "멤버 중 대검을 쓰는 모험가가 있으면 멤버 전원 주는 대미지 +40%"
+    "wt": "멤버 중 활을 쓰는 모험가가 있으면 멤버 전원 주는 대미지 +40%"
+   },
+   {
+    "n": 4,
+    "mon": "융광종 리오레우스",
+    "star": 16,
+    "weak": "번개",
+    "env": [
+     [
+      "폭염",
+      "융광종화한 뒤 몬스터 공격 대미지 +20%"
+     ]
+    ],
+    "w": [
+     "쌍검",
+     "활"
+    ],
+    "wt": "파티에 쌍검 또는 활을 쓰는 모험가가 있으면 멤버 전원 주는 대미지 +30%"
    }
   ],
   "limit": [
@@ -51318,16 +51383,18 @@
    [
     "실버",
     "클리어 포인트 ×2",
-    "15,283"
+    "15,766"
    ],
    [
     "골드",
     "클리어 포인트 ×3",
-    "16,447"
+    "17,793"
    ]
   ],
   "used": [
-   "gmxacsh4rx7u9s"
+   "gmxacsh4rx7u9s",
+   "gmxkd4ovk3jq4y",
+   "gmxkm4qliz3scd"
   ]
  }
 }
