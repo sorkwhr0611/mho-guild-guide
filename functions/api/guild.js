@@ -296,6 +296,28 @@ export async function onRequest({ request: req, env }) {
     await store.setJSON("tplan:" + d, pl);
     return json({ ok: true, ...(await teamView()), me: m.id });
   }
+  // 라운드별 지배자 무기 들고 가기 체크: 본인은 닉네임으로, 다른 파티원은 길마 · 파장(비밀번호) · 자유 파티면 누구나
+  if (act === "team.rul") {
+    const d = clip(b.date, 10);
+    if (!teamWeeks().includes(d)) return err("date");
+    const n = String(parseInt(b.n, 10) || 0);
+    if (!(+n >= 1 && +n <= 8)) return err("round");
+    const mid = clip(b.mid, 40);
+    const me = inRoster(b.nickname);
+    if (!(me && me.id === mid)) {
+      const team = await getTeam();
+      const pt = (team.parties || []).find((x) => x.id === clip(b.pid, 20));
+      if (!pt || !pt.members.includes(mid)) return err("not_found", 404);
+      if (!canLead(team, pt, b.pin, isAdmin)) return err("pin", 403);
+    }
+    const pl = await getPlan(d);
+    pl.rul = pl.rul || {};
+    const R = (pl.rul[mid] = pl.rul[mid] || {});
+    if (b.on === false) delete R[n]; else R[n] = 1;
+    if (!Object.keys(R).length) delete pl.rul[mid];
+    await store.setJSON("tplan:" + d, pl);
+    return json({ ok: true, ...(await teamView()) });
+  }
   // 파티 댓글: 단원명부 닉네임으로 누구나 쓰고, 지우기는 길마 · 그 파티 파장(비밀번호)
   if (act === "team.cm" || act === "team.cmdel") {
     const d = clip(b.date, 10);
