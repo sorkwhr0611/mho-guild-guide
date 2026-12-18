@@ -27727,6 +27727,24 @@
    "items": [
     [
      "12/18",
+     "이벤트",
+     [
+      "S0 감사 우편 · 시즌 코인 2,000개",
+      "12/25 전에 S0 상점에서 다 쓰세요(제니로 40만) · 12/23 스토어 업데이트 · 제니 · 붓 반환 범위는 확인 중이에요."
+     ],
+     "s1-first-half"
+    ],
+    [
+     "12/18",
+     "공략 업데이트",
+     [
+      "랜스는 파워 가드를 미리 깔아요",
+      "카운터 판정이 느려서 경고 표시를 보고 조금 일찍 파워 가드 · 돌진은 몸통을 보고 쓰기(답변 여럿)."
+     ],
+     "dc-18692"
+    ],
+    [
+     "12/18",
      "출시 예정",
      [
       "S1 전반 공식 안내 (12/25~1/22)",
@@ -40741,13 +40759,12 @@
    "date": "12-17",
    "lines": [
     "■ 최근 바뀐 점",
+    "(12/18) 서브 모험가도 장비를 챙기면 체감돼요 · 서포터 아케니아는 1돌 → 아래 「상태이상 · 서포터」",
     "(12/18) 모험가 · 동반자 풀육성에 드는 재료 총량(해외 자료) → 아래 「처음 키우기 · 각인 재료」",
     "(12/17) 서브 모험가 무기는 11강까지(12강부터 휘광) → 아래 「장비 · 무기 고르기」",
     "(12/16) 속성 모험가에게 다른 속성 무기를 주면 각인 잠김 · 특화 꺼짐 · 무기 14강은 주인공 먼저 → 아래 「장비 · 무기 고르기」",
     "(12/14) 모험가는 상태이상 무기를 들려도 공명 · 특화 · 각인이 정상 → 아래 「상태이상 · 서포터」",
     "(12/14) 오의는 경직 게이지 · 부위 파괴 · 지원형 연계기로 크게 차요 → 아래 「오의 · 전투」",
-    "(12/13) 원생의 명석이 남으면 속성 명석으로 교환 → 아래 「처음 키우기 · 각인 재료」",
-    "(12/13) 돌파 체감 · 「심기일체」 표시 → 아래 「깨달음 · 돌파」",
     "■ 처음 키우기 · 각인 재료",
     "(12/18 정보 글 · 해외 자료 gacha.gg) 풀육성 재료 총량이에요 — 각인이 제일 비싸요. 「80까지는 얼마 안 들고 각인이 빡세다」는 반응이에요.",
     "기념품 Lv1 → 80: 제니 3,517,000 · 초록색 이슬 149 · 파란 이슬* 280 · 보라 이슬* 100 · 투명한 호박 9 · 파란 호박* 15 · 보라 호박* 18. 마지막 돌파엔 생태 랭크 8이 필요해요(* = 색으로 부른 이름 · 정식 이름 확인 중).",
@@ -40788,6 +40805,8 @@
     "(12/14 답변 여럿) 주인공 외 모험가(SR · SSR)는 마비 · 수면 무기를 들려도 공명 · 속성 특화 · 각인 · 속성 대미지 스탯이 다 정상으로 켜지고, 그 무기의 속성 대미지만 안 들어가요(게임 안 설명에도 적혀 있대요). 다만 상태이상이 얼마나 잘 걸리는지는 모험가마다 달라요 — 아케니아에게 마비 · 수면 랜스를 줘도 거의 못 건다는 실험 글이 있고, 브릭스(수면 대검)는 잘 걸었어요(확인 중).",
     "수면 vs 마비 — 이 게임 마비는 금방 풀리는 편이라, 자는 동안 때리고 수면참 + 깨는 모션까지 때릴 수 있는 수면이 더 여유롭다는 의견이 많아요. 다만 같은 상태이상을 계속 걸면 내성이 붙으니 서포터 1~2명은 수면, 1~2명은 마비로 둘 다 거는 게 제일 좋대요.",
     "메인이 교란형이면 1돌 아케니아도 서브로 쓸 만하지만, 메인이 돌격형이면 딜 서포터(프레야 · 스티리아 · 브릭스)에 밀려 자리가 없다는 답이에요.",
+    "(12/18 답변 2) 편성하는 서브 모험가 장비도 챙기면 딜 체감이 있어요 — 서포터는 상태이상 무기 + 방어구 정도, 미도리 같은 돌격형 딜러는 무기까지 제대로 맞춰 주래요.",
+    "(12/18 답변 2) 아케니아를 서포터로 쓸 거면 1돌이 효율 좋은 구간이래요(명함도 쓸 만해요).",
     "같은 속성 모험가끼리 맞추는 「공명」 효과는 부위 파괴 효율 쪽이라, 공명 하나 때문에 원하지 않는 모험가를 억지로 넣을 필요는 없다는 의견이 많아요.",
     "■ 깨달음 · 돌파",
     "돌파 체감은 2돌까지가 커요 — 대부분 모험가는 돌파해도 기믹은 그대로고 딜만 올라서 그 뒤는 완만해요. 스티리아처럼 1돌부터 운용이 바뀌거나 케레스처럼 증가 폭이 큰 모험가는 체감이 크대요. 명함으로 못 깰 콘텐츠는 거의 없지만, 메인 딜러로 쓸 거면 교환으로 1~2돌은 해 주라는 답이 많아요(12/13 답변 여럿).",
@@ -40822,7 +40841,7 @@
     "bt_adv_1",
     "bt_adv_2"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=3501 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19709 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19423 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19852 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19892 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19956 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20044 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19301 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20642 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20652 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20768 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20856 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20985 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21344 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24665 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24657 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24766 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24599 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24715 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26445 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26767 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26845 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27154 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28761 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29585 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32203 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32360 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32369 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32408 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33723 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33748 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35803 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35844 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35824 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35869 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36492 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37922"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=3501 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19709 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19423 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19852 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19892 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19956 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20044 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19301 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20642 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20652 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20768 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20856 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20985 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21344 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24665 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24657 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24766 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24599 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24715 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26445 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26767 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26845 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27154 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28761 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29585 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32203 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32360 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32369 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32408 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33723 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33748 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35803 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35844 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35824 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35869 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36492 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37922 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38073 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38086"
   },
   {
    "id": "tips-hero",
@@ -40850,7 +40869,9 @@
     "회심 마이너스 무기 — 회심률이 낮은 대신 공격력(깡딜)이 높아요. 주인공은 각인이 회심에 비례하는 회심 특화라 보통 회심 무기를 쓰고, 마이너스 무기는 깡딜용으로 써요. 어느 쪽이 센지는 세팅마다 달라 직접 잡아 보고 고르래요(11/28).",
     "주인공 태도 삽화 — 회심을 받는 주인공은 「43311」(코어 크샬다오라 + 무예 2 + 공명 2)로 맞추면 지배자 무기까지 끼고 회심 91%가 나왔다는 답이에요(12/01 제보). 1코스트는 스탯 · 세트만 보면 되니 4코스트 몬스터부터 골라요. 4세트 효과는 오의 발동 조건이라 회심 쪽이 낫다는 의견도 있어요.",
     "방어구는 언제 제대로 맞추나 — 무기 랭크 초반엔 속성 7만 맞추고, 10랭쯤 스킬이 다 열리면 속성 7 + 무기 스킬 4, 12랭이 되면 속성 7 + 불굴의 의지 3으로 가는 순서를 추천하는 답이 있어요. 융광종 리오하트(앵화) 장비가 열리면 그때 앵화 2세트로 한 번에 갈아타요. 잡을 몬스터가 융광종이 아니면 범용 세트가 더 센 경우가 많대요(12/02 답변).",
-    "주인공 오의 각인은 뒤로 미뤄도 돼요 — 각인 70레벨 오의 칸(화면 예: 「폭렬 사격-VI」 오의 대미지 +137.5% · 오의 쿨타임 36초로 단축 · 30만 제니 + 재료)은 메인 조작으론 오의를 잘 안 써서 아깝다는 답이 많아요. 섬광이 필요하면 브릭스를 데려가고, 교란형으로 속성 공명을 자주 쓰거나 멀티를 많이 하면 찍는 쪽이에요(12/18 답변 여럿 · 게임 화면)."
+    "주인공 오의 각인은 뒤로 미뤄도 돼요 — 각인 70레벨 오의 칸(화면 예: 「폭렬 사격-VI」 오의 대미지 +137.5% · 오의 쿨타임 36초로 단축 · 30만 제니 + 재료)은 메인 조작으론 오의를 잘 안 써서 아깝다는 답이 많아요. 섬광이 필요하면 브릭스를 데려가고, 교란형으로 속성 공명을 자주 쓰거나 멀티를 많이 하면 찍는 쪽이에요(12/18 답변 여럿 · 게임 화면).",
+    "주인공 속성은 다 안 맞춰도 돼요 — 메인 모험가가 없는 속성만 주인공으로 채워도 되지만(예: 불 프레야 · 번개 루카 · 얼음 로드 · 물/용 주인공), 모험단 격투장은 두 파티를 꾸려야 해서 결국 주인공이 여러 속성을 들 일이 생긴다는 답이 많아요(12/18). S1 새 SSR은 유미아(용 · 12/25) · 비트라나(얼음 · 1/22)라 물속성 새 모험가는 2월까지 없어요(공식 일정 기준).",
+    "(12/18) S1에 주인공 특성 「상태 이상 속성 특화」가 생겨요(공식). 지금 서포터는 속성 회심 · 속성 대미지 버프가 중심이라, 메인 딜보다는 서브 · 상태이상 서포터로 쓸 맛이 날 거라는 의견이에요(확인 중). 주인공 장비 세트(15칸)가 모자라면 S1에 등록 수가 늘어나요(공식)."
    ],
    "images": [
     "bt_hero_1",
@@ -40859,7 +40880,7 @@
     "bn_20343_1",
     "bn_37885_0"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=3122 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19688 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19678 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19951 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19918 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20288 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20295 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20437 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20445 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21324 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21691 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25607 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28084 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29525 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29586 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35790"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=3122 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19688 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19678 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19951 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19918 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20288 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20295 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20437 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20445 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21324 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21691 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25607 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28084 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29525 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29586 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35790 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38052 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37967"
   },
   {
    "id": "tips-ruler",
@@ -43036,12 +43057,12 @@
    "wt": "해머",
    "lines": [
     "■ 최근 바뀐 점",
+    "(12/18) 랜스 카운터는 판정이 느려요 — 파워 가드를 미리 깔아 두세요 → 아래 「융광종 토비카가치」",
     "(12/18) 토비카가치 진짜 토벌 시작 — 프레야(불 대검) 명함으로도 10+3단계 클리어 후기 → 아래 「융광종 토비카가치」",
     "(12/18) 랜스 처음이면 깨달음 위력 축적* · 찌르기의 미학* + 평타 · 파워 가드 · 돌진 피니시만 → 아래 「융광종 토비카가치」",
     "(12/16) 토비카가치 진짜 토벌은 12/18(금) 05:00부터 · 지금은 체험 기간 · 체험 9단계 이하에선 대미지가 실시간으로 떠요 → 아래 「융광종 토비카가치」 · 「기본 규칙 · 티켓 · 보상」",
     "(12/15) 랜스는 파워 가드 → 3차지 깨달음 · 푸케푸케는 탄이 잘 안 들어가요 → 아래 「융광종 토비카가치」 · 「융광종 푸케푸케」",
     "(12/14) 이번 주는 융광종 토비카가치 · 주인공 랜스 보너스 · 물 랜스 14강 클리어 후기 → 아래 「융광종 토비카가치 (12/14~ 이번 주)」",
-    "(12/13) 딜각이 안 나오면 동료 오의 · 섬광으로 만들기 → 아래 「기본 규칙 · 티켓 · 보상」",
     "■ 기본 규칙 · 티켓 · 보상",
     "메인 조작 모험가 보너스(50%)를 못 받아도 융광종 토벌은 거르지 마세요 — 13단계 한 판으로 공명의 결정 3개는 챙기라는 답이 여럿이에요. 공명의 결정은 가장 얻기 어려운 재화래요.",
     "보너스 없이 원하는 무기로 해도 한정 수량 보상은 제니 조금 빼고 거의 다 받는대요(답변).",
@@ -43071,6 +43092,7 @@
     "(12/18 공략 · 영상 글) 랜스를 가장 쉽게 쓰는 법: 깨달음은 「위력 축적*」(모든 3단계 공격 대미지 UP · 파워 가드 뒤 바로 3단계 돌진 피니시)과 「찌르기의 미학*」(평타 3단계 뒤에도 3단계 공격만 이어서 쓸 수 있음 · 평타 강화) 두 개만 써요. (* = 글쓴이 표기, 게임 이름 확인 중)",
     "운영: ① 딜은 평타만 눌러요(대경직 때도 평타 — 토비카가치 꼬리는 돌진이 통과해 버려요). ② 거리가 벌어지면 이동 스틱을 그쪽으로 밀며 스킬3 한 번 → 평타로 뛰어들어 찔러요. ③ 가드는 스킬2를 두 번 눌러 쓰는 파워 가드만 — 연타하면 바로 풀리니 딱 두 번만. ④ 파워 가드 성공 → 스킬3 → 평타 = 돌진 피니시(랜스의 필살기 판정 공격). 강한 공격 · 포효를 막으면 바로 3단계 돌진 피니시가 나가요.",
     "파워 가드 뒤 평타만 누르면 십자 베기가 나가요: 빨간 불이면 웬만하면 돌진 피니시, 노란 불 + 거리가 가까우면 십자 베기가 정석이라는 답이에요. 처음엔 거리 보고 알아서 고르면 돼요.",
+    "(12/18 답변 여럿) 랜스 카운터(가드 후 반격)는 판정이 느리고 어색하다는 답이 많아요 — 파워 가드 위주로 쓰고, 몬스터 공격 경고 표시를 켜 둔 채 공격이 오기 조금 전에 미리 파워 가드를 깔아 두는 느낌으로 하래요. 돌진은 몸통 말고 다른 부위는 그대로 통과해 버리니 몸통을 보고 쓰세요.",
     "(12/18 후기) 프레야 · 페페로도 이번 주 토벌을 깨서 물 랜스를 굳이 안 만들어도 된다는 글도 있어요 — 단 풀돌 기준이고, 보너스(+50%)는 주인공 랜스여야 받아요.",
     "(12/18 후기 2) 금요일 진짜 토벌이 열린 뒤 프레야(불 대검)로도 융광종 토비카가치를 「패 죽였다」는 후기, 프레야 명함으로도 10단계 + 상급 챌린지 3개를 쉽게 깼다는 후기가 올라왔어요. 물 무기가 없으면 프레야로 가도 돼요(보너스 +50%는 못 받아요).",
     "■ 융광종 푸케푸케 (11/27 토벌 · 필드)",
@@ -43122,7 +43144,7 @@
     "bn_18067_1",
     "bn_18067_2"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=18692 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19764 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20978 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21281 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24941 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24883 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26235 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27155 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27432 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29679 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29720 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30691 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33722 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34387 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35238 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35922 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36354 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36347 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36505 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37145 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37444 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37457 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37685 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37695"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=18692 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19764 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20978 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21281 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24941 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24883 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26235 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27155 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27432 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29679 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29720 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30691 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33722 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34387 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35238 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35922 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36354 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36347 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36505 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37145 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37444 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37457 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37685 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37695 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38012"
   },
   {
    "id": "dc-18811",
@@ -48838,6 +48860,7 @@
     "@img:bn_37944_7",
     "「진오우거」 등장! 12/25(금) ~ 1/7(목). 사냥 스타일에 맞춰 몬스터 개체와 서약 난이도를 골라 도전하는 솔로 플레이 전용 특별 토벌 이벤트예요.",
     "주요 보수: 진오우거 의상 상자 · 진오우거 인형(무기 치장품) · 루타 코인 · 빛나는 붓 · 빛 물감.",
+    "진오우거 약점은 얼음속성이라는 글이 있어요(제보 1 · 확인 중) — 얼음 돌격형이면 로드가 잘 맞는다는 반응이에요.",
     "이번엔 솔로 전용이지만, 앞으로 나올 시리즈 이벤트는 솔로 · 멀티 둘 다 지원할 예정이래요. 기간 한정 몬스터라 장비가 없을 수 있다는 아쉬움도 있어요(반응).",
     "■ 더 많은 몬스터",
     "@img:bn_37944_8",
@@ -48868,6 +48891,9 @@
     "여러 콘텐츠에서 얻는 「제니」와 「공명의 결정 조각」 양이 늘어요.",
     "「익명 의뢰 퀘스트」 전설 · 영웅 보상을 더 쉽게 얻고 보상 양도 늘어요. 클리어할 수 없는 의뢰는 수주되지 않게 바뀌어요.",
     "S0 시즌에만 효과가 있는 일부 장비 · 삽화를 키우는 데 쓴 제니와 붓을 S1 시즌에 돌려줘요 — 「제니 붓 반환은 대박」이라는 반응이 많아요. 시즌 한정 옵션은 시즌이 끝나면 사라진다는 문의 답변도 있었어요(제보).",
+    "돌려주는 범위(12/18 반응 · 확인 중): 영어 공식 안내는 「S0에서만 효과가 있던 일부(certain) 장비 · 삽화를 강화하는 데 쓴 제니와 붓을 S1에 돌려준다」예요. 「일부」는 장비 · 삽화 쪽에 붙은 말이라 일부만 돌려준다는 뜻은 아니에요.",
+    "다만 각성 제련 리롤 · 채색 리터칭에 쓴 것까지 돌려주는지는 안 적혀 있어요. 강화 · 각성 · 첫 채색까지만 돌려줄 거라는 의견이 많으니, 돌려받을 걸 믿고 리롤에 더 쏟지는 마세요. 추가 안내가 나오면 고칠게요.",
+    "S1에 사라지는 건 네르기간테 · 크샬다오라 · 루가 에알다 삽화의 코어 옵션과 크샬다오라 세트 효과뿐이고, 채색 옵션은 남는다는 답이 있어요(제보 1 · 확인 중).",
     "「장비 시스템」에 환경 레벨이 높은 대형 몬스터 소재를 낮은 환경 레벨 소재로 바꾸는 기능이 생겨요.",
     "■ 개선 사항 — 사냥 밸런스",
     "「주인공 모험가」의 태도 · 대검 · 차지액스 · 랜스 일부 기술 효과를 강화하고, 주인공에게 특성 「상태 이상 속성 특화」를 추가해요.",
@@ -48886,13 +48912,21 @@
     "특별 모집 「늠름한 바람의 맹세」: 비트라나(랜스 · 돌격형 · 얼음속성) · 2027년 1월 22일(금) ~ 2월 19일(금) → 「SSR 비트라나」 글.",
     "@img:bn_37944_16",
     "이벤트 「모든 것을 태우는 열화」: 1월 29일(금) ~ 2월 14일(일). 몬스터 이름은 공식 이미지에 안 적혀 있어요 — 해외 데이터의 테오 테스카토르 레이드(1/29 ~ 2/14)와 날짜가 같아요(확인 중).",
+    "■ S0 마무리 · 감사 선물",
+    "@img:bn_37982_0",
+    "12/18 20:30 우편 「S0 시즌 함께해주셔서 감사합니다!」로 S0 시즌 코인 2,000개가 왔어요(게임 화면 · 우편 보관 179일). 우편함에서 꼭 받으세요.",
+    "같은 우편 안내: 12/23(수)에 게임 클라이언트 업데이트가 있어서, 그날 각 스토어에서 최신 버전을 받아 설치해야 해요.",
+    "@img:bn_38059_0",
+    "시즌 S0 상점(2026.10.29~12.25)에서 제니 ×10,000 = 코인 50이라, 받은 2,000코인을 다 제니로 바꾸면 40만 제니예요. 익명의 의뢰서는 3만 코인이에요(게임 화면).",
+    "시즌 코인 · 지배자 챌린지 티켓은 시즌이 끝나면 사라진다고 적혀 있다는 답이에요 — 12/25 전에 다 쓰세요. 소장용으로 루가 에알다 지배자 무기를 만들 거면 12/25 전에 만들어 두라는 답도 있어요(제보 1).",
     "■ 지금 할 일",
+    "S0 시즌 코인(감사 우편 2,000개 포함)은 12/25 전에 시즌 S0 상점에서 다 쓰세요. 제니 · 붓 반환은 범위가 아직 애매하니 리롤은 평소처럼만 하세요.",
     "S0 한정 옵션 장비 · 삽화에 쓴 제니 · 붓은 돌려받으니, 시즌이 바뀌기 전에 급하게 정리할 필요는 줄었어요. 대신 휘광 · 지배자 무기는 「휘광 · 지배자 무기 분해」 글을 보고 정하세요.",
     "유미아를 뽑을지는 12/25 체험 이벤트로 먼저 써 보고 정해도 돼요. 비트라나(1/22)까지 모집권을 나눠 쓰세요."
    ],
    "images": [],
    "yt": "Efw2aVrovEg",
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37944 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37940 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37952 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37942 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37951 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37394"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37944 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37940 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37952 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37942 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37951 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37394 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37982 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38059 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38033 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38065 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38045 · https://www.monsterhunteroutlanders.com"
   }
  ],
  "sim": {
