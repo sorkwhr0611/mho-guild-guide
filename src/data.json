@@ -7184,7 +7184,7 @@
    "alts": [
     {
      "label": "커뮤니티 · 얼음 7 · 모으기 강사 5 · 탄도 강화 1",
-     "src": "커뮤니티 (12/10 · 4명 이상)",
+     "src": "커뮤니티 (12/19 · 5명 이상)",
      "armor": [
       [
        "머리",
@@ -7252,7 +7252,7 @@
      "sets": [
       "풍표룡의 가호*"
      ],
-     "note": "융광종 상대 메인으로 가장 많이 쓰는 구성이에요(11/27 · 12/04 · 12/05 서로 다른 유저가 같은 부위 추천). GameWith 얼음 특화(모으기 강사 6 · 가호 2)와 달리 팔을 융광종 우르무암 · 허리를 체인벨트로 바꿔 탄도 강화 1을 챙겨요 — 멀리서 쏴도 회색 대미지가 안 떠요. 12/10 정보글에선 네르기간테 타임어택 랭커들도 모두 이 장비래요."
+     "note": "융광종 상대 메인으로 가장 많이 쓰는 구성이에요(11/27 · 12/04 · 12/05 서로 다른 유저가 같은 부위 추천 · 12/19에도 「얼음 7 · 모으기 강사 5 · 탄도 강화 1」 답변 2개). GameWith 얼음 특화(모으기 강사 6 · 가호 2)와 달리 팔을 융광종 우르무암 · 허리를 체인벨트로 바꿔 탄도 강화 1을 챙겨요 — 멀리서 쏴도 회색 대미지가 안 떠요. 12/10 정보글에선 네르기간테 타임어택 랭커들도 모두 이 장비래요."
     },
     {
      "label": "커뮤니티 · 서포터 · 얼음 7 · 가호 5",
@@ -27761,6 +27761,15 @@
      "12/19",
      "공략 업데이트",
      [
+      "주인공은 2돌 기본이라 각인 키워 두세요",
+      "무기만 바꾸면 속성을 갈아 끼울 수 있어 속성별 SSR 2돌보다 싸요. 마스터 격투장에도 필수라는 답이 여럿이에요."
+     ],
+     "dc-30386"
+    ],
+    [
+     "12/19",
+     "공략 업데이트",
+     [
       "S0 상점은 전설 삽화 상자부터 사요",
       "고룡 삽화(네르기간테 · 크샬다오라 · 루가 에알다)는 속성 · 오의 충전 옵션으로 2개씩 있으면 충분하다는 답이 많아요.",
       "S0 시즌 코인은 12/25 전에 다 쓰세요."
@@ -47610,31 +47619,34 @@
     "초보·시스템"
    ],
    "title": "주인공 타입 바꾸면 달라지는 것 (돌격 · 교란 · 지원)",
-   "date": "12-08",
+   "date": "12-19",
    "lines": [
-    "■ 12/08 밤 (지원형 오의: 새로 변신 · 혼자일 때 부활)",
-    "@img:bn_33675_0",
-    "지원형(새) 오의가 있을 때 동반자 오의 버튼을 꾹 누른 채 위로 스와이프하면 내가 새로 변해요. 무적 상태로 날아다니며 회복할 대상을 고를 수 있어요(화면 아래 강화 · 전환 · 대미지 · 종료 버튼).",
-    "혼자 지원형으로 할 땐 쓰러져도 바로 수레를 타지 않고 새가 와서 살려 줘요. 쿨타임이 있고, 쿨타임이 돌면 또 된대요(답변 2).",
-    "■ 12/08 (타입별 차이는 오의뿐?)",
-    "주인공 돌격 · 교란 · 지원은 기본 스탯 · 헤보 장전 · 사격 속도는 같고, 오의 · 동반자 · 타입별 깨달음이 달라요(아래 정리).",
-    "교란형을 많이 쓰는 이유(답변 여럿): 오의로 마비 · 섬광 제압이 되고, 동반자 네가르가 회심을 올려 줘요. 돌격형도 다운된 몬스터 추가 대미지와 오의 계수가 나쁘진 않아요.",
-    "돌격형을 고르는 경우(답변): 브릭스처럼 제압 서포터와 같이 쓸 때, 주인공 불 헤보 · 불 태도에 돌격형 동반자 코지로를 붙일 때예요.",
-    "■ 12/06 (주인공 해머도 교란형)",
-    "주인공 해머 메인 조작도 교란형이 많아요: 네가르 동반자의 회심 9%가 좋아서 교란형을 고르고, 돌격형은 쓸 만한 동반자가 적대요. 교란형 + 제르타(수면)로 큰 몬스터를 눕히고 재우는 사람도 있어요(답변 3).",
-    "■ 12/02 오후 추가 (교란형 오의가 빗나갈 때)",
-    "주인공 교란형 오의가 가끔 「명중 실패」로 뜨는 건 몬스터 옆 · 뒤나 너무 먼 곳에서 써서예요. 몬스터 정면 가까이에서 쓰면 잘 맞아요(답변 2건 · 글쓴이 확인).",
-    "■ 12/02 추가 (메인 조작이면 교란형이 무난)",
-    "주인공을 메인 조작으로 쓸 땐 교란형 + 네가르(또는 제르타) 동반자를 많이 쓴다는 답이 여러 개예요. 돌격형 오의는 단순 딜이라 체감이 적대요.",
-    "브릭스 · 프레야처럼 제압 오의를 가진 서포터를 같이 쓰면 주인공 교란 오의 쓸 일이 줄어서 지원형이나 돌격형을 고르기도 해요.",
+    "■ 최근 바뀐 점",
+    "(12/19) 편성(덱) 세팅엔 동반자가 안 들어가요 → 아래 「동반자 · 편성」",
+    "■ 한눈에 보기",
     "기본 스탯은 같아요. 바뀌는 건 오의 · 동반자 · 깨달음 일부예요(답변 여러 개).",
     "오의: 돌격형 = 딜, 교란형 = 제압(섬광), 지원형 = 회복.",
-    "동반자: 타입마다 다른 동반자를 쓰니까, 동반자를 얼마나 키웠는지에 따라 스탯이 달라져요.",
+    "주인공 돌격 · 교란 · 지원은 기본 스탯 · 헤보 장전 · 사격 속도는 같고, 오의 · 동반자 · 타입별 깨달음이 달라요(아래 정리).",
     "깨달음은 무기별 4개 + 타입별 2개예요. 주인공은 지금 2돌까지라 같은 무기라면 딜 차이는 없대요.",
-    "지원형 동료가 연계기를 쓸 때 돌격형이 오의가 더 많이 찬다는 답이 있어요(확인 중). 무기 · 상황에 따라 교란형이 더 나을 때도 있어서, 메인 조작이면 교란형 + SR 동반자로 편하게 하는 사람도 있어요."
+    "■ 어떤 타입을 고를까",
+    "주인공을 메인 조작으로 쓸 땐 교란형 + 네가르(또는 제르타) 동반자를 많이 쓴다는 답이 여러 개예요. 돌격형 오의는 단순 딜이라 체감이 적대요.",
+    "교란형을 많이 쓰는 이유(답변 여럿): 오의로 마비 · 섬광 제압이 되고, 동반자 네가르가 회심을 올려 줘요. 돌격형도 다운된 몬스터 추가 대미지와 오의 계수가 나쁘진 않아요.",
+    "돌격형을 고르는 경우(답변): 브릭스처럼 제압 서포터와 같이 쓸 때, 주인공 불 헤보 · 불 태도에 돌격형 동반자 코지로를 붙일 때예요.",
+    "브릭스 · 프레야처럼 제압 오의를 가진 서포터를 같이 쓰면 주인공 교란 오의 쓸 일이 줄어서 지원형이나 돌격형을 고르기도 해요.",
+    "지원형 동료가 연계기를 쓸 때 돌격형이 오의가 더 많이 찬다는 답이 있어요(확인 중). 무기 · 상황에 따라 교란형이 더 나을 때도 있어서, 메인 조작이면 교란형 + SR 동반자로 편하게 하는 사람도 있어요.",
+    "■ 동반자 · 편성",
+    "동반자: 타입마다 다른 동반자를 쓰니까, 동반자를 얼마나 키웠는지에 따라 스탯이 달라져요.",
+    "주인공 해머 메인 조작도 교란형이 많아요: 네가르 동반자의 회심 9%가 좋아서 교란형을 고르고, 돌격형은 쓸 만한 동반자가 적대요. 교란형 + 제르타(수면)로 큰 몬스터를 눕히고 재우는 사람도 있어요(답변 3).",
+    "편성(덱) 세팅에는 동반자가 저장되지 않아요. 같은 모험가를 메인 · 서포터로 오가거나 주인공으로 바꿀 때마다 동반자를 따로 바꿔 줘야 해요(12/19 · 답변 2).",
+    "■ 교란형 오의 팁",
+    "주인공 교란형 오의가 가끔 「명중 실패」로 뜨는 건 몬스터 옆 · 뒤나 너무 먼 곳에서 써서예요. 몬스터 정면 가까이에서 쓰면 잘 맞아요(답변 2건 · 글쓴이 확인).",
+    "■ 지원형 오의 (새로 변신 · 혼자일 때 부활)",
+    "@img:bn_33675_0",
+    "지원형(새) 오의가 있을 때 동반자 오의 버튼을 꾹 누른 채 위로 스와이프하면 내가 새로 변해요. 무적 상태로 날아다니며 회복할 대상을 고를 수 있어요(화면 아래 강화 · 전환 · 대미지 · 종료 버튼).",
+    "혼자 지원형으로 할 땐 쓰러져도 바로 수레를 타지 않고 새가 와서 살려 줘요. 쿨타임이 있고, 쿨타임이 돌면 또 된대요(답변 2)."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27488 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29277 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29351 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32162 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32151 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33525 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33557 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33675"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27488 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29277 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29351 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32162 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32151 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33525 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33557 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33675 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38422"
   },
   {
    "id": "dc-28330",
@@ -48162,14 +48174,12 @@
     "무기·세팅"
    ],
    "title": "주인공 무기, 속성별로 뭘 들까",
-   "date": "12-10",
+   "date": "12-19",
    "lines": [
-    "■ 최근 바뀐 점 (12/05~12/10)",
-    "(12/10) 주인공 메인도 충분히 좋아요 — 무기만 바꿔 모든 속성을 채울 수 있어서 재화가 덜 들어요.",
-    "(12/09) 물 무기는 꼭 만들어요 · 물 해머 vs 얼음 해머는 물 해머 쪽 답이 많아요.",
-    "(12/09) 융광종용 주인공 무기는 차지액스 추천이 많아요.",
-    "(12/06) 얼음 · 용은 제작 무기가 아쉬워 지배자 무기로 가요.",
+    "■ 최근 바뀐 점",
+    "(12/19) 주인공은 2돌 기본 · 속성 갈아 끼우기 → 각인 키워 두기 → 아래 「주인공을 메인으로 써도 될까」",
     "■ 주인공을 메인으로 써도 될까",
+    "(12/19) 주인공은 처음부터 2돌 상태라 무기만 바꿔 속성을 갈아 끼울 수 있어요. 속성마다 SSR을 2돌씩 하는 것보다 훨씬 싸고, 마스터 격투장에서도 필수라 오의 빼고 각인을 키워 두라는 답이 여럿이에요.",
     "(12/10) 주인공 메인도 충분히 좋다는 답이 많아요. 주인공을 서포터로 돌리는 사람은 대개 픽업 모험가를 3돌 이상 찍은 경우래요(답변).",
     "(12/10) 시련의 길은 속성마다 딜러가 필요한데, 속성별 SSR을 다 키울 재화가 없어요. 주인공 하나만 잘 키워 두면 무기만 바꿔 모든 속성을 깰 수 있어요(답변 여럿). 시련 · 150층도 주인공 무기별 클리어가 다 나와 있어요.",
     "(12/10) 마스터 격투장 때문에 파티를 2개 돌려야 하는데, 재화가 모자라 보통 1파티는 SSR, 2파티는 주인공 캐리 파티로 간대요(답변).",
@@ -48199,7 +48209,7 @@
     "속성별 장비는 장비 탭 🗡 주인공에서, 케레스 운용은 「케레스 메인 딜러 세팅」, 해머는 「해머 기본 운용」 글을 보세요."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34213 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34219 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30386 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31826 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31861 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32375 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32380 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32409 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32397 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34114"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34213 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34219 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30386 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31826 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31861 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32375 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32380 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32409 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32397 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34114 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38421"
   },
   {
    "id": "dc-31049",
