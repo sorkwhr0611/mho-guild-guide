@@ -1137,6 +1137,76 @@
    "lsrc": "GameWith · game8 · 커뮤니티",
    "alts": [
     {
+     "label": "커뮤니티 · 앵화 없이 · 불 7 · 발도일섬 3",
+     "src": "커뮤니티 실착 (12/19)",
+     "armor": [
+      [
+       "머리",
+       "융광종 레이아헬름"
+      ],
+      [
+       "몸통",
+       "융광종 레이아메일"
+      ],
+      [
+       "팔",
+       "융광종 레우스암"
+      ],
+      [
+       "허리",
+       "쟈나프코일"
+      ],
+      [
+       "다리",
+       "융광종 레우스그리브"
+      ]
+     ],
+     "skills": [
+      [
+       "불속성 대미지 UP",
+       7
+      ],
+      [
+       "발도일섬",
+       3
+      ],
+      [
+       "부활",
+       2
+      ],
+      [
+       "연기를 띤 칼날",
+       2
+      ],
+      [
+       "융광 감지",
+       1
+      ],
+      [
+       "제압 회복",
+       1
+      ],
+      [
+       "체력 루프",
+       1
+      ],
+      [
+       "빨리 먹기술",
+       1
+      ],
+      [
+       "역경",
+       1
+      ],
+      [
+       "회심격【속성】",
+       1
+      ]
+     ],
+     "sets": [],
+     "note": "실제 장비창 화면에 「맞다」는 답이 달린 세팅이에요. 융광종 리오하트 머리 · 몸통 대신 융광종 레이아 머리 · 몸통을 써서 앵화 2세트는 없지만 불 7에 발도일섬 3이 붙어요. 팔 · 허리 · 다리는 GameWith 불 특화 세트와 같아요. 쟈나프코일 강화엔 안쟈나프 꼬리가 계속 들어가요."
+    },
+    {
      "label": "앵화 없이 · 불속성 특화",
      "src": "GameWith (11/26 이전 추천)",
      "armor": [
@@ -27761,6 +27831,25 @@
      "12/19",
      "공략 업데이트",
      [
+      "산맥 일일 과제 대미지 보너스는 상한 없어요",
+      "고객 지원팀 답변: 백련의 증표를 그 단계까지 올린 뒤 일일 과제를 매일 3개 깰 때마다 대미지 +0.1%씩 끝없이 쌓여요.",
+      "하루라도 일찍 산맥에 올라 매일 깨 두는 게 이득이에요."
+     ],
+     "dc-19349"
+    ],
+    [
+     "12/19",
+     "공략 업데이트",
+     [
+      "미도리 앵화 없이 불 7 실착 세팅 추가",
+      "융광종 레이아 머리 · 몸통 + 융광종 레우스 팔 · 다리 + 쟈나프코일 → 불 7 · 발도일섬 3. 장비 탭 미도리 「커뮤니티」 탭에서 볼 수 있어요."
+     ],
+     "dc-25018"
+    ],
+    [
+     "12/19",
+     "공략 업데이트",
+     [
       "주인공은 2돌 기본이라 각인 키워 두세요",
       "무기만 바꾸면 속성을 갈아 끼울 수 있어 속성별 SSR 2돌보다 싸요. 마스터 격투장에도 필수라는 답이 여럿이에요."
      ],
@@ -43596,6 +43685,7 @@
    "date": "12-19",
    "lines": [
     "■ 최근 바뀐 점",
+    "(12/19 문의 답변) 산맥 일일 과제 대미지 +0.1%는 상한 없이 계속 쌓여요 → 아래 「산맥 이후 (일일 과제)」",
     "(12/19 공식) 12/23 점검 뒤 장비 세트로 낀 삽화도 과제에 세요 · S1 「시즌 수련」 6단계 추가 → 아래 「과제가 안 셀 때」",
     "■ 산맥 가는 조건 · 점수 채우기",
     "(12/10) 언제쯤 올라가요?(답변 여럿): 따로 앞당겨 쓰지 않으면 계정 레벨 54~56쯤이에요 — 시련의 길 86~100층 무렵, 시작하고 4주 안팎이라는 후기가 많아요.",
@@ -43661,7 +43751,8 @@
     "@img:bn_18908_1",
     "마지막 단계를 찍으면 원래 미션이 사라지고 대신 일일 퀘스트가 생겨요. 그래서 미션을 전부 깰 필요 없이 할 만한 것만 깨면 돼요.",
     "단계를 올리기 전에 그날 깰 수 있는 미션은 다 깨고 올리세요 — 산맥에 오르면 이전 단계 미션이 전부 사라져서, 점수가 넘치자마자 올리면 더 채울 수 있던 점수(예: 100점)를 버리게 돼요(제보).",
-    "일일 퀘스트(예: 절단·타격·탄 계열 무기로 ★15 이상 대형 몬스터 1회 사냥, 각 100점)를 깨면 레벨이 오르고, 단계마다 편성 모험가 대미지가 +0.1%씩 올라요 (화면 예: 물리 공격력 +240 · 속성 공격력 +120 · 대미지 +0.1%).",
+    "일일 퀘스트(예: 절단·타격·탄 계열 무기로 ★15 이상 대형 몬스터 1회 사냥, 각 100점)를 깨면 레벨이 오르고, 단계마다 편성 모험가 대미지가 +0.1%씩 올라요 (화면 예: 물리 공격력 +240 · 속성 공격력 +120 · 대미지 +0.1%). 이 대미지 보너스엔 상한이 없어요 — 백련의 증표를 그 단계까지 올린 뒤 일일 과제를 매일 3개 깰 때마다 +0.1%씩 끝없이 쌓인다고 고객 지원팀이 답했어요(12/19 · 문의 답변 화면).",
+    "@img:bn_38479_2",
     "11/30 제보: 다음 지역(산맥)으로 넘어가면 기존 돌파 퀘스트가 없어지고 일일 퀘스트로 바뀌어서 하루 1단계씩 올릴 수 있대요. 조건은 15성 이상 몬스터를 절단 · 타격 · 탄 무기로 한 번씩 잡기라 쉬워요 — 전 단계 퀘스트를 붙잡고 재화를 쓰기보다 빨리 넘어가는 걸 추천하는 답이에요(12/05 답변 여러 개로 확인).",
     "(11/30) 산맥은 한 번 찍으면 하루 1단계씩 오르고, 하루 늦을 때마다 대미지 0.1%씩 밀리는 정도예요. 2주 늦어도 체감이 거의 없다는 답이 많아서, 랭킹 경쟁이 아니면 내 페이스대로 해도 돼요.",
     "(12/01) 산맥 일일 과제는 15성 이상 몬스터라, 익명 의뢰의 14성 둥지 몬스터로는 안 깨져요.",
@@ -43674,7 +43765,7 @@
     "(수정 전 제보: 참모아 14만 → 6.7만처럼 50% 넘게 줄었었어요.)"
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19349 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=18407 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=18908 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19141 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19252 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19689 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19693 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19843 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19873 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19842 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25387 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26729 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26808 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26855 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27528 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28323 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28441 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28398 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29083 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31028 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31046 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31019 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31703 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32810 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32816 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33278 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33286 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33851 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33895 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34991 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37329 · https://www.monsterhunteroutlanders.com/en/news-molten-sun-spark-of-blue-version-update-notice1225.html"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19349 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=18407 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=18908 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19141 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19252 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19689 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19693 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19843 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19873 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19842 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25387 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26729 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26808 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26855 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27528 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28323 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28441 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28398 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29083 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31028 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31046 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31019 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31703 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32810 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32816 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33278 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33286 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33851 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33895 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34991 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37329 · https://www.monsterhunteroutlanders.com/en/news-molten-sun-spark-of-blue-version-update-notice1225.html https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38479"
   },
   {
    "id": "dc-19401",
@@ -44950,6 +45041,7 @@
     "■ 파티 · 키울까",
     "(12/14) 루카는 3돌쯤부터 쓸 만하고 4돌부터 확 세진다는 답이 여럿이에요. 현상금 챌린지는 스태미나 때문에 루카로 가지 말라는 답이 2개예요.",
     "(12/18 답변 여럿) 많이 돌파한 루카는 번개 약점 몬스터를 「믹서기」처럼 갈아서, 일반 SSR 중 용 케레스와 투톱이라는 평이에요. 대신 손을 많이 타요 — 터치 조작으로는 관통 각도를 맞추려다 방향을 헷갈리기 쉽고, 미도리보다 조작이 조금 번거롭대요.",
+    "(12/19 후기) 번개 약점 융광종 전담으로만 써도 매번 감탄이 나온다는 후기예요 — 비룡 · 번개 약점 담당이라는 답이 붙었어요. 돌파할 때마다 꾸준히 세져서 「몇 돌까지가 정답」은 없지만 1 · 2돌로는 잘 안 쓴대요.",
     "파티 예(답변): 루카 / 브릭스(번개 공명 · 섬광) / 미도리(꼬리 자르기 · 서브딜) / 스티리아(버프). 또는 버퍼 헤이즈(스티리아 · 아케니아) + 제압 페페(프레야 · 라야), 날아다니는 몬스터엔 브릭스.",
     "모험단원을 데리고 버스를 태우면 딜 지분 40% 이상도 나온대요. 3돌 깨달음은 「달리는 뇌전」 · 「전광 부스트」 · 「질풍의 우레」 정도를 추천하는 답이에요(제보).",
     "루카 1돌만 있다면 번개 헤보가 워낙 좋아서 아직 묵혀 두라는 답도 있어요.",
@@ -44962,7 +45054,7 @@
     "(12/17 영상 글) 4돌 · 풀각인 · 지배자 무기 루카로 물속성(타속성) 시련 10층을 깬 영상이에요. 약점에 딜이 더 잘 박혀서 꼬리에 락온했대요(몸통에 두고 스킬3을 쓰는 게 더 잘 맞는다는 의견도 있어요). 번개 시련 10층은 2분 안팎에 깬대요(작성자)."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20626 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=17115 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20343 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20401 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21269 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25302 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25709 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26541 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26766 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26828 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26981 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28382 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28421 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28562 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28913 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29289 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29261 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30250 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30252 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30088 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30278 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30456 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30645 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30704 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30660 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32977 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32949 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32941 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32953 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34776 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35173 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35493 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35482 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35478 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35508 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35591 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35889 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36319 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36293 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37045 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37203 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37462 · https://www.monsterhunteroutlanders.com/en/news-molten-sun-spark-of-blue-version-update-notice1225.html",
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20626 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=17115 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20343 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20401 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21269 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25302 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25709 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26541 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26766 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26828 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26981 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28382 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28421 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28562 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28913 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29289 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29261 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30250 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30252 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30088 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30278 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30456 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30645 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30704 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30660 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32977 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32949 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32941 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32953 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34776 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35173 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35493 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35482 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35478 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35508 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35591 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35889 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36319 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36293 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37045 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37203 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37462 · https://www.monsterhunteroutlanders.com/en/news-molten-sun-spark-of-blue-version-update-notice1225.html https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38476",
    "yt": "sUTzoP6qDo4"
   },
   {
@@ -46292,6 +46384,7 @@
    "date": "12-19",
    "lines": [
     "■ 최근 바뀐 점",
+    "(12/19) 앵화 없이 쓰는 불 7 실착 세팅(융광종 레이아 머리 · 몸통) → 아래 「추천 장비」",
     "(12/19) 12/23 패치: 불 · 독 상태 스킬1 꾹 연기 게이지 이상 수정 · 미도리는 여전히 1티어 딜러라는 답 → 아래 「깨달음 · 돌파」",
     "(12/17) 서브 미도리로 바꾸니 익스트림 융광종 리오레우스가 깨진 후기 · 브릭스 + 미도리면 연계기가 쿨마다 → 아래 「파티 · 동반자」",
     "(12/15) 불이 아닌 무기를 끼우면 각인이 거의 다 잠겨요 → 아래 「삽화 · 회심 · 각인」",
@@ -46360,6 +46453,8 @@
     "속성(오른쪽): 융광종 리오하트헬름 · 융광종 리오하트메일 · 융광종 레우스암 · 쟈나프코일 · 융광종 레우스그리브 → 불속성 대미지 UP 7 · 회심격【속성】 3 · 불굴의 의지 3. GameWith 불 특화 세트와 같아요.",
     "불이 약점인 몬스터엔 불 7 + 앵화, 다른 속성이 약점이면 발도일섬 7 + 앵화로 바꾸면 딜이 더 나오긴 하지만 차이는 크지 않대요. 귀찮으면 「속 7 + 앵화」 한 벌로 끝내도 돼요(답변).",
     "헤보처럼 불 7 + 앵화(융광) 조합으로 바꾸면 되냐는 질문엔 그렇게 쓰라는 답이에요. 연기를 띤 칼날 같은 무기 스킬 세트는 앵화를 맞추기 전용이에요.",
+    "(12/19 게임 화면) 융광종 리오하트 없이 쓰는 불속성 세팅 실착: 융광종 레이아헬름 · 융광종 레이아메일 · 융광종 레우스암 · 쟈나프코일 · 융광종 레우스그리브 → 사이트 시뮬 기준 불속성 대미지 UP 7 · 발도일섬 3 · 부활 2 · 연기를 띤 칼날 2. 「이거 맞냐」는 질문에 맞다는 답이 달렸고, 쟈나프코일은 안쟈나프 꼬리 소재가 계속 들어가니 꼬리를 꼭 자르래요. 장비 탭 미도리 「커뮤니티」 탭에도 넣었어요.",
+    "@img:bn_38414_0",
     "■ 삽화 · 회심 · 각인",
     "(12/11) 회심률은 어디서 채우나(답변 여럿): ① 각인(약 15%) ② 삽화 중간 옵션 회심 줄 — 10줄쯤 맞추면 25% 넘게 ③ 삽화 세트 회심(회심 · 회심 2세트로 10%) ④ 동반자 코지로(회심률 9%, 버프를 쓰면 더) ⑤ 지배자 무기 각성 회심 — 이게 제일 크다는 답도 있어요. 이렇게만 모아도 50% 안팎이고, 네르기간테 1등 미도리는 삽화로만 약 35%를 챙겼대요(제보).",
     "삽화(답변): 코어는 그윽룡(루가 에알다), 나머지는 불속성 대미지 3 + 회심 2처럼 회심 옵션을 우선으로 맞춰요. 불 4세트 + 크샬다오라 코어로 쓰는 사람도 있어요.",
@@ -46418,7 +46513,7 @@
     "일본 유튜버의 미도리 강하게 쓰는 법 해설이에요. 프레야가 나오기 전, 주인공 · 케레스를 서브로 넣고 최고 난도 ★15 지배자 루가 에알다를 1분 22초에 잡아요. 회피 뒤 바로 이어지는 공격 타이밍과 오의 쓰는 순간을 보세요."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25018 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25009 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24399 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25072 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25110 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25034 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25333 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25297 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25442 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25505 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25838 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25851 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25800 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26430 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26427 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27027 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26975 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27005 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27468 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27495 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30657 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30641 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30593 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31804 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31750 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31797 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32210 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32164 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32159 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33741 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33718 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33713 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33729 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34399 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35275 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36274 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36295 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36502 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36834 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37212 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37228 · https://www.monsterhunteroutlanders.com/en/news-molten-sun-spark-of-blue-version-update-notice1225.html · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38152",
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25018 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25009 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24399 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25072 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25110 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25034 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25333 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25297 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25442 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25505 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25838 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25851 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25800 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26430 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26427 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27027 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26975 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27005 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27468 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27495 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30657 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30641 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30593 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31804 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31750 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31797 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32210 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32164 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32159 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33741 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33718 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33713 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33729 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=34399 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35275 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36274 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36295 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36502 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36834 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37212 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37228 · https://www.monsterhunteroutlanders.com/en/news-molten-sun-spark-of-blue-version-update-notice1225.html · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38152 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38414",
    "yt": "GlZ_ZFNDn0A"
   },
   {
