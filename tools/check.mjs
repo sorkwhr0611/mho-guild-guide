@@ -140,6 +140,8 @@ if (br) try {
     { const fx = JSON.parse(GFX), p0 = fx.team.parties[0], nm = (fx.roster.find((m) => m.id === p0.members[1]) || {}).name || "";
       await p.addInitScript(([nm, pid]) => { try { localStorage.setItem("mho-guild-nick", JSON.stringify(nm)); sessionStorage.setItem("mho-tpin", JSON.stringify({ [pid]: "0000" })); } catch (e) {} }, [nm, p0.id]); }
     await p.goto("https://mho-guild-guide.pages.dev/#join"); await p.waitForTimeout(1500);
+    /* 다음 길드전 라운드가 아직 없으면(일요일 등) 지난 라운드를 다음 토요일 것으로 빌려 표 레이아웃만 점검해요 */
+    await p.evaluate(() => { try { if (D.gwar && D.gwar.rounds && D.gwar.date !== gUpSat()) D.gwar = Object.assign({}, D.gwar, { date: gUpSat() }); } catch (e) {} });
     await p.evaluate(() => go("join")); await p.waitForTimeout(800);
     const sb = p.getByText("고정 파티", { exact: true }).first(); if (await sb.count()) { await sb.click(); await p.waitForTimeout(1200); }
     const r = await p.evaluate(() => { const out = []; const nc = document.querySelectorAll(".gtc2x .gpt").length; if (!nc) out.push("고정 파티 표가 안 떠요(점검용 데이터)");
