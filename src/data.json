@@ -27831,6 +27831,16 @@
      "12/20",
      "공략 업데이트",
      [
+      "익스트림 버스 타는 법 정리",
+      "몬스터 6종별 기사 조합 · 동반자",
+      "승객(교란 헤보) 섬광 · 철갑탄 · 꼬리 자르기 타이밍"
+     ],
+     "dc-28330"
+    ],
+    [
+     "12/20",
+     "공략 업데이트",
+     [
       "서브 미도리 딜 실측 · 프레야와 같이 편성",
       "익스 융광종 토비카가치: 동료 미도리 한 타 2만 안팎 · 제압 연계 3.5만",
       "다른 동료는 한 타 100 안팎 · 프레야 메인 수면참 17.8만",
@@ -40311,7 +40321,8 @@
     "깨달음은 전력 태클을 꼭 넣고, 방어구는 진심베기 위주에 기절 내성을 챙겨요.",
     "모아베기 → 태클 → 모으기 → 진심베기를 반복하다, 라야 오의로 묶이면 참모으기까지 넣고 다시 진심베기로 돌아가요.",
     "■ 마스터 랭크 격투",
-    "마스터 랭크 격투 퀘스트를 못 깨면 주간 코인 600개를 놓치니 꼭 깨는 게 좋아요."
+    "마스터 랭크 격투 퀘스트를 못 깨면 주간 코인 600개를 놓치니 꼭 깨는 게 좋아요.",
+    "(12/20) 익스트림 버스 정리: 처음 연꽃 위에 있을 때 교란 네가르 오의로 움찔시키면 약 4초 허우적대요 → 「익스트림 둥지 1~36 순서 · 벽 넘는 요령」 글의 「버스 타기」."
    ],
    "images": [
     "bd_5868_3",
@@ -44633,7 +44644,7 @@
     "생활·편의"
    ],
    "title": "초대·친구 신청 끄기 · 둥지 나가기 버튼",
-   "date": "12-11",
+   "date": "12-20",
    "lines": [
     "모르는 사람의 둥지·파티 초대가 계속 오면 설정에서 끌 수 있어요.",
     "■ 초대 끄기",
@@ -44641,6 +44652,7 @@
     "@img:bn_20106_1",
     "「모르는 사람의 초대 거절」을 켜면 모르는 사람 초대가 안 와요. 「온라인 상태 숨기기」를 켜면 접속 중으로 안 보여서 초대가 확 줄어요.",
     "「친구 신청 수신 거부」, 「모르는 사람의 메시지 받기」(끄기)도 같은 화면에 있어요.",
+    "(12/20 답변) 같은 모험단원이 둥지 초대를 자꾸 보내는 건, 친구 · 모험단원과 둥지 사냥을 깨는 업적과 파티로 진행하면 주는 티켓 때문이라는 답이 여럿이에요(업적 이름 확인 중). 받기 싫으면 위 설정으로 모르는 사람 초대를 꺼 두세요.",
     "■ 둥지 사냥 결과창에서 나가기",
     "둥지에서 포획 · 갈무리가 필요 없으면, 몬스터가 쓰러지자마자 왼쪽 위 미니맵 옆 「나가기」를 누르세요. 몇 초라도 빨리 나갈 수 있어요(다들 몰랐다는 반응이에요).",
     "둥지 사냥이 끝나고 「나가기」를 너무 빨리 누르면 「재도전」이 눌려 다시 들어가는 경우가 있어요. 버튼이 오른쪽에서 밀려 들어오면서 나와서, 다 나온 걸 보고 천천히 누르세요. 버그가 아니라 버튼이 밀려 나오는 탓이라는 답이 12/11에도 여럿이에요.",
@@ -48054,9 +48066,10 @@
     "몬스터·사냥"
    ],
    "title": "익스트림 둥지 1~36 순서 · 벽 넘는 요령",
-   "date": "12-19",
+   "date": "12-20",
    "lines": [
     "■ 최근 바뀐 점",
+    "(12/20) 버스 타기 정리 — 몬스터별 기사 조합 · 승객(교란 헤보) 섬광 · 철갑탄 타이밍 → 아래 「버스 타기 · 승객이 할 일」",
     "(12/19 공식) S1 시작 뒤 S0 익스트림 칭호 숫자는 멈춰요 — 새 시즌 칭호가 진행도를 이어받아요 · 융광종 리오레우스 번개 클리어 예 → 아래 「한눈에 보기」 · 「몬스터별 요령」",
     "(12/18) 익스트림 S랭크 업적(하나 50포인트) · 몬스터별 쉬움/어려움 후기 · 미도리 융광종 레이기에나 솔로 조건 → 아래 「S랭크 업적」 · 「몬스터별 요령」",
     "(12/16) 익스트림 ★16 융광종 체력표(솔로 + AI 3명) — 흑디아 821만 · 레이기에나 752만 → 아래 「솔로 · 멀티 체력 배율 · 사냥력」",
@@ -48123,6 +48136,18 @@
     "솔로는 어디까지: 앞쪽은 솔로로 충분하고, 융광종 레이기에나(32)까지는 솔로가 된다는 답, 34단계까지 솔로로 깼다는 후기가 있어요. 후반 4~5개는 체력이 많아 시간 안에 잡기 어려워 스펙으로 막힐 수 있대요 → 멀티를 추천해요.",
     "지금 현실적인 사냥력 최대치는 1.8만대래요 — 지배자 무기 제련이 잘 뜨고, 삽화를 다 채색해 유효 옵션이 4개 이상씩 붙으면 1.8만 후반이에요(답변).",
     "융광종 오도가론(29) 솔로 예(제보): ① 메인 스티리아 1돌(지배자 무기 없음 · 사냥력 1.7만) + 서포터 로드 5돌 · 미도리 2돌 · 브릭스 → 6분 57초 ② 메인 로드 5돌(지배자 무기 · 1.8만) + 스티리아 1돌 · 미도리 2돌 · 브릭스 → 7분 26초. 지배자 무기 + 14강 기본 옵션이면 솔로로 못 깰 이유가 없다는 답도 있어요.",
+    "■ 버스 타기 · 승객(교란 헤보)이 할 일",
+    "(12/20 정보 글) 속성 맞는 SSR 모험가로 사냥력 1.8만이 있으면 그걸로 가고, 없으면 주인공 교란형 헤보로 '버스 기사'(딜러)들의 딜 시간을 벌어 주래요. 승객도 딜을 10~15%는 넣어야 시간 안에 잡혀요(작성자 답변) — 5돌 케레스 3명이 30%도 못 넣어 타임아웃 났다는 후기도 있어요.",
+    "공통 순서: 만나자마자 수면 동반자로 재우고 → 일어날 때 머리에 철갑탄을 박아 기절 → 그 뒤로도 철갑탄이 찰 때마다 머리에 박아 기절을 계속 걸어요.",
+    "융광종 치치야크: 기사 = 1.8만 케레스 1명 · 동반자 = 교란 네가르. 치치야크가 처음 물렁한 연꽃 위에 있을 때 네가르 오의로 움찔시키면 연꽃에 박혀 약 4초 허우적대요(수면 동반자보다 좋대요). 끝날 때쯤 머리에 철갑탄 → 기절. 타이머 5분에 손상, 3분에 머리 파괴가 되면 클리어 각이에요.",
+    "융광종 레이기에나: 기사 = 1.8만 이상 미도리 · 프레야 2명 · 동반자 = 수면(제르타). 첫 융광 때 공중 내려찍기는 섬광으로 안 끊어도 돼요 — 잘하는 기사는 저스트 회피 타이밍으로 써서 끊으면 오히려 아쉬워한대요. 융광 후 1분쯤 뒤 「얼음땡」을 섬광으로 끊는 게 제일 중요하니, 그 전엔 섬광을 1번까지만 쓰세요.",
+    "융광종 리오레우스: 기사 = 1.8만 루카 2명, 또는 잘하는 융광종 토비카가치 교란 헤보 3명 · 동반자 = 수면(제르타). 첫 융광 때 대각선으로 길게 내려찍은 뒤 반 바퀴 돌며 공중에서 브레스를 연달아 쏘는 패턴(「강력한 공격」 메시지)이 나와요 → 이걸 섬광으로 끊어요. 섬광이 나만 있으면 꼭 아껴 두세요. 정해진 격추 타이밍이 딱히 없어서 섬광 · 협동 공격 · 수면 · 기절을 다 써서 계속 떨어뜨려야 해요(답변).",
+    "디아블로스 아종: 기사 = 1.8만 이상 미도리 · 프레야 3명 · 동반자 = 수면. 섬광은 패턴이 험할 때 쿨마다, 철갑탄은 계속 박아 기절을 걸어요. 승객이 할 게 제일 적어서 어려우니 절대 쓰러지지 말고 버티세요 — 잘하는 기사 3명이면 텐트에 있어도 깨 준대요.",
+    "같은 글 답변: 시작 지점에서 로프 2개를 타고 낙석 밑까지 가서 수면 낙석으로 시작하면 널널하다는 답과, 기사 스펙이 좋으면 그 시간에 딜하는 게 낫다는 작성자 답이 갈려요.",
+    "융광종 디아블로스 아종: 기사 = 1.8만 이상 스티리아 2명 · 동반자 = 수면. 타이머 6분 50초~7분쯤 첫 융광에 들어가며 점프하는데 이때는 섬광이 없을 테니 음폭탄으로 대응해요. 5분쯤 융광이 풀리고 4분쯤 다시 융광에 들어가는데, 이건 꼭 섬광으로 끊어요.",
+    "섬광 타이밍: 디아가 자세를 낮추고 고개를 들 때 쏘면 딱 맞아요 — 점프하는 걸 보고 쏘면 늦어요. 융광이 풀린 뒤 1분 안에 다시 융광하니 섬광은 웬만하면 아껴 두세요.",
+    "융광종 리오레이아 아종: 버스 기사는 필요 없어요. 패턴 때문에 근접은 딜하기 힘드니 케레스보다 잘하는 지배자 용 헤보 · 교란 헤보와 가요(동반자 = 수면). 철갑탄 기절도 좋지만 꼬리에 참렬탄을 쿨마다 박아 꼬리를 빨리 자르는 게 제일 중요해요 — 자르면 헤보는 거의 안 맞고, 체력도 생각보다 아주 적대요.",
+    "공방에선 1.8만 미도리 · 프레야 · 스티리아보다 섬광을 딱딱 넣는 교란 헤보 찾기가 더 어렵다는 반응이에요 — 승객이 그 역할을 해 주면 환영받아요.",
     "■ 멀티 · 도움 요청",
     "(12/16 정보 글) 주인공으로 공방 익스트림 도움을 요청할 땐 최소한 교란형 + 수면 · 마비 동반자를 끼고, 무기는 지배자 무기나 14강을 맞추래요. 11강 돌격형 대검으로 오면 버스만 타려는 걸로 보인대요.",
     "헤보면 더 좋아요 — 기절을 걸면 딜 시간이 생겨요. 번개 헤보는 치치야크 헤보 대신 융광종 카가치 헤보를 쓰래요(작성자). 딜 지분은 15% 이상 넣어 주면 좋대요.",
@@ -48131,7 +48156,7 @@
     "익스트림 멀티에서 만난 케레스 · 아케니아 유저와 친구를 맺어 두면 좋아요. 자세한 몬스터별 공략은 「익스트림 융광종 레이기에나 솔로 클리어」 · 「융광종 토벌 요령」 글도 같이 보세요."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28330 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28360 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28289 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28375 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30196 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31668 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31782 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31738 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31784 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32121 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32542 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32519 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35031 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37061 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37145 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37739 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37614"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28330 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28360 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28289 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28375 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=30196 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31668 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31782 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31738 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31784 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32121 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32542 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32519 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35031 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37061 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37145 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37739 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37614 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38857"
   },
   {
    "id": "dc-28556",
