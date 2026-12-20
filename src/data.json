@@ -27829,6 +27829,39 @@
    "items": [
     [
      "12/20",
+     "이벤트",
+     [
+      "12/26 길드전 라운드 공개",
+      "1R 라도발킨 · 2R 리오레이아 아종 · 3R 융광종 라도발킨 · 4R 융광종 리오레이아 아종 (모두 ★16 · 용 약점)",
+      "쌍검 보너스 2번(1R +40% · 4R +30%) · 2R 대검 · 랜스 · 3R 주인공 랜스 가드 카운터 +55%",
+      "실버 권장 사냥력 15,766 / 골드 18,033"
+     ],
+     "dc-19600"
+    ],
+    [
+     "12/20",
+     "출시 예정",
+     [
+      "유미아 기술 동작 · 각인 데이터 공개",
+      "오의로 검 ↔ 도끼 모드를 바꾸며 병을 가득 채워요(쿨 30초)",
+      "각인 코어 패시브: 용 대미지 보너스만큼 파티 전속성 버프 UP",
+      "해외 데이터 기준 · 12/25 출시"
+     ],
+     "yumia-preview"
+    ],
+    [
+     "12/20",
+     "출시 예정",
+     [
+      "비트라나 기술 동작 · 각인 데이터 공개",
+      "저스트 가드로 떠올라 공중에서 바람 게이지를 모아 쓰는 랜스",
+      "특성 · 각인 모두 회심률 비례 · 오의 = 허리케인 + 강화 바람",
+      "해외 데이터 기준 · 1/22 출시"
+     ],
+     "vitlana-preview"
+    ],
+    [
+     "12/20",
      "공략 업데이트",
      [
       "둥지 Ⅴ 안 열렸는데 둥지 Ⅴ 긴퀘가 뜨면",
@@ -34531,14 +34564,39 @@
       "차지액스",
       [
        [
+        "일반 공격",
+        "검 4단 · 도끼 3단",
+        "검: 1 · 2단에서 모아 베기 분기, 옆 회피 뒤 4단째로"
+       ],
+       [
+        "스킬1",
+        "검 가드 / 도끼 스텝",
+        "검: 저스트 가드 뒤 스킬2 파생이 달라짐"
+       ],
+       [
+        "스킬2",
+        "검 장전 반격 / 도끼 찌르기",
+        "검: 저스트 가드 뒤 병 장전 + 반격"
+       ],
+       [
+        "스킬3",
+        "검 내려찍기 / 도끼 가드 카운터",
+        "검: 병 폭발 · 도끼: 가드 후 회전 공격"
+       ],
+       [
+        "오의",
+        "모드 전환",
+        "검 ↔ 도끼 전환 + 새 모드 병 가득 · 쿨 30초"
+       ],
+       [
         "특성",
         "",
-        "전투 시작 때 오의 게이지 80 중 40 · 오의 후 33초 강화 상태"
+        "용 특화 시 용 대미지 보너스 비례 자기 대미지 UP · 전투 시작 오의 게이지 40/80"
        ],
        [
         "코어 패시브",
         "",
-        "용속성 수치에 비례해 효과 UP (최대 +22.5%)"
+        "용 대미지 보너스만큼 오의의 파티 전속성 대미지 버프 UP"
        ],
        [
         "깨달음",
@@ -34548,7 +34606,7 @@
        [
         "상태",
         "12/25 출시 예정",
-        "이름 · 모집 기간은 한국 공식 · 기술 수치는 해외 데이터 기준 · 유미아 글 참고"
+        "이름 · 모집 기간은 한국 공식 · 기술은 해외 데이터 기준 · 유미아 글 참고"
        ]
       ]
      ],
@@ -34557,14 +34615,39 @@
       "랜스",
       [
        [
+        "일반 공격",
+        "찌르기 · 공중 찌르기",
+        "명중 시 바람 게이지 · 파란 원 겹칠 때 평타 = 회전 공격"
+       ],
+       [
+        "스킬1",
+        "가드",
+        "시작 순간 저스트 가드면 공중으로 · 막은 뒤 평타 = 카운터 찌르기"
+       ],
+       [
+        "스킬2",
+        "가드 돌진 / 도약 / 공중 회전 베기",
+        "공중: 바람 소모 · 체공당 1회"
+       ],
+       [
+        "스킬3",
+        "십자 베기 / 내려찍기",
+        "강화 바람 공중에서 꾹 = 모아서 강하"
+       ],
+       [
+        "오의",
+        "허리케인",
+        "바람 게이지 가득 + 강화 바람 상태 · 쿨 30초"
+       ],
+       [
         "특성",
-        "폭풍 에너지*",
-        "윈드 스매시* · 퀸 랜딩*에서 소모"
+        "",
+        "얼음 특화 시 회심률 비례 자기 대미지 UP"
        ],
        [
         "코어 패시브",
         "",
-        "회심률에 비례해 효과 UP (얼음속성)"
+        "회심률 → 대미지 보너스 (Lv.80: 속성 회심 대미지도)"
        ],
        [
         "깨달음",
@@ -34574,7 +34657,7 @@
        [
         "상태",
         "1/22 출시 예정",
-        "이름 · 모집 기간은 한국 공식 · 기술 수치는 해외 데이터 기준 · 비트라나 글 참고"
+        "이름 · 모집 기간은 한국 공식 · 기술은 해외 데이터 기준 · 비트라나 글 참고"
        ]
       ]
      ]
@@ -41203,7 +41286,7 @@
    "id": "tips-adv",
    "cat": "모험가",
    "title": "모험가 장비·각인 팁 20가지",
-   "date": "12-19",
+   "date": "12-20",
    "lines": [
     "■ 최근 바뀐 점",
     "(12/19) 육성 재료 그림 2장 · 하위 재료 교환 비율(이슬 4:1 · 호박 3:1) · 각인 항목별 비용 → 아래 「처음 키우기 · 각인 재료」",
@@ -41214,6 +41297,8 @@
     "(12/17) 서브 모험가 무기는 11강까지(12강부터 휘광) → 아래 「장비 · 무기 고르기」",
     "■ 처음 키우기 · 각인 재료",
     "(12/19) 팬이 만든 「육성 계산기」(mhopotatomogyi.github.io/outlanders-calculator): 모험가 · 동반자를 여러 명 담으면 각인(스킬 강화 · 오의 · 속성 특화 · 코어 패시브 · 핵심 능력치)에 드는 제니 · 재료를 합산하고, 모자란 재료를 채우려면 의뢰 사냥(난이도 V)을 몇 번 · 에너지를 얼마나 써야 하는지와 끝나는 날짜까지 보여 줘요. 주머니 > 육성 화면 스크린샷을 올리면 보유량을 자동으로 읽고, 에너지병 · 루타 코인 보충 횟수(0~5회) · 의뢰 사냥 2배 이벤트 · 연속 사냥 등 제니 수급도 반영돼요. 유미아 · 비트라나 · 베로나도 들어 있어요(의뢰 · 연속 사냥 보상은 최고 보상 기준).",
+    "(12/20) 계산기 예시: 루카를 Lv.60 → Lv.80 목표로 담으니 부족한 제니 13,126,000 · 필요 에너지 3,860 · 하루 160 에너지로 25일이 나왔대요. 「하나 키우는 데 기둥 뽑힌다」는 반응이라, 제니가 모자라면 키울 모험가를 미리 골라 두세요(선택한 각인에 따라 숫자가 달라져요).",
+    "@img:bn_38727_0",
     "(12/18 정보 글 · 해외 자료 gacha.gg) 풀육성 재료 총량이에요 — 각인이 제일 비싸요. 「80까지는 얼마 안 들고 각인이 빡세다」는 반응이에요.",
     "기념품 Lv1 → 80: 제니 3,517,000 · 초록색 이슬 149 · 파란 이슬* 280 · 보라 이슬* 100 · 투명한 호박 9 · 파란 호박* 15 · 보라 호박* 18. 마지막 돌파엔 생태 랭크 8이 필요해요(* = 색으로 부른 이름 · 정식 이름 확인 중).",
     "@img:bn_37922_0",
@@ -41299,7 +41384,7 @@
     "bt_adv_1",
     "bt_adv_2"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=3501 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19709 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19423 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19852 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19892 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19956 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20044 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19301 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20642 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20652 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20768 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20856 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20985 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21344 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24665 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24657 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24766 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24599 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24715 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26445 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26767 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26845 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27154 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28761 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29585 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32203 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32360 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32369 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32408 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33723 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33748 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35803 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35844 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35824 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35869 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36492 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37922 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38073 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38086"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=3501 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19709 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19423 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19852 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19892 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19956 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20044 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19301 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20642 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20652 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20768 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20856 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20985 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=21344 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24665 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24657 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24766 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24599 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=24715 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26445 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26767 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=26845 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27154 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28752 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28761 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29585 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32203 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32360 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32369 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32408 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33723 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33748 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35803 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35844 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35824 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35869 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=36492 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37922 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38073 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38086 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38727"
   },
   {
    "id": "tips-hero",
@@ -44167,15 +44252,12 @@
     "초보·시스템"
    ],
    "title": "모험단 격투장 공략 (시간 · 라운드 기믹 · 알림 설정)",
-   "date": "12-19",
+   "date": "12-20",
    "lines": [
     "■ 최근 바뀐 점",
+    "(12/20) 12/26 라운드 공개 — 라도발킨 · 리오레이아 아종 · 융광종 2마리, 모두 용 약점 · 쌍검 보너스 2번 → 아래 「이번 주 라운드」",
     "(12/19) 무기 보너스 【모험가】 = 주인공 — 아케니아로는 안 켜져요 · 가드 카운터는 10초마다 갱신 → 아래 「지난 라운드 · 예고」",
     "(12/19 공식) 12/23부터 모험단 일일 지급품 2 · 3단계 인원 15 · 25명으로 완화 · 가입 레벨 조건 최대 60 → 아래 「모험단 고르기 · 랭킹」",
-    "(12/12) 12/19 라운드 공개 — 리오 부부 · 융광종 리오 부부, 활 보너스 3번 · 번개 약점 → 아래 「이번 주 라운드」",
-    "(12/12) 랭킹엔 상위 20명 점수만 · 져도 불이익 거의 없음 → 아래 「참가 요령 · 점수」",
-    "(12/12) 보상은 모험단 상점 재화 위주 · 봇과 혼자 참가해도 받아요 → 아래 「언제 열려요 · 알림」",
-    "(12/12) 3라운드 융광종 라도발킨 보너스는 【모험가】 랜스의 가드 카운터만 · 모험단 옮기기 전 랭킹 확인법 → 아래 「이번 주 라운드」 · 「모험단 고르기 · 랭킹」",
     "■ 언제 열려요 · 알림",
     "토요일 20:15부터 15~20분만 열려요(한국 서버). 일주일에 한 번뿐이라 놓치기 쉬워요.",
     "1인 모험단도 AI 동료로 참가할 수 있어요. 개인 달성 보상이 있으니 꼭 들어가세요.",
@@ -44188,15 +44270,14 @@
     "설정 → 모드와 루틴 → 루틴 추가 → 「특정 시각에: 매주 토요일 오후 8:14」 → 「앱 열기: MHOutlanders」로 만들어 두면 시간 맞춰 게임이 열려요. 「실행 전에 확인」을 켜 두면 알림처럼 물어봐요.",
     "@img:bn_19631_1",
     "■ 이번 주 라운드",
-    "다음 길드전(12/19 토) 라운드가 게임 화면으로 공개됐어요(12/12 길드원 사진). 4라운드 모두 ★16 · 실버(클리어 포인트 ×2) 권장 사냥력 15,766 / 골드(×3) 17,793 · 제한 시간 10분 · 수레 9회 미만 · 포획 금지 · 아이템 3개 이하예요.",
-    "@img:bn_35769_0",
-    "1R 리오레이아(약점 용): 폭염 — 몬스터가 분노하기 쉬워요. 무기 보너스: 파티에 쌍검 또는 활을 쓰는 모험가가 있으면 전원 대미지 +30%.",
-    "2R 리오레우스(약점 용): 폭염 — 분노하기 쉬워요. 무기 보너스: 【모험가】 랜스로 가드 카운터를 맞히면 전원 대미지 +55%(10초).",
-    "3R 융광종 리오레이아(약점 번개): 뇌우 — 받는 번개속성 대미지 +20%, 그 외 속성은 -20%. 무기 보너스: 활을 쓰는 모험가가 있으면 전원 +40%.",
-    "4R 융광종 리오레우스(약점 번개): 폭염 — 융광종화한 뒤 몬스터 공격 대미지 +20%. 무기 보너스: 쌍검 또는 활이 있으면 전원 +30%.",
-    "@img:bx_dc-19600_1",
-    "→ 1 · 3 · 4라운드가 활 보너스라 파티마다 활 1명을 꼭 넣으세요. 융광종 둘 다 번개 약점이라 번개 · 활인 루카를 미리 키워 두라는 반응이 많아요(「루카컵」). 번개 헤비 보우건(카가치)을 챙기겠다는 답도 있어요. 1 · 2라운드는 용속성(케레스 · 아케니아 · 엔쇼우)으로 가면 돼요.",
-    "2라운드 랜스 보너스는 지난주 3라운드와 같은 문구예요 — 모험가 랜스의 「가드 카운터」로만 켜진다는 답이 많았어요(아래 「지난 라운드」 참고).",
+    "다음 길드전(12/26 토) 라운드가 게임 화면으로 공개됐어요(12/20 제보). 4라운드 모두 ★16이고 네 마리 모두 용 약점이에요. 실버(클리어 포인트 ×2) 권장 사냥력 15,766 / 골드(×3) 18,033 · 제한 시간 10분 · 수레 9회 미만 · 포획 금지 · 아이템 3개 이하예요.",
+    "@img:bn_38719_0",
+    "1R 라도발킨(약점 용): 폭염 — 몬스터가 분노하기 쉬워요. 무기 보너스: 파티에 쌍검을 쓰는 모험가가 있으면 전원 대미지 +40%.",
+    "2R 리오레이아 아종(약점 용): 폭염 — 분노하기 쉬워요. 무기 보너스: 대검 또는 랜스를 쓰는 모험가가 있으면 전원 +30%.",
+    "3R 융광종 라도발킨(약점 용): 폭염 — 분노하기 쉬워요. 무기 보너스: 【모험가】 랜스로 가드 카운터를 맞히면 전원 +55%(10초) — 12/12 3라운드와 같은 문구예요.",
+    "4R 융광종 리오레이아 아종(약점 용): 폭염 — 융광종화한 뒤 몬스터 공격 대미지 +20%. 무기 보너스: 쌍검 또는 활이 있으면 전원 +30%.",
+    "→ 전 라운드 용속성이에요. 쌍검 보너스가 1 · 4라운드라 용 쌍검인 케레스를 챙기라는 반응이 많아요(차지액스 보너스는 없어요). 2라운드는 대검 · 랜스 중 하나를 넣고, 3라운드 랜스 보너스는 지난번 후기처럼 주인공 랜스의 가드 카운터로 켜요(【모험가】 = 주인공 · 10초마다 갱신) → 아래 「지난 라운드 · 예고」.",
+    "딜러가 아니면 서포터 무기로 보조해도 돼요 — 무기 보너스를 보고 내가 딜을 할지 서포트를 할지 라운드마다 정해서 장비를 맞춰 가래요(12/20 답변).",
     "■ 참가 요령 · 점수",
     "길드전 점수는 20명(5팀)의 점수를 합산하고, 참여율에 따라 「응원력」 추가 버프 · 보너스가 붙는대요(답변). 그래서 잘하는 4명을 한 파티에 몰기보다 여러 파티에 한 명씩 나눠 넣고 나머지를 채우는 게 낫다는 의견이 많아요(답변 2).",
     "참여율이 낮은 모험단이 많아서, 매주 출석만 꾸준해도 순위가 크게 오른대요. 토요일 20:15에 꼭 들어와 주세요.",
@@ -44222,6 +44303,15 @@
     "속성이 안 맞으면 모험가로 가요 — 주인공 무기 속성이 안 맞으면 맞는 속성 모험가를 메인으로 쓰는 게 나아요.",
     "연계기를 꼭 눌러 주세요 — 연계기를 잘 쓰고 교란형 모험가를 하나 넣으면 조금 나아요. 그래도 상대 팀이 얼마나 센지에 따라 승패가 크게 갈려요.",
     "■ 지난 라운드 · 예고",
+    "(12/19 길드전 구성 · 12/12 길드원 사진) 4라운드 모두 ★16 · 실버(클리어 포인트 ×2) 권장 사냥력 15,766 / 골드(×3) 17,793 · 제한 시간 10분 · 수레 9회 미만 · 포획 금지 · 아이템 3개 이하예요.",
+    "@img:bn_35769_0",
+    "1R 리오레이아(약점 용): 폭염 — 몬스터가 분노하기 쉬워요. 무기 보너스: 파티에 쌍검 또는 활을 쓰는 모험가가 있으면 전원 대미지 +30%.",
+    "2R 리오레우스(약점 용): 폭염 — 분노하기 쉬워요. 무기 보너스: 【모험가】 랜스로 가드 카운터를 맞히면 전원 대미지 +55%(10초).",
+    "3R 융광종 리오레이아(약점 번개): 뇌우 — 받는 번개속성 대미지 +20%, 그 외 속성은 -20%. 무기 보너스: 활을 쓰는 모험가가 있으면 전원 +40%.",
+    "4R 융광종 리오레우스(약점 번개): 폭염 — 융광종화한 뒤 몬스터 공격 대미지 +20%. 무기 보너스: 쌍검 또는 활이 있으면 전원 +30%.",
+    "@img:bx_dc-19600_1",
+    "→ 1 · 3 · 4라운드가 활 보너스라 파티마다 활 1명을 꼭 넣으세요. 융광종 둘 다 번개 약점이라 번개 · 활인 루카를 미리 키워 두라는 반응이 많아요(「루카컵」). 번개 헤비 보우건(카가치)을 챙기겠다는 답도 있어요. 1 · 2라운드는 용속성(케레스 · 아케니아 · 엔쇼우)으로 가면 돼요.",
+    "2라운드 랜스 보너스는 지난주 3라운드와 같은 문구예요 — 모험가 랜스의 「가드 카운터」로만 켜진다는 답이 많았어요(아래 「지난 라운드」 참고).",
     "(12/12 게임 화면) 12/12 길드전 구성: 1R 오도가론(쌍검 · 활 +30%) · 2R 레이기에나(활 +40%) · 3R 융광종 라도발킨(랜스 가드 카운터 시 +55% · 10초) · 4R 융광종 레이기에나(대검 +40% · 불 +20%, 그 외 -20%) · 실버 15,283 / 골드 16,447.",
     "(12/12 길드전) 3라운드 무기 보너스 문구 앞에 【모험가】가 붙어 있어요(게임 화면) — 모험가 랜스의 「가드 카운터」로만 켜진다는 답이 많아요. → (12/19 길드전 후기 여럿) 【모험가】는 주인공을 뜻해요 — 아케니아로는 안 켜지고 주인공 랜스로 가드 카운터를 해야 켜졌대요. 수면 · 기절 · 오의로 눕히는 시간이 길어 가드 카운터 기회가 3~5번뿐일 거라, 랜스 대신 용 헤보 · 용 차지액스 · 케레스로 딜을 더 넣는 게 낫다는 의견도 있어요.",
     "(12/19 후기) 가드 카운터 보너스는 10초짜리라, 10초마다 가드 카운터를 바로바로 찔러 갱신해야 한대요(돌진 운영은 거의 못 해요). 스킬2로 자세를 잡고 바로 공격만 해도 켜졌다는 제보도 1건 있어요(확인 중). 주인공 가드 카운터는 반응 판정이 빡빡하다는 불만이 많으니, 이런 라운드가 또 나오면 미리 연습해 두세요.",
@@ -44239,7 +44329,7 @@
     "(11/28 제보) 12/5 모험단 격투장은 융광종 디아블로스이고, 2 · 3 · 4라운드에 해머 · 대검 · 활을 쓰면 파티원 전원 대미지 +50% 보너스가 있대요(제보 · 확인 중). 순위를 노린다면 이 무기들을 미리 챙겨 두세요."
    ],
    "images": [],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19600 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27123 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29145 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32009 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31953 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32006 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31971 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31993 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31967 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31984 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32167 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31949 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33751 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35595 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35607 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35621 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35769 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35763 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35749 · https://www.monsterhunteroutlanders.com/en/news-molten-sun-spark-of-blue-version-update-notice1225.html"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=19600 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27123 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=29145 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32009 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31953 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32006 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31971 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31993 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31967 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31984 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=32167 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=31949 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33751 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35595 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35607 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35621 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35769 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35763 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35749 · https://www.monsterhunteroutlanders.com/en/news-molten-sun-spark-of-blue-version-update-notice1225.html · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38719"
   },
   {
    "id": "dc-19627",
@@ -45655,6 +45745,7 @@
     "이 몬스터로 만드는 융광종 리오하트 방어구(커뮤니티에서는 「융광 앵화」)의 세트 효과 · 속성별 세팅은 「융광 앵화 2세트 속성별 세팅 총정리」 글로 옮겼어요.",
     "조사 여정에서 융광종 리오레이아 아종을 열었는데 방어구(앵화 · 융광종 리오하트)가 안 보이면, 한 번 잡아야 방어구 생산이 해금된다는 답이 있어요(확인 중).",
     "■ 익스트림 (11/30)",
+    "(12/20 답변 2) 익스트림 융광종 리오레이아 아종은 차지액스나 지배자 용 무기(용 헤보 등)로 쉽게 잡는다는 답이에요 — 지배자 무기가 없으면 차지액스 쪽이 무난해요.",
     "(12/19 후기) 익스트림 융광종 리오레이아 아종을 광폭화(융광화) 풀 생각은 접고 머리만 집중해서 쳤더니 깼대요 — ★16 · 7분 44초(수레 2번). 꼬리는 위아래로 계속 흔들어서 칠 각이 잘 안 나오니 안 치는 게 답이라는 답이 있어요. 지금 익스트림에서 제일 까다로운 상대로 이 녀석과 융광종 흑디아를 꼽는 반응이 많아요.",
     "@img:bn_38618_0",
     "(12/12 답변) 익스트림 솔로는 차지액스로는 벽이 느껴진다는 반응이고, 케레스로 잡았다는 답이 있어요 — 사냥력 1.7만 · 4돌 케레스에 아케니아 · 브릭스 · 프레야를 데려갔대요. 꼬리부터 잘라야 좀 편해진대요.",
@@ -45666,7 +45757,7 @@
     "bn_20915_1",
     "bn_20915_2"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20915 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25062 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27112 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27073 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27831 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28094 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28180 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33337 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33785 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33801 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33848 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33864 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33869 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35190 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35207 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35216 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35188 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35201 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35159 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35195 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35186 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35222 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35230 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35247 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35251 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35254 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35288 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35298 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35296 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35314 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35360 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35370 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35584 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35565 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35632"
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=20915 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=25062 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27112 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27073 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=27831 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28094 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=28180 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33337 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33785 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33801 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33848 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33864 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=33869 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35190 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35207 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35216 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35188 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35201 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35159 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35195 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35186 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35222 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35230 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35247 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35251 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35254 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35288 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35298 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35296 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35314 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35360 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35370 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35584 https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35565 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=35632 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38729"
   },
   {
    "id": "dc-21016",
@@ -49290,9 +49381,10 @@
     "모험가"
    ],
    "title": "SSR 유미아 · 12/25 출시 (용 · 차지액스 · 돌격형)",
-   "date": "12-19",
+   "date": "12-20",
    "lines": [
     "■ 최근 바뀐 점",
+    "(12/20) 해외 데이터에 기술 동작 · 각인 · 특성이 올라왔어요 — 오의로 검 ↔ 도끼 전환 + 병 가득, 각인은 파티 전속성 버프 → 아래 「기술 (데이터)」 · 「각인 · 특성 (데이터)」",
     "(12/19) 공식 상세: 「무언의 문」 12/25 05:00 ~ 1/22 11:59 · 상시 모집에 안 들어가요 · 체험 이벤트 보상 루타 코인 · 용식의 명석 · 투명한 호박 → 아래 「한눈에 보기」",
     "(12/18) 한국 공식 안내: 이름 「유미아」 확정 · 특별 모집 「무언의 문」 12/25~1/22 · 체험 이벤트 · 전용 동반자 베로나 → 아래 「한눈에 보기」 · 「덧입기 · 동반자」",
     "■ 한눈에 보기",
@@ -49308,14 +49400,30 @@
     "속성 용 · 무기 차지액스 · 돌격형 · SSR. 네르기간테 장비를 두른 모습이에요. 해외 데이터의 픽업 날짜(12/24 ~ 1/22)도 한국 공식(12/25 ~ 1/22)과 맞아요.",
     "@img:bn_37508_2",
     "컷신 장면 — 흰 머리에 네르기간테 가시 장비를 입고 있어요.",
-    "■ 기술 · 특성 (데이터)",
+    "■ 기술 (데이터)",
+    "(12/20) 해외 데이터 사이트(mhohub)에 기술 동작이 올라왔어요. 검 모드와 도끼 모드가 버튼마다 다른 기술을 쓰고, 오의를 쓸 때 모드가 바뀌어요. 오의 말고 따로 변형하는 공격 설명은 없어서, 오의로만 모드를 바꾸는 구조로 보여요(확인 중).",
     "오의를 빨리 쓰고, 오의 상태에서 계속 큰 대미지를 넣는 딜러래요.",
     "전투를 시작할 때 오의 게이지 80 중 40을 채운 채로 시작해요. 오의를 쓰면 33초 동안 오의 강화 상태가 돼요.",
-    "코어 패시브: 용속성 수치(%)에 비례해서 효과가 커져요, 최대 +22.5%.",
+    "평타 — 검: 4단 연속 베기, 1 · 2단째에서 모아 베기로 갈라져요. 검 모드에서 옆으로 회피한 뒤 평타를 누르면 바로 4단째 베기로 이어져요. 도끼: 3단 휘두르기, 첫 타는 앞으로 나가며 쳐요.",
+    "스킬1 — 검: 방패 가드. 타이밍을 맞추면 저스트 가드가 되고, 저스트 가드 뒤와 그냥 막은 뒤의 스킬2 파생이 달라요. 도끼: 스텝. 도끼 스킬3 가드 도중에 쓸 수 있고, 다시 스킬3 회전 공격으로 이어져요.",
+    "스킬2 — 검: 저스트 가드 뒤에 누르면 병을 장전하고 그대로 반격해요. 그냥 막은 뒤엔 빠른 장전 파생이 나가고, 바로 누르면 찌르기예요. 도끼: 찌르기, 맞으면 추가 공격이 이어져요.",
+    "스킬3 — 검: 뛰어올라 내려찍기 + 따로 터지는 병 폭발. 도끼: 가드로 시작해서 회전 도끼 공격으로 갈라지는 가드 카운터예요(스킬1 스텝 뒤에도 회전 공격으로 이어져요).",
+    "회피 — 무기를 든 채 방향 회피. 두 모드 모두 앞 · 뒤 · 옆 회피가 따로 있어요.",
+    "오의 — 검 ↔ 도끼 모드를 바꾸면서, 바뀐 모드에 필요한 병을 바로 가득 채워요. 오의 쿨타임 설정값은 30초예요(두 모드 같음). 검 병과 도끼 병을 따로 쓰는 게 특이해요.",
+    "연계기 — 지금 모드로 공격해요. 검 · 도끼 연계기가 따로 있어요.",
+    "동료 스킬 — 조작 중인 모험가나 누군가의 오의가 몬스터를 제압하면 절단 대미지로 추격해요(기본 40초마다). 강화하면 간격이 10초 줄고, 다른 강화는 유미아를 조작할 때 넘어지거나 함정에 걸린 몬스터에게 스킬3 속성 회심 대미지 +20%예요.",
+    "모션값(일부 · 물리/속성): 이동 중 검 발도 공격 50 / 100 · 검 평타 1타 10 / 100 — 속성 쪽 비중이 큰 모션이에요.",
+    "■ 각인 · 특성 (데이터)",
+    "각인 코어 패시브(Lv.50): 유미아의 용 대미지 보너스가 높을수록, 오의로 파티 전체에 거는 「전속성 대미지 버프」가 커져요. 고급 효과(Lv.80): 용 공격력도 그 버프를 키워요. 돌격형인데 파티 버프가 붙어서 「새 돌격형은 오의에 팀 대미지 증가가 붙는다」는 반응이에요.",
+    "특성(속성 특화): 용속성 특화가 켜지면 용 대미지 보너스 1%p마다 유미아 자신의 대미지가 올라요. 상한은 특성 레벨에 따라 달라요. 특성 Lv.4: 용 공격력이 기준치를 넘으면 자기 대미지 보너스가 더 붙어요.",
+    "(12/18 기준 해외 데이터) 용속성 수치(%)에 비례해서 효과가 커져요, 최대 +22.5%. 지금 데이터로는 이 수치가 위 특성(용 대미지 보너스 비례)의 상한으로 보여요(확인 중).",
+    "인연 선물(데이터): 좋아함 ×1.5 = 발광이끼 병 · 수해의 호박 · 달꽃 풍경 · 모험가의 부적끈 · 탐색 기념 배지 · 여행 기념 앨범 / 덜 좋아함 ×0.5 = 여행의 매듭끈 · 낡은 모험가용 치장품 · 고룡 토벌 장식띠 (페페 · 매들린과 같아요).",
     "■ 깨달음 · 마스터리* (데이터 수치)",
     "오의 대미지 +30% · 오의 상태 대미지 +37% · 병 폭발 대미지 +75% · 가진 병 1개당 대미지 +10%(병 관련 최대 +60%) · 카운터 · 가드 누적 효과 최대 +51%.",
     "원문이 깨달음(Insight)과 마스터리(Mastery)를 따로 적어서, 이 수치가 전부 깨달음인지 현상금 강화 같은 다른 효과인지는 확인 중이에요(답변 여럿). 「2돌 필수」라는 반응도 이 숫자 때문이에요.",
     "■ 이렇게 쓰게 될 것 같아요 (확인 중)",
+    "(12/20 데이터 기준) 지금 모드의 병이 몇 개인지 보고 콤보를 시작해요 → 병이 떨어지면 검 스킬1 저스트 가드 → 스킬2 장전 반격으로 다시 채우거나, 오의로 모드를 바꿔 병을 가득 채운 직후 다음 딜 타이밍에 몰아 써요. 체험 이벤트(1/7까지 · 깨달음 전부 열림)에서 예측하기 쉬운 공격으로 저스트 가드 타이밍부터 연습해 보래요.",
+    "커뮤니티 해석: 도끼 모드는 가드 카운터로 갈아내는 「미도리 + 헤이즈」 느낌, 검 모드는 기존 차지액스 느낌이래요. 오의를 안 쓰면 모드를 고정할 수 있어서, 융광종엔 검 · 일반 몬스터엔 도끼처럼 한 모드만 쓸 수도 있다는 말도 있어요. 제자리 가드 카운터라 슈퍼아머가 없으면 융광종 연타 · 장판에 약할 수 있다는 걱정도 있어요(출시 후 확인).",
     "차지액스 병을 모아 두고, 오의 상태에서 병 폭발 공격을 몰아넣는 구조로 보여요. 용속성 수치가 코어 패시브에 바로 걸리니 용속성 세팅이 중요해요.",
     "S1 지배자 「매드 킹*」은 얼음 · 용 머리 약점이 55로 제일 높아서 용 딜러로 기대하는 반응이 많아요 → 「S1 데이터마이닝 정리」 글.",
     "오의 위주 딜러라 오의 뒤 용 대미지를 올리는 파룡 4세트 삽화가 잘 맞을 거라는 반응이 있어요(케레스에게도 맞아요 · 12/18 · 확인 중).",
@@ -49334,7 +49442,7 @@
    "images": [
     "bn_37508_1"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37552 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37508 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37510 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37499 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37575 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37617 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37747 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37800 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37944 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37940 · https://www.monsterhunteroutlanders.com/en/news-molten-sun-spark-of-blue-version-update-notice1225.html",
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37552 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37508 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37510 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37499 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37575 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37617 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37747 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37800 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37944 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37940 · https://www.monsterhunteroutlanders.com/en/news-molten-sun-spark-of-blue-version-update-notice1225.html · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38720 · https://mhohub.com/adventurers/yumia/",
    "yt": "Efw2aVrovEg"
   },
   {
@@ -49343,9 +49451,10 @@
     "모험가"
    ],
    "title": "SSR 비트라나 · 1/22 출시 (얼음 · 랜스 · 돌격형)",
-   "date": "12-18",
+   "date": "12-20",
    "lines": [
     "■ 최근 바뀐 점",
+    "(12/20) 해외 데이터에 기술 동작 · 각인 · 특성이 올라왔어요 — 저스트 가드로 떠올라 공중에서 바람을 모아 쓰는 랜스, 회심률 비례 특성 → 아래 「기술 (데이터)」 · 「각인 · 특성 (데이터)」",
     "(12/18) 한국 공식 예고: 이름 「비트라나」 확정 · 특별 모집 「늠름한 바람의 맹세」 1/22~2/19 → 아래 「한눈에 보기」",
     "■ 한눈에 보기",
     "@img:bx_vitlana-preview_1",
@@ -49356,14 +49465,30 @@
     "속성 얼음 · 무기 랜스 · 돌격형 · SSR. 크샬다오라 장비를 두른 모습이에요. 픽업(원문)은 1/22 ~ 2/18예요.",
     "@img:bn_37508_7",
     "컷신 장면 — 붉은 머리에 크샬다오라 투구와 랜스를 들고 있어요.",
-    "■ 기술 · 특성 (데이터)",
+    "■ 기술 (데이터)",
+    "(12/20) 해외 데이터 사이트(mhohub)에 기술 동작이 올라왔어요. 땅에서 가드 · 카운터로 공중에 뜨고, 공중에서 「바람 게이지」를 모아 쓰는 공중 랜스예요. 아래 「바람」은 예전 데이터의 「폭풍 에너지*」와 같은 자원이에요.",
     "새 자원 「폭풍 에너지*」(Storm Energy)를 쓰고, 「윈드 스매시*」(Wind Smash) · 「퀸 랜딩*」(Queen Landing) 기술에서 소모해요.",
     "오의를 쓰고 나면 파티 전체 얼음속성 대미지를 크게 올려 줘요.",
-    "코어 패시브: 미도리처럼 회심률에 비례해서 효과가 커지는데, 얼음속성 쪽에 적용되는 구조래요.",
+    "평타 — 땅: 최대 3연 찌르기(높이는 대상에 맞춰 자동), 맞히면 바람이 쌓여요. 3타 뒤 스킬2로 도약해요. 공중: 스태미나를 써서 공중 찌르기, 맞히면 바람, 강화 바람 상태에선 타수가 늘어요. 찌르기 · 내려찍기 뒤 파란 원이 겹칠 때 평타를 누르면 회전 공격이 나가고 바람을 얻으며 다시 공중으로 떠요(미도리 스킬3 같은 타이밍 입력).",
+    "스킬1 — 땅: 서서 가드. 가드 시작 순간 저스트 가드면 공중으로 떠올라요. 막은 뒤 평타 → 카운터 찌르기 → 스킬2로 도약. 공중: 막으면 착지하고, 약한 공격을 막으면 공중에 그대로 남아요.",
+    "스킬2 — 땅: 스태미나를 써서 가드한 채 돌진(스틱으로 방향 조절), 이어서 평타 = 돌진 찌르기 / 스킬2 = 도약. 도약은 가드 돌진 · 십자 베기 · 평타 3타 뒤에 스킬2(스태미나 소모). 공중: 바람을 써서 앞으로 도는 회전 베기(체공 한 번에 1회) — 첫 타가 맞으면 2타가 나가고 스태미나가 회복돼요. 강화 바람이 아닐 때 첫 타가 빗나가면 착지할 때까지 공중 행동이 끝나요.",
+    "스킬3 — 땅: 십자 베기(스태미나 소모), 맞히면 바람 + 스킬2 도약 가능. 공중: 아래로 내려찍는 찌르기, 맞히면 바람, 강화 바람에선 여러 번 맞아요. 강화 바람으로 공중에 있을 때 스킬3을 꾹 누르면 바람으로 모았다가, 떼면 대상에게 내리꽂고 착지 후 올려치기까지 해요.",
+    "회피 — 땅: 뒤로 회피 후 평타 = 여러 번 찌르는 돌진, 한 번 더 평타 = 3타째 찌르기. 공중 회피는 체공 한 번에 1회예요.",
+    "오의 — 뛰어올라 앞으로 허리케인을 만들어요. 바람 게이지를 가득 채우고 강화 바람 상태가 돼요. 오의 쿨타임 설정값 30초.",
+    "연계기 — 동반자와 함께 돌며 두 돌풍을 합쳐 앞으로 나가는 토네이도. 협동 목표 부위에 맞으면 연계 단계가 올라가요.",
+    "동료 스킬 — 조작 중인 모험가나 누군가의 오의가 몬스터를 제압하면 절단 대미지로 추격(기본 40초마다). 강화하면 비트라나를 조작할 때 넘어지거나 마비된 몬스터에게 스킬3 속성 회심 대미지 +20%.",
+    "모션값(일부 · 물리/속성): 중 · 상단 찌르기 1타 29 / 29 · 3타 25 / 25 · 십자 베기 1타 40 / 40.",
+    "■ 각인 · 특성 (데이터)",
+    "각인 코어 패시브(Lv.50): 회심률이 대미지에 추가 보너스를 줘요. 고급 효과(Lv.80): 속성 회심 대미지도 추가 보너스를 줘요.",
+    "특성(속성 특화): 얼음속성 특화가 켜지면 회심률 1%p마다 비트라나 자신의 대미지가 올라요(상한은 특성 레벨에 따라). 특성 Lv.4: 속성 회심 대미지가 기준치를 넘으면 보너스가 더 붙어요 — 회심 세팅이 중요한 캐릭터예요.",
+    "(12/18 기준 해외 데이터) 미도리처럼 회심률에 비례해서 효과가 커지는데, 얼음속성 쪽에 적용되는 구조래요.",
+    "인연 선물(데이터): 좋아함 ×1.5 = 희귀 송이버섯 · 특상 블랙 캐비어 · 두툼한 용의 꼬리 · 모험가의 부적끈 · 탐색 기념 배지 · 여행 기념 앨범 / 덜 좋아함 ×0.5 = 변방의 시집 · 화톳불 화보 · 코르네 마을 악보집.",
     "■ 깨달음 · 마스터리* (데이터 수치)",
     "오의 뒤 파티 전체 얼음속성 대미지 +66%(15초) · 퀸 랜딩* 대미지 +75% · 윈드 스매시* 대미지 +50% · 윈드 스매시* 명중 시 얼음속성 수치 +25%(40초).",
     "66%는 너무 커서 깨달음이 아니라 현상금 강화 같은 다른 효과일 수 있다는 답도 있어요(확인 중).",
     "■ 이렇게 쓰게 될 것 같아요 (확인 중)",
+    "(12/20 데이터 기준) 땅에서 스킬1 저스트 가드(또는 평타 3타 · 십자 베기 뒤 스킬2)로 떠오름 → 공중 평타 · 스킬3 내려찍기로 바람을 모음 → 스킬2 회전 베기로 바람을 써요(첫 타를 꼭 맞히기). 공중 회피 · 회전 베기는 체공 한 번에 1회라, 쓰고 나면 스킬3으로 내려와 다시 떠요. 오의로 강화 바람을 켠 동안엔 「떠오르기 → 스킬3 내려찍기」를 반복하고, 스킬3 꾹 누르기로 큰 강하 공격을 넣는 흐름으로 보여요.",
+    "커뮤니티 해석: 「내려오지 말고 공중에서 놀라」는 캐릭터래요. 체공 · 강하 동작이 느려 보여서, 슈퍼아머가 없다면 저스트 가드로 빨리 떠오르는 게 관건일 거라는 반응이에요(출시 후 확인).",
     "딜러이면서 얼음 파티 전체 버프를 거는 역할이라, 얼음 파티(스티리아 등)에 잘 맞을 것 같다는 반응이에요. 랜스 기술 모션은 아직 안 나왔어요.",
     "S1 지배자 「매드 킹*」이 얼음 · 용 약점이라 얼음 딜러 자리도 기대돼요 → 「S1 데이터마이닝 정리」 글.",
     "■ 덧입기 · 동반자",
@@ -49375,7 +49500,7 @@
    "images": [
     "bn_37508_5"
    ],
-   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37552 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37508 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37510 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37499 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37575 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37944",
+   "src": "https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37552 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37508 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37510 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37499 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37575 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=37944 · https://gall.dcinside.com/mgallery/board/view/?id=mhmobile&no=38733 · https://mhohub.com/adventurers/vitrana/",
    "yt": "Efw2aVrovEg"
   },
   {
@@ -56150,13 +56275,13 @@
   "src": "gamewith 한국어판 방어구·스킬 목록 · 융광종 라도발킨·레이기에나 방어구는 mhohub(클라이언트 데이터) 11/23 · 융광종 리오하트(Ⅳ)·디아네로 머리·팔·허리는 mhohub + 인게임 스크린숏 11/24"
  },
  "gwar": {
-  "date": "2026-12-19",
-  "asof": "12/19(토)",
-  "src": "게임 화면 「도전 상세」 (12/12 길드원 제보)",
+  "date": "2026-12-26",
+  "asof": "12/26(토)",
+  "src": "게임 화면 「도전 상세」 (12/20 제보)",
   "rounds": [
    {
     "n": 1,
-    "mon": "리오레이아",
+    "mon": "라도발킨",
     "star": 16,
     "weak": "용",
     "env": [
@@ -56166,14 +56291,30 @@
      ]
     ],
     "w": [
-     "쌍검",
-     "활"
+     "쌍검"
     ],
-    "wt": "파티에 쌍검 또는 활을 쓰는 모험가가 있으면 멤버 전원 주는 대미지 +30%"
+    "wt": "파티에 쌍검을 쓰는 모험가가 있으면 멤버 전원 주는 대미지 +40%"
    },
    {
     "n": 2,
-    "mon": "리오레우스",
+    "mon": "리오레이아 아종",
+    "star": 16,
+    "weak": "용",
+    "env": [
+     [
+      "폭염",
+      "몬스터가 분노 상태가 되기 쉬워져요"
+     ]
+    ],
+    "w": [
+     "대검",
+     "랜스"
+    ],
+    "wt": "멤버 중 대검 또는 랜스를 쓰는 모험가가 있으면 멤버 전원 주는 대미지 +30%"
+   },
+   {
+    "n": 3,
+    "mon": "융광종 라도발킨",
     "star": 16,
     "weak": "용",
     "env": [
@@ -56188,26 +56329,10 @@
     "wt": "【모험가】 랜스로 가드 카운터를 맞히면 멤버 전원 주는 대미지 +55% (10초)"
    },
    {
-    "n": 3,
-    "mon": "융광종 리오레이아",
-    "star": 16,
-    "weak": "번개",
-    "env": [
-     [
-      "뇌우",
-      "몬스터가 받는 번개속성 대미지 +20%, 그 외 속성은 -20%"
-     ]
-    ],
-    "w": [
-     "활"
-    ],
-    "wt": "멤버 중 활을 쓰는 모험가가 있으면 멤버 전원 주는 대미지 +40%"
-   },
-   {
     "n": 4,
-    "mon": "융광종 리오레우스",
+    "mon": "융광종 리오레이아 아종",
     "star": 16,
-    "weak": "번개",
+    "weak": "용",
     "env": [
      [
       "폭염",
@@ -56236,7 +56361,7 @@
    [
     "골드",
     "클리어 포인트 ×3",
-    "17,793"
+    "18,033"
    ]
   ],
   "used": [
