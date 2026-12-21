@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<script>try{var _q=location.search;if(/[?&]skin=dc\b/.test(_q))localStorage.setItem('mho-skin','dc');if(/[?&]skin=(off|old)\b/.test(_q))localStorage.removeItem('mho-skin');if(localStorage.getItem('mho-skin')==='dc')document.documentElement.classList.add('dc');}catch(e){}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>직장인수렵단 공략집</title>
@@ -1537,64 +1536,6 @@ header .brand,header .upd{grid-column:1}
 .hgc .hgbar{grid-column:1/-1;height:6px}
 .hgc>.cat:last-child,.hgc .hgt{grid-column:1/-1;font-size:12px;-webkit-line-clamp:1!important}
 #hgb .hgm{font-size:12.5px;color:#f6ead2;opacity:.92;line-height:1.35;max-width:260px;margin-top:2px}@media (max-width:900px){#hgb .hgm{max-width:none}}
-
-/* ===== 게시판(디시) 모양 스킨: ?skin=dc 로 켜고 ?skin=off 로 꺼요 ===== */
-.bth,.bup,.bcc,.dconly{display:none}
-html.dc{--bg:#efeae0;--panel:#fff;--line:#d9cfbb;--accent-soft:#f6eee0}
-html.dc body{background:var(--bg)!important;background-image:none!important}
-html.dc .dconly{display:inline-block}
-html.dc header{border-radius:0!important;box-shadow:none!important;outline:0!important;border:0!important;border-bottom:3px solid var(--gold2)!important;margin:0!important;padding:12px 18px!important;background:#3a2616!important}
-html.dc header::before,html.dc header::after{display:none!important}
-html.dc header .brand{font-size:24px!important;margin:0!important}
-html.dc header .upd{font-size:12px!important;opacity:.85}
-html.dc #skinoff{font:inherit;font-size:11.5px;font-weight:700;padding:2px 8px;margin-left:6px;border-radius:3px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.2);color:#f3e6cf;cursor:pointer;vertical-align:1px}
-html.dc .gsrch{margin:0!important;padding:10px 0!important}
-html.dc .gsrch input{border-radius:3px!important;box-shadow:none!important}
-html.dc nav.tabs{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;gap:0!important;margin:0 0 14px!important;padding:0!important;background:#5a3b20!important;border:0!important;border-radius:0!important;grid-template-columns:none!important;scrollbar-width:none;position:sticky!important;top:0;z-index:7}
-html.dc nav.tabs::-webkit-scrollbar{display:none}
-html.dc nav.tabs .tg,html.dc nav.tabs .tgb{display:contents!important}
-html.dc nav.tabs button.tab .tl,html.dc nav.tabs button.tab .ti{display:inline!important;font-size:inherit!important;margin:0!important}
-html.dc nav.tabs button.tab{display:inline-flex!important;flex-direction:row!important;align-items:center!important}
-html.dc nav.tabs .tgl{display:none!important}
-html.dc nav.tabs button.tab{border:0!important;border-radius:0!important;background:none!important;color:#f3e6cf!important;box-shadow:none!important;padding:11px 13px!important;font-size:14.5px!important;font-weight:700!important;flex:none!important;gap:5px!important;min-height:0!important;width:auto!important}
-html.dc nav.tabs button.tab:hover{background:rgba(255,255,255,.08)!important}
-html.dc nav.tabs button.tab[aria-pressed="true"]{background:var(--bg)!important;color:#3a2616!important}
-html.dc nav.subnav{border-radius:0!important;box-shadow:none!important}
-html.dc .box,html.dc section.box{border-radius:2px!important;box-shadow:none!important;outline:0!important}
-html.dc .wrap :is(section,article,details,aside,figure,div,button,a,label,input,select,textarea,ol,ul,li,table):not(.ph):not(.ph *):not(.blike):not(#totop):not(#navpill):not(#navpill *):not(.gci):not(.gpk):not(.gbon){border-radius:4px!important;box-shadow:none!important}
-html.dc .box::before,html.dc .box::after{display:none!important}
-html.dc .chip,html.dc button.chip{border-radius:3px!important;box-shadow:none!important}
-html.dc button.pri,html.dc .pri{border-radius:3px!important;box-shadow:none!important}
-html.dc h2.sec{border-bottom:2px solid #3a2616;padding-bottom:6px}
-/* 게시판 목록 */
-html.dc .board{border-top:2px solid #3a2616!important;padding-top:12px!important}
-html.dc .board .bsearch{border-radius:3px!important}
-html.dc .board .blist li{border-top:1px solid var(--line)}
-html.dc .board .blist li.bth{display:grid;grid-template-columns:52px 96px minmax(0,1fr) 56px 44px;gap:10px;padding:8px;font-size:13px;font-weight:700;color:var(--muted);background:var(--accent-soft);border-top:1px solid #3a2616;text-align:center}
-html.dc .board .blist li.bth span:nth-child(3){text-align:left}
-html.dc .brow{border-radius:0!important;padding:8px!important;grid-template-columns:52px 96px minmax(0,1fr) 56px 44px!important}
-html.dc .brow:hover{background:var(--accent-soft)!important}
-html.dc .brow .bcat{background:none!important;color:var(--muted)!important;font-weight:500!important;padding:0!important;border:0!important;text-align:center;font-size:13px!important}
-html.dc .brow .bt b{font-weight:500!important}
-html.dc .brow .bt small{display:none}
-html.dc .bcc{display:inline;font-style:normal;color:var(--accent);font-weight:800;margin-left:4px;font-size:13px}
-html.dc .bup{display:block;text-align:center;font-size:13px;color:var(--muted)}
-html.dc .bdt{text-align:center!important;font-size:13px}
-html.dc .jpg button{border-radius:2px!important}
-/* 글 보기 */
-html.dc .bpost{border-top:2px solid #3a2616!important}
-html.dc .bpost .btitle{border-bottom:1px solid var(--line);padding-bottom:10px}
-html.dc .blike{border-radius:50%!important;width:88px;height:88px;display:inline-grid!important;place-items:center;border:2px solid var(--accent)!important;background:var(--panel)!important;color:var(--accent)!important;font-weight:800}
-@media(max-width:700px){
- html.dc header{padding:10px 12px!important}
- html.dc nav.tabs button.tab{padding:10px 11px!important;font-size:14px!important}
- html.dc .board .blist li.bth{display:none}
- html.dc .brow{grid-template-columns:minmax(0,1fr) auto!important;grid-template-areas:"t t" "c d"!important;row-gap:3px!important}
- html.dc .brow .bt{grid-area:t}
- html.dc .brow .bcat{grid-area:c;text-align:left;font-size:12px!important}
- html.dc .brow .bdt{grid-area:d;font-size:12px}
- html.dc .brow .bup{display:none}
-}
 </style>
 </head>
 <body>
@@ -1604,7 +1545,7 @@ html.dc .blike{border-radius:50%!important;width:88px;height:88px;display:inline
   <h1 class="brand" id="brand" role="link" tabindex="0" title="홈으로"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-28 32 32)"><rect x="40" y="27" width="16" height="10" rx="3" fill="#f3ead7" stroke="#3a2a1a" stroke-width="2.5"/><circle cx="56" cy="27" r="5" fill="#f3ead7" stroke="#3a2a1a" stroke-width="2.5"/><circle cx="56" cy="37" r="5" fill="#f3ead7" stroke="#3a2a1a" stroke-width="2.5"/><rect x="51" y="28" width="7" height="8" fill="#f3ead7"/><ellipse cx="26" cy="32" rx="20" ry="17" fill="#c8542b" stroke="#3a2a1a" stroke-width="2.5"/><ellipse cx="22" cy="26" rx="10" ry="6" fill="#e07a45" opacity=".8"/></g><circle cx="20" cy="33" r="2.6" fill="#3a2a1a"/><circle cx="31" cy="29" r="2.6" fill="#3a2a1a"/><path d="M22 39q4 4 9-1" stroke="#3a2a1a" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="16" cy="38" r="2.6" fill="#ff9aa2" opacity=".8"/><circle cx="36" cy="33" r="2.6" fill="#ff9aa2" opacity=".8"/><path d="M27 47l-4 3 4 10 4-10z" fill="#2a6fb5" stroke="#3a2a1a" stroke-width="2" stroke-linejoin="round"/><path d="M24 46h6l-3 3z" fill="#2a6fb5" stroke="#3a2a1a" stroke-width="2" stroke-linejoin="round"/></svg><span>직장인수렵단 <em>공략집</em></span></h1>
   <button type="button" id="hsrch" aria-label="사이트 검색 열기">🔍</button>
   <div id="hgb"></div>
-  <p class="upd">몬스터헌터 아웃랜더스 모험단 공략 도감 · game8·GameWith·커뮤니티 공략 기준 · <span class="updd">2026.12.21 업데이트</span> <button type="button" id="skinoff" class="dconly" onclick="try{localStorage.removeItem('mho-skin')}catch(e){};document.documentElement.classList.remove('dc')">원래 모양으로 보기</button></p>
+  <p class="upd">몬스터헌터 아웃랜더스 모험단 공략 도감 · game8·GameWith·커뮤니티 공략 기준 · <span class="updd">2026.12.21 업데이트</span></p>
 </header>
 <div class="gsrch" role="search"><input id="gq" type="search" placeholder="🔍 사이트 검색 (고추, 레이기에나, 위협…)" aria-label="사이트 전체 검색" autocomplete="off"><div id="gqr" hidden></div></div>
 <nav class="tabs" id="g" aria-label="탭"></nav>
@@ -3229,7 +3170,7 @@ function renderBoard(G,mine){
   const rows=all.filter(x=>(BCAT==='전체'||x.cat===BCAT)&&(BCAT!=='무기·세팅'||BW==='전체'||bwOf(x)===BW)&&(!q||(x.title+' '+x.sub+' '+(x.post?x.post.lines.join(' '):'')+' '+(x.sec?x.sec.els.map(e=>e.textContent).join(' '):'')).toLowerCase().includes(q)));
   const cnt=c=>c==='전체'?all.length:all.filter(x=>x.cat===c).length;const np=Math.max(1,Math.ceil(rows.length/BPP));BPG=Math.min(Math.max(1,BPG),np);
   G.innerHTML=`<section class="box full board"><div class="bhead"><div class="bhrow"><h3>📋 공략 게시판 <small class="cat">${all.length}개 글</small></h3><button type="button" class="pri" id="bwrite">✏️ 공략 글쓰기</button></div><label class="bsearch"><span aria-hidden="true">🔍</span><input id="bq" type="search" placeholder="키워드로 찾기 (예: 해머, 크샬, 경목, 쿠폰)" value="${esc(BQ)}" autocomplete="off"></label>${BQ?`<p class="cat" style="margin:0">"${esc(BQ)}" 검색 결과 ${rows.length}개</p>`:''}<div class="bcats">${BCATS.filter(c=>cnt(c)).map(c=>`<button type="button" class="chip" data-c="${esc(c)}" aria-pressed="${c===BCAT}">${esc(c)} <small>${cnt(c)}</small></button>`).join('')}</div>${BCAT==='무기·세팅'?(()=>{const ws=all.filter(x=>x.cat==='무기·세팅');const wc=w=>w==='전체'?ws.length:ws.filter(x=>bwOf(x)===w).length;return `<div class="bcats bwts"><span class="cat">무기별</span>${['전체',...BWT.map(x=>x[0]),'여러 무기','공통'].filter(w=>wc(w)).map(w=>`<button type="button" class="chip" data-w="${esc(w)}" aria-pressed="${w===BW}">${esc(w)} <small>${wc(w)}</small></button>`).join('')}</div>`;})():''}</div>
-  <ol class="blist"><li class="bth" aria-hidden="true"><span>번호</span><span>말머리</span><span>제목</span><span>날짜</span><span>추천</span></li>${rows.slice((BPG-1)*BPP,BPG*BPP).map((x,j)=>{const i=(BPG-1)*BPP+j;const uc=(UB.counts||{})[x.id]||[0,0];return `<li><button type="button" class="brow" data-id="${esc(x.id)}"><span class="bno">${rows.length-i}</span><span class="bcat">${esc(x.cat)}</span><span class="bt"><b>${x.post&&(x.post.video||x.post.yt)?'<i class="bic" title="영상">🎬</i>':''}${(x.post&&((x.post.images||[]).length||(x.post.uimgs||[]).length||(x.post.lines||[]).some(l=>l.startsWith('@img:'))))||(x.sec&&x.sec.els.some(e=>e.querySelector&&e.querySelector('figure.shot,.shots img')))?'<i class="bic" title="사진">📷</i>':''}${esc(tsplit(x.title.replace(/^🎬\s*/,''))[0])}${x.post&&recheckOf(x.post)?' <small class="rchk" title="패치 뒤 다시 확인 필요">⚠️ 재확인</small>':''}${uc[1]?`<i class="bcc">[${uc[1]}]</i>`:''}${x.user?' <small class="bnew">유저 글</small>':''}${x.user&&x.user.hid?' <small class="bnew">숨김</small>':''}</b>${(()=>{const s2=[tsplit(x.title.replace(/^🎬\s*/,''))[1],x.sub].filter(Boolean).join(' · ');return s2?`<small>${esc(s2)}</small>`:'';})()}</span><span class="bdt">${x.date?esc(x.date.replace('-','/')):'정리글'}</span><span class="bup">${uc[0]||0}</span></button></li>`;}).join('')||'<li class="empty">조건에 맞는 글이 없어요.</li>'}</ol>${np>1?`<nav class="jpg" aria-label="게시판 페이지">${Array.from({length:np},(_,i)=>`<button type="button" data-bp="${i+1}"${i+1===BPG?' aria-current="page"':''}>${i+1}</button>`).join('')}</nav>`:''}</section>`;
+  <ol class="blist">${rows.slice((BPG-1)*BPP,BPG*BPP).map((x,j)=>{const i=(BPG-1)*BPP+j;return `<li><button type="button" class="brow" data-id="${esc(x.id)}"><span class="bno">${rows.length-i}</span><span class="bcat">${esc(x.cat)}</span><span class="bt"><b>${x.post&&(x.post.video||x.post.yt)?'<i class="bic" title="영상">🎬</i>':''}${(x.post&&((x.post.images||[]).length||(x.post.uimgs||[]).length||(x.post.lines||[]).some(l=>l.startsWith('@img:'))))||(x.sec&&x.sec.els.some(e=>e.querySelector&&e.querySelector('figure.shot,.shots img')))?'<i class="bic" title="사진">📷</i>':''}${esc(tsplit(x.title.replace(/^🎬\s*/,''))[0])}${x.post&&recheckOf(x.post)?' <small class="rchk" title="패치 뒤 다시 확인 필요">⚠️ 재확인</small>':''}${x.user?' <small class="bnew">유저 글</small>':''}${x.user&&x.user.hid?' <small class="bnew">숨김</small>':''}</b>${(()=>{const s2=[tsplit(x.title.replace(/^🎬\s*/,''))[1],x.sub].filter(Boolean).join(' · ');return s2?`<small>${esc(s2)}</small>`:'';})()}</span><span class="bdt">${x.date?esc(x.date.replace('-','/')):'정리글'}</span></button></li>`;}).join('')||'<li class="empty">조건에 맞는 글이 없어요.</li>'}</ol>${np>1?`<nav class="jpg" aria-label="게시판 페이지">${Array.from({length:np},(_,i)=>`<button type="button" data-bp="${i+1}"${i+1===BPG?' aria-current="page"':''}>${i+1}</button>`).join('')}</nav>`:''}</section>`;
   G.querySelectorAll('[data-bp]').forEach(b=>b.onclick=()=>{BPG=+b.dataset.bp;render();G.querySelector('.board').scrollIntoView({block:'start'});});
   G.querySelectorAll('.bcats [data-c]').forEach(b=>b.onclick=()=>{BCAT=b.dataset.c;BW='전체';BPG=1;render();});G.querySelectorAll('.bwts [data-w]').forEach(b=>b.onclick=()=>{BW=b.dataset.w;BPG=1;render();});
   const bq=G.querySelector('#bq');if(bq){let tm;bq.oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>{BQ=bq.value;BPG=1;const pos=bq.selectionStart;render();const n=document.getElementById('bq');if(n){n.focus();try{n.setSelectionRange(pos,pos);}catch(_){}}},180);};}
