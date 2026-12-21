@@ -7,6 +7,7 @@ import { createHash, b64bytes } from "../_lib/hash.js";
 const ADMIN_HASH = "af7f1a19a732de19eaae3eff4946ddad736ab5d5f64fdb7a965212a11972e1da";
 const MAX_POLLS = 100, MAX_OPTS = 20, MAX_ROSTER = 300, KEEP_ATT = 26, MAX_PARTIES = 40;
 const ROLES = ["atk", "dis", "sup", "dps", "any"]; // 돌격형 · 교란형 · 지원형 (dps·any는 예전 값)
+const BADGES = ["전설의 명장 1", "전설의 명장 2", "전설의 명장 3", "전설의 명장 4", "전승의 여행자 1", "전승의 여행자 2", "전승의 여행자 3", "전승의 여행자 4", "산맥을 넘는 폭풍 1~10", "산맥을 넘는 폭풍 11~20", "산맥을 넘는 폭풍 21~"];
 const WEAPONS = ["대검", "태도", "쌍검", "랜스", "해머", "헤비보우건", "활", "차지액스"];
 const PW = [0, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2]; // 사냥력(만) 구간: 0 = 1.5만 미만(파티 배치 안 함), 2.2 = 2.2만 이상
 const MAX_CM = 60;
@@ -279,7 +280,8 @@ export async function onRequest({ request: req, env }) {
       // 주인공 무기-속성 조합 [[무기, 속성], ...]
       const hs = [];
       (Array.isArray(b.hs) ? b.hs : []).slice(0, 16).forEach((x) => { if (!Array.isArray(x)) return; const w = clip(x[0], 10), e = clip(x[1], 4); if (WEAPONS.includes(w) && ELEMS.includes(e) && !hs.some((y) => y[0] === w && y[1] === e)) hs.push([w, e]); });
-      team.prof[m.id] = { pw, ch, cp, hw, he, hs, at: Date.now() };
+      const bd = BADGES.includes(clip(b.bd, 20)) ? clip(b.bd, 20) : "";
+      team.prof[m.id] = { pw, ch, cp, hw, he, hs, ...(bd ? { bd } : {}), at: Date.now() };
     }
     team.at = Date.now();
     await store.setJSON("team", team);
