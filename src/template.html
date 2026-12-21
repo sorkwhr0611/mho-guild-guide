@@ -1536,6 +1536,31 @@ header .brand,header .upd{grid-column:1}
 .hgc .hgbar{grid-column:1/-1;height:6px}
 .hgc>.cat:last-child,.hgc .hgt{grid-column:1/-1;font-size:12px;-webkit-line-clamp:1!important}
 #hgb .hgm{font-size:12.5px;color:#f6ead2;opacity:.92;line-height:1.35;max-width:260px;margin-top:2px}@media (max-width:900px){#hgb .hgm{max-width:none}}
+
+/* 공략 글 읽기 편하게 */
+.bbody{display:grid;gap:12px;max-width:760px}
+.bbody .blines{gap:11px;font-size:16px;line-height:1.72;padding-left:18px;margin:0}
+.bbody .blines li::marker{color:var(--line)}
+.bbody .bld{color:var(--ink);font-weight:800}
+.bmk{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;font-size:11.5px;font-weight:700;line-height:1.5;color:var(--muted);background:var(--accent-soft);border-radius:999px;padding:0 7px;margin:0 3px;vertical-align:1px;white-space:nowrap}
+.bmk2{color:var(--muted);font-size:.92em}
+.brecent{border:1.5px solid var(--accent);border-radius:12px;background:var(--accent-soft);padding:12px 14px}
+.brecent h3{margin:0 0 6px;font-size:15px;color:var(--accent)}
+.brecent ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:14.5px;line-height:1.6}
+.brecent .bmk{background:var(--panel)}
+.bgo{font:inherit;font-size:12.5px;font-weight:800;color:var(--accent);background:none;border:0;padding:0 2px;cursor:pointer;white-space:nowrap}
+details.bsec{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:0 14px;scroll-margin-top:70px}
+details.bsec>summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:13px 0;font-weight:800;font-size:17px;color:var(--accent)}
+details.bsec>summary::-webkit-details-marker{display:none}
+details.bsec>summary::after{content:'펼치기 ▾';margin-left:auto;font-size:12.5px;color:var(--muted);font-weight:700;white-space:nowrap}
+details.bsec[open]>summary::after{content:'접기 ▴'}
+details.bsec>summary small{font-weight:600;font-size:12.5px;white-space:nowrap}
+details.bsec[open]>summary{border-bottom:1px solid var(--line);margin-bottom:12px}
+details.bsec>.blines{padding-bottom:14px}
+.bidx{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 10px}
+.bidx .chip{font-size:13px}
+.bexp{display:flex;gap:8px;justify-content:flex-end;margin:-4px 0 8px}
+@media(max-width:600px){.bbody .blines{font-size:15.5px}details.bsec{padding:0 12px}details.bsec>summary{font-size:16px}}
 </style>
 </head>
 <body>
@@ -3156,13 +3181,36 @@ function renderWrite(G){const nick=gGet(GNICK,'');let imgs=[];
   $('bwgo').onclick=async()=>{const b=$('bwgo');b.disabled=true;$('bwmsg').textContent='올리는 중…';
     try{const j=await ubApi({action:'create',nick:$('bwn').value,cat:$('bwc').value,title:$('bwt').value,body:$('bwb').value,yt:$('bwy').value,images:imgs});gSet(GNICK,$('bwn').value.trim());UB.posts.unshift(j.post);GP='u-'+j.post.id;render();window.scrollTo({top:0});navPush();}
     catch(e){$('bwmsg').textContent=UBERR[e.code]||'등록이 안 됐어요. 잠시 뒤 다시 해 주세요.';b.disabled=false;}};}
+/* 공략 글 본문: ■ 소제목마다 접고 펴기 · 줄 앞부분 굵게 · (제보)(답변) 같은 표시는 작게 */
+const BMK=/\((?:[0-9]{1,2}\/[0-9]{1,2}[^()]{0,30}|[^()]{0,24}(?:제보|답변|확인 중|게임 화면|후기|공식|작성자|실측|훈련장|정보 글|개념글|해외|시뮬)[^()]{0,20})\)/g;
+function bLine(l){let h=itemIc(l);
+  h=h.replace(BMK,m=>m.length<=16?`<span class="bmk">${m.slice(1,-1)}</span>`:`<span class="bmk2">${m}</span>`);
+  const m0=/^<span class="bmk">[^<]*<\/span>\s*/.exec(h);const lead0=m0?m0[0].length:0;const t=h.slice(lead0);
+  const cut=(sep,max)=>{const i=t.indexOf(sep);return i>1&&i<=max&&!t.slice(0,i).includes('<')?i:-1;};
+  let i=cut(' — ',64),sl=3;if(i<0){i=cut(': ',30);sl=1;if(i>=0&&/\d$/.test(t.slice(0,i)))i=-1;}
+  if(i>=0)h=h.slice(0,lead0)+`<b class="bld">${t.slice(0,i)}</b>`+(sl===3?' — ':': ')+t.slice(i+sl+(sl===3?0:1));
+  return h;}
+function bBody(b){const L=b.lines||[];const secs=[];let cur={h:'',items:[]};secs.push(cur);
+  L.forEach(l=>{if(l.startsWith('■ ')){cur={h:l.slice(2).trim(),items:[]};secs.push(cur);}else cur.items.push(l);});
+  const S=secs.filter(x=>x.h||x.items.length);const named=S.filter(x=>x.h);const big=L.length>24&&named.length>=3;
+  const img=l=>SHOT[l.slice(5)]?`<li class="bimg"><figure class="shot" data-f="${esc(l.slice(5))}"><img src="${SHOT[l.slice(5)]}" alt="${esc(b.title)}" loading="lazy"></figure></li>`:'';
+  const li=l=>l.startsWith('@img:')?img(l):`<li>${bLine(l)}</li>`;
+  const sid=k=>'bs-'+k;let firstOpen=true;
+  const idx=big?`<nav class="bidx" aria-label="이 글 목차">${S.map((x,k)=>x.h&&!/^최근/.test(x.h)?`<button type="button" class="chip" data-bsec="${k}">${esc(tsplit(x.h)[0].replace(/\s*\(.*$/,''))}</button>`:'').join('')}</nav>`:'';
+  const body=S.map((x,k)=>{if(!x.h)return `<ul class="blines">${x.items.map(li).join('')}</ul>`;
+    if(/^최근/.test(x.h))return `<section class="brecent" id="${sid(k)}"><h3>🆕 ${esc(x.h)}</h3><ul>${x.items.map(l=>{const m=/^(.*?)\s*→\s*아래\s*(.+)$/.exec(l);if(!m)return `<li>${bLine(l)}</li>`;const tg=S.findIndex(y=>y.h&&m[2].includes(y.h.replace(/\s*\(.*$/,'').split(' · ')[0]));return `<li>${bLine(m[1])}${tg>0?` <button type="button" class="bgo" data-bsec="${tg}">보기 ›</button>`:''}</li>`;}).join('')}</ul></section>`;
+    const open=!big||firstOpen;firstOpen=false;const n=x.items.filter(l=>!l.startsWith('@img:')).length,ni=x.items.length-n;
+    return `<details class="bsec" id="${sid(k)}"${open?' open':''}><summary><span class="bsh">${esc(x.h)}</span><small class="cat">${n}줄${ni?` · 사진 ${ni}`:''}</small></summary><ul class="blines">${x.items.map(li).join('')}</ul></details>`;}).join('');
+  return `${idx}${big?`<div class="bexp"><button type="button" class="cgo" data-bexp="1">모두 펼치기</button><button type="button" class="cgo" data-bexp="0">모두 접기</button></div>`:''}<div class="bbody">${body}</div>`;}
+document.addEventListener('click',e=>{const g=e.target.closest('[data-bsec]');if(g){const el=document.getElementById('bs-'+g.dataset.bsec);if(el){if(el.tagName==='DETAILS')el.open=true;el.scrollIntoView({behavior:'smooth',block:'start'});}return;}
+  const x=e.target.closest('[data-bexp]');if(x){document.querySelectorAll('.bbody details.bsec').forEach(d=>d.open=x.dataset.bexp==='1');}});
 function renderBoard(G,mine){
   ubLoad();
   if(GP==='write'){renderWrite(G);return;}
   const all=boardList(mine);
   const it=GP&&all.find(x=>x.id===GP);
   if(it&&it.sec){G.insertAdjacentHTML('beforeend',bBack());it.sec.els.forEach(el=>G.appendChild(el));bindBack();return;}
-  if(it&&it.post){const b=it.post;G.innerHTML=`${bBack()}<article class="box full bpost"><div class="bmeta"><span class="bcat">${esc(b.cat)}</span>${b.date?`<span class="cat">${esc(b.date.replace('-','/'))} 확인</span>`:''}${recheckOf(b)?`<span class="rchk">⚠️ ${esc(recheckOf(b))} 뒤 다시 확인 필요</span>`:''}${!b.uid&&/^[a-z0-9_-]+$/i.test(b.id)?`<button type="button" class="cgo bshare" data-share="${esc(b.id)}">🔗 링크 복사</button>`:''}</div><h2 class="btitle">${(()=>{const [m,s2]=tsplit(b.title);return esc(m)+(s2?`<small class="btsub">${esc(s2)}</small>`:'');})()}</h2>${b.nick?`<p class="cat bnick">✍️ ${esc(b.nick)}</p>`:''}<ul class="blines">${b.lines.map(l=>l.startsWith('■ ')?`<li class="bh">${esc(l.slice(2))}</li>`:l.startsWith('@img:')?(SHOT[l.slice(5)]?`<li class="bimg"><figure class="shot" data-f="${esc(l.slice(5))}"><img src="${SHOT[l.slice(5)]}" alt="${esc(b.title)}" loading="lazy"></figure></li>`:''):`<li>${itemIc(l)}</li>`).join('')}</ul>${(b.images||[]).length?`<div class="shots in" style="border:0;padding:0">${b.images.map(k=>SHOT[k]?`<figure class="shot" data-f="${k}"><img src="${SHOT[k]}" alt="${esc(b.title)}" loading="lazy"></figure>`:'').join('')}</div>`:''}${(b.uimgs||[]).length?`<div class="shots in" style="border:0;padding:0">${b.uimgs.map(u=>`<figure class="shot"><img src="${u}" alt="${esc(b.title)}" loading="lazy"></figure>`).join('')}</div>`:''}${b.yt?`<div class="bvid"><iframe src="https://www.youtube-nocookie.com/embed/${esc(b.yt)}" title="${esc(b.title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`:''}${b.video==='dc'?`<a class="bvlink" href="${esc(b.src)}" target="_blank" rel="noopener">🎬 영상으로 보기 (원문)</a>`:''}${b.src?`<a class="cat bsrc" href="${esc(b.src)}" target="_blank" rel="noopener">원문 보기 ›</a>`:''}${b.uid&&(UB.admin||admKey())?`<div class="gtbar"><span style="flex:1"></span><button type="button" id="bdel">🗑 글 삭제 (길마)</button></div>`:''}</article><div class="full bback bback2"><button type="button" class="cgo" data-bk2>← 공략 목록</button>${(()=>{const L=boardList([]).filter(x=>x.post&&!x.user);const ix=L.findIndex(x=>x.id===b.id);const nx=ix>=0?L[ix+1]:null;return nx?`<button type="button" class="cgo" data-post="${esc(nx.id)}">다음 글: ${esc(nx.title.slice(0,24))}${nx.title.length>24?'…':''} ›</button>`:'';})()}</div>`;bindBack();{const b2=G.querySelector('[data-bk2]');if(b2)b2.onclick=()=>{GP=null;render();window.scrollTo({top:0});navPush();};}
+  if(it&&it.post){const b=it.post;G.innerHTML=`${bBack()}<article class="box full bpost"><div class="bmeta"><span class="bcat">${esc(b.cat)}</span>${b.date?`<span class="cat">${esc(b.date.replace('-','/'))} 확인</span>`:''}${recheckOf(b)?`<span class="rchk">⚠️ ${esc(recheckOf(b))} 뒤 다시 확인 필요</span>`:''}${!b.uid&&/^[a-z0-9_-]+$/i.test(b.id)?`<button type="button" class="cgo bshare" data-share="${esc(b.id)}">🔗 링크 복사</button>`:''}</div><h2 class="btitle">${(()=>{const [m,s2]=tsplit(b.title);return esc(m)+(s2?`<small class="btsub">${esc(s2)}</small>`:'');})()}</h2>${b.nick?`<p class="cat bnick">✍️ ${esc(b.nick)}</p>`:''}${bBody(b)}${(b.images||[]).length?`<div class="shots in" style="border:0;padding:0">${b.images.map(k=>SHOT[k]?`<figure class="shot" data-f="${k}"><img src="${SHOT[k]}" alt="${esc(b.title)}" loading="lazy"></figure>`:'').join('')}</div>`:''}${(b.uimgs||[]).length?`<div class="shots in" style="border:0;padding:0">${b.uimgs.map(u=>`<figure class="shot"><img src="${u}" alt="${esc(b.title)}" loading="lazy"></figure>`).join('')}</div>`:''}${b.yt?`<div class="bvid"><iframe src="https://www.youtube-nocookie.com/embed/${esc(b.yt)}" title="${esc(b.title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`:''}${b.video==='dc'?`<a class="bvlink" href="${esc(b.src)}" target="_blank" rel="noopener">🎬 영상으로 보기 (원문)</a>`:''}${b.src?`<a class="cat bsrc" href="${esc(b.src)}" target="_blank" rel="noopener">원문 보기 ›</a>`:''}${b.uid&&(UB.admin||admKey())?`<div class="gtbar"><span style="flex:1"></span><button type="button" id="bdel">🗑 글 삭제 (길마)</button></div>`:''}</article><div class="full bback bback2"><button type="button" class="cgo" data-bk2>← 공략 목록</button>${(()=>{const L=boardList([]).filter(x=>x.post&&!x.user);const ix=L.findIndex(x=>x.id===b.id);const nx=ix>=0?L[ix+1]:null;return nx?`<button type="button" class="cgo" data-post="${esc(nx.id)}">다음 글: ${esc(nx.title.slice(0,24))}${nx.title.length>24?'…':''} ›</button>`:'';})()}</div>`;bindBack();{const b2=G.querySelector('[data-bk2]');if(b2)b2.onclick=()=>{GP=null;render();window.scrollTo({top:0});navPush();};}
     const del=document.getElementById('bdel');if(del)del.onclick=async()=>{const pw='';if(!confirm('이 글을 지울까요?'))return;try{await ubApi({action:'delete',id:b.uid,pw});UB.posts=UB.posts.filter(x=>x.id!==b.uid);GP=null;render();navPush();}catch(e){alert(UBERR[e.code]||'삭제가 안 됐어요.');}};
     return;}
   GP=null;
