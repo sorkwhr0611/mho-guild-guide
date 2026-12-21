@@ -2082,7 +2082,7 @@ async function gPartyBlob(pid){const T=GUILD.team||{parties:[]},p=(T.parties||[]
   p.members.forEach(id=>{const m=by[id]||{name:'?'},mine=me&&me.id===id,pf=profs[id];
     rr(pad,y,nameW,rowH,10,mine?'#fff1b8':'#efe3cb',mine?'#c9a227':null,2);
     txt(fit((id===p.leader?'👑 ':'')+m.name,F(800,15),nameW-14),pad+8,y+rowH/2-(R?9:0),F(800,15),'#2b2118');
-    txt(A.has(id)?'❌ 불참':pf?gpwL(pf.pw):'정보 없음',pad+8,y+rowH/2+(R?13:0),F(700,12),A.has(id)?'#c0392b':'#a8401f');
+    txt(A.has(id)?'❌ 불참':pf?fit(gpwL(pf.pw)+(pf.bd?' · '+gbdS(pf.bd):''),F(700,12),nameW-14):'정보 없음',pad+8,y+rowH/2+(R?13:0),F(700,12),A.has(id)?'#c0392b':'#a8401f');
     pl.forEach((x,i)=>{const cx=pad+nameW+6+i*colW+2,cw=colW-4,o=x.out[id];const bon=o&&(x.r.w||[]).includes(o.o.w);
       rr(cx,y,cw,rowH,10,o&&o.o.br>=4?'#ffe7a0':'#f3ead8',bon?'#2c8a4a':o&&o.man?'#d9822b':null,bon||o&&o.man?2:1);
       if(!o){txt(pf?'—':'정보 없음',cx+cw/2,y+rowH/2,F(600,12),'#7a6650','center');return;}
@@ -2107,7 +2107,7 @@ async function gPartyImg(pid){const pr=gPartyBlob(pid);let copied=false;
 function teamText(){const T=GUILD.team,wk=gUpSat(),RU=(((GUILD.plan||{})[wk]||{}).rul)||{},A=new Set(GUILD.abs[wk]||[]),by=Object.fromEntries(GUILD.roster.map(m=>[m.id,m])),profs=T.prof||{};
   return `⚔️ ${md(wk)} 길드전 고정 파티\n`+T.parties.map(p=>{const pl=gPlanFor(p,profs,wk);
     return `\n[${p.name}] ${p.members.length}/${T.size}명\n`+p.members.map(id=>{const m=by[id];if(!m)return '';const pf=profs[id];
-      return (id===p.leader?'👑 ':'· ')+m.name+(pf?` (${gpwL(pf.pw)})`:'')+(A.has(id)?' ❌불참':'')+(pl.length?' — '+pl.map(x=>{const o=x.out[id];return `${x.r.n}R ${o?o.o.c+' '+gws(o.o.w):'?'}${(RU[id]||{})[x.r.n]?'(지배자)':''}`;}).join(' · '):'');}).join('\n');}).join('\n')
+      return (id===p.leader?'👑 ':'· ')+m.name+(pf?` (${gpwL(pf.pw)}${pf.bd?' · '+gbdS(pf.bd):''})`:'')+(A.has(id)?' ❌불참':'')+(pl.length?' — '+pl.map(x=>{const o=x.out[id];return `${x.r.n}R ${o?o.o.c+' '+gws(o.o.w):'?'}${(RU[id]||{})[x.r.n]?'(지배자)':''}`;}).join(' · '):'');}).join('\n');}).join('\n')
     +`\n\n공략집 길드 탭 → 고정 파티에서 내 무기 확인하고 「확인했어요」 체크해 주세요. 못 오는 주는 「불참」!`;}
 function paintTeam(){const el=document.getElementById('gteam');if(!el)return;const off=gOff();if(off){el.innerHTML=off;return;}
   const T=GUILD.team||{size:4,parties:[]},profs=T.prof||{},wk=gUpSat(),A=new Set(GUILD.abs[wk]||[]),PL=(GUILD.plan||{})[wk]||{picks:{},ack:{},cm:{}},ACK=PL.ack||{},RUL=PL.rul||{};
