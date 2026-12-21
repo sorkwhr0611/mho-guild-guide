@@ -1538,7 +1538,8 @@ header .brand,header .upd{grid-column:1}
 #hgb .hgm{font-size:12.5px;color:#f6ead2;opacity:.92;line-height:1.35;max-width:260px;margin-top:2px}@media (max-width:900px){#hgb .hgm{max-width:none}}
 
 /* 공략 글 읽기 편하게 */
-.bbody{display:grid;gap:12px;max-width:760px}
+.bpost>*{max-width:none!important}
+.bbody{display:grid;gap:12px;width:100%;min-width:0}
 .bbody .blines{gap:11px;font-size:16px;line-height:1.72;padding-left:18px;margin:0}
 .bbody .blines li::marker{color:var(--line)}
 .bbody .bld{color:var(--ink);font-weight:800}
@@ -1559,7 +1560,7 @@ details.bsec[open]>summary{border-bottom:1px solid var(--line);margin-bottom:12p
 details.bsec>.blines{padding-bottom:14px}
 .bidx{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 10px}
 .bidx .chip{font-size:13px}
-.bexp{display:flex;gap:8px;justify-content:flex-end;margin:-4px 0 8px}
+.bexp{display:flex;gap:6px;margin-left:auto}
 @media(max-width:600px){.bbody .blines{font-size:15.5px}details.bsec{padding:0 12px}details.bsec>summary{font-size:16px}}
 </style>
 </head>
@@ -3196,12 +3197,12 @@ function bBody(b){const L=b.lines||[];const secs=[];let cur={h:'',items:[]};secs
   const img=l=>SHOT[l.slice(5)]?`<li class="bimg"><figure class="shot" data-f="${esc(l.slice(5))}"><img src="${SHOT[l.slice(5)]}" alt="${esc(b.title)}" loading="lazy"></figure></li>`:'';
   const li=l=>l.startsWith('@img:')?img(l):`<li>${bLine(l)}</li>`;
   const sid=k=>'bs-'+k;let firstOpen=true;
-  const idx=big?`<nav class="bidx" aria-label="이 글 목차">${S.map((x,k)=>x.h&&!/^최근/.test(x.h)?`<button type="button" class="chip" data-bsec="${k}">${esc(tsplit(x.h)[0].replace(/\s*\(.*$/,''))}</button>`:'').join('')}</nav>`:'';
+  const idx=big?`<nav class="bidx" aria-label="이 글 목차">${S.map((x,k)=>x.h&&!/^최근/.test(x.h)?`<button type="button" class="chip" data-bsec="${k}">${esc(tsplit(x.h)[0].replace(/\s*\(.*$/,''))}</button>`:'').join('')}<span class="bexp"><button type="button" class="cgo" data-bexp="1">모두 펼치기</button><button type="button" class="cgo" data-bexp="0">모두 접기</button></span></nav>`:'';
   const body=S.map((x,k)=>{if(!x.h)return `<ul class="blines">${x.items.map(li).join('')}</ul>`;
     if(/^최근/.test(x.h))return `<section class="brecent" id="${sid(k)}"><h3>🆕 ${esc(x.h)}</h3><ul>${x.items.map(l=>{const m=/^(.*?)\s*→\s*아래\s*(.+)$/.exec(l);if(!m)return `<li>${bLine(l)}</li>`;const tg=S.findIndex(y=>y.h&&m[2].includes(y.h.replace(/\s*\(.*$/,'').split(' · ')[0]));return `<li>${bLine(m[1])}${tg>0?` <button type="button" class="bgo" data-bsec="${tg}">보기 ›</button>`:''}</li>`;}).join('')}</ul></section>`;
     const open=!big||firstOpen;firstOpen=false;const n=x.items.filter(l=>!l.startsWith('@img:')).length,ni=x.items.length-n;
     return `<details class="bsec" id="${sid(k)}"${open?' open':''}><summary><span class="bsh">${esc(x.h)}</span><small class="cat">${n}줄${ni?` · 사진 ${ni}`:''}</small></summary><ul class="blines">${x.items.map(li).join('')}</ul></details>`;}).join('');
-  return `${idx}${big?`<div class="bexp"><button type="button" class="cgo" data-bexp="1">모두 펼치기</button><button type="button" class="cgo" data-bexp="0">모두 접기</button></div>`:''}<div class="bbody">${body}</div>`;}
+  return `${idx}<div class="bbody">${body}</div>`;}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-bsec]');if(g){const el=document.getElementById('bs-'+g.dataset.bsec);if(el){if(el.tagName==='DETAILS')el.open=true;el.scrollIntoView({behavior:'smooth',block:'start'});}return;}
   const x=e.target.closest('[data-bexp]');if(x){document.querySelectorAll('.bbody details.bsec').forEach(d=>d.open=x.dataset.bexp==='1');}});
 function renderBoard(G,mine){
