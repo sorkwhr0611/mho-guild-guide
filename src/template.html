@@ -1572,6 +1572,17 @@ details.bsec>.blines{padding-bottom:14px}
 .bmedia .bvid{width:100%;max-width:560px!important;margin:0 auto!important}
 .bmedia .bvlink{justify-self:center}
 @media(max-width:600px){.bmg{grid-template-columns:minmax(0,1fr)}.bmedia{padding:10px 12px 12px}}
+
+/* 장비 카드 나란히 볼 때 칸 높이 맞추기: 머리 · 세트 고르기 · 칩 · 장비표 · 스킬 · 메모를 같은 줄에 */
+@supports (grid-template-rows:subgrid){
+ main.grid>article.card{display:grid!important;grid-template-rows:subgrid;grid-row:span 6;row-gap:0!important;align-content:start}
+ main.grid>article.card>.chead{grid-row:1}
+ main.grid>article.card>.bsets{grid-row:2;align-content:start}
+ main.grid>article.card>.meta{grid-row:3;align-self:start}
+ main.grid>article.card>table{grid-row:4;align-self:start}
+ main.grid>article.card>.skills{grid-row:5;align-self:start}
+ main.grid>article.card>.anote{grid-row:6;align-self:start}
+}
 </style>
 </head>
 <body>
@@ -3566,7 +3577,16 @@ const NWRE=/(공 \d+ \/ [가-힣]+ \d+|\d+일 \d+시간 남음|\d+시간 \d+분 
 function nwPass(root){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;if(!p||p.closest('script,style,textarea,input,.nw,svg'))return NodeFilter.FILTER_REJECT;NWRE.lastIndex=0;return NWRE.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_SKIP;}});const L=[];while(w.nextNode())L.push(w.currentNode);
  L.forEach(n=>{const f=document.createDocumentFragment();let last=0;const v=n.nodeValue;v.replace(NWRE,(m,_a,i)=>{if(i>last)f.appendChild(document.createTextNode(v.slice(last,i)));const sp=document.createElement('span');sp.className='nw';sp.textContent=m;f.appendChild(sp);last=i+m.length;return m;});if(last<v.length)f.appendChild(document.createTextNode(v.slice(last)));n.replaceWith(f);});}
 (()=>{const g=document.getElementById('grid');if(!g)return;let t=0;new MutationObserver(()=>{cancelAnimationFrame(t);t=requestAnimationFrame(()=>{alignEq();try{nwPass(g);}catch(_){}});}).observe(g,{childList:true});})();
+/* 나란한 장비 카드: 같은 부위 줄 높이를 맞춰요 */
+function alignCards(){const cs=[...document.querySelectorAll('main.grid>article.card')];cs.forEach(c=>c.querySelectorAll(':scope>table tr').forEach(tr=>tr.style.height=''));
+  if(innerWidth<=700)return;const rows={};let lastK=null;cs.filter(c=>c.offsetParent).map(c=>[c,c.getBoundingClientRect().top]).sort((a,b)=>a[1]-b[1]).forEach(([c,t])=>{if(lastK===null||t-lastK>6)lastK=t;(rows[lastK]=rows[lastK]||[]).push(c);});
+  const W=[];Object.values(rows).forEach(R=>{if(R.length<2)return;const by={};R.forEach(c=>c.querySelectorAll(':scope>table tr').forEach((tr,i)=>{const f=tr.cells[0];const key=(f?f.textContent.replace(/GW와 다름/g,'').replace(/\s+/g,''):'')+'#'+(tr.parentElement.tagName);(by[key]=by[key]||[]).push(tr);}));
+    Object.values(by).forEach(L=>{if(L.length<2)return;W.push([L,Math.max(...L.map(tr=>tr.getBoundingClientRect().height))]);});});
+  W.forEach(([L,h])=>L.forEach(tr=>{tr.style.height=h+'px';}));}
+let _acT;const alignSoon=()=>{clearTimeout(_acT);_acT=setTimeout(()=>{try{alignCards();}catch(_){}},60);};
+addEventListener('resize',alignSoon);addEventListener('load',()=>{const g=document.getElementById('grid');if(g)new MutationObserver(alignSoon).observe(g,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});alignSoon();});
 function render(){
+  alignSoon();
   tRow(false);try{hgBadge();}catch(_){}document.body.classList.toggle('inner',st.g!=='home');
   requestAnimationFrame(()=>{if(innerWidth<=700&&st.g!=='home'){const a=document.querySelector('nav.tabs button.tab[aria-pressed="true"]');const n=document.getElementById('g');if(a&&n)n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.offsetWidth/2;}});
   if(['guide','tip'].includes(st.g))newsMark(st.g);
